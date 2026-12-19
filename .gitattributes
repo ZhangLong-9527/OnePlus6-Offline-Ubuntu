@@ -1,0 +1,3 @@
+# Bundle verification checks byte counts and SHA-256 even for scripts and docs.
+* -text whitespace=cr-at-eol
+*.jpg binary

@@ -1,0 +1,15 @@
+[Unit]
+Description=OnePlus 6 persistent USB host mode
+After=systemd-modules-load.service network.target orbital-usb-gadget.service orbital-usb-network.service
+Conflicts=orbital-usb-gadget.service orbital-usb-network.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/oneplus6-usb-mode host
+ExecStop=/usr/local/sbin/oneplus6-usb-mode device
+TimeoutStartSec=45
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

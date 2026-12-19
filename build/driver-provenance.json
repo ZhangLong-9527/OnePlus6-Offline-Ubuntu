@@ -1,0 +1,20 @@
+{
+  "exported_inf": "oem96.inf",
+  "service": "androidusb",
+  "driver_version": "1.0.10.0",
+  "hardware": "USB VID_18D1 PID_D00D",
+  "export_command": "pnputil /export-driver oem96.inf <bundle>/drivers",
+  "catalog_status": "Valid",
+  "google_url": "https://dl.google.com/android/repository/usb_driver_r13-windows.zip",
+  "google_archive_sha256": "360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b",
+  "google_catalogs": [
+    {
+      "file": "androidwinusb86.cat",
+      "status": "Valid"
+    },
+    {
+      "file": "androidwinusba64.cat",
+      "status": "Valid"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+verify PASS
+multiple PASS
+platform PASS
+locked PASS
+model PASS
+serial PASS
+cancel PASS
+small PASS
+transfer PASS
+success PASS
+repair-only PASS
+checksum PASS

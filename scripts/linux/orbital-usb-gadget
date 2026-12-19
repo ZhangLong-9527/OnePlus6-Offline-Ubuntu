@@ -1,0 +1,66 @@
+#!/bin/sh
+set -eu
+
+GADGET=/sys/kernel/config/usb_gadget/orbital
+modprobe libcomposite
+modprobe usb_f_rndis
+
+cleanup() {
+    [ -d "$GADGET" ] || return 0
+    printf '' > "$GADGET/UDC"
+    [ ! -L "$GADGET/os_desc/c.1" ] || rm "$GADGET/os_desc/c.1"
+    [ ! -L "$GADGET/configs/c.1/rndis.usb0" ] || rm "$GADGET/configs/c.1/rndis.usb0"
+    for directory in configs/c.1/strings/0x409 configs/c.1 functions/rndis.usb0 strings/0x409; do
+        [ ! -d "$GADGET/$directory" ] || rmdir "$GADGET/$directory"
+    done
+    rmdir "$GADGET"
+}
+
+case "${1:-}" in
+    start)
+        cleanup
+        mkdir -p "$GADGET"
+        # Use Linux gadget development IDs rather than Android ADB IDs.
+        printf '0x1d6b' > "$GADGET/idVendor"
+        printf '0x0104' > "$GADGET/idProduct"
+        printf '0x0101' > "$GADGET/bcdDevice"
+        printf '0x0200' > "$GADGET/bcdUSB"
+        printf '0xef' > "$GADGET/bDeviceClass"
+        printf '0x02' > "$GADGET/bDeviceSubClass"
+        printf '0x01' > "$GADGET/bDeviceProtocol"
+        mkdir -p "$GADGET/strings/0x409"
+        printf 'OnePlus 6' > "$GADGET/strings/0x409/manufacturer"
+        printf 'Ubuntu USB Network' > "$GADGET/strings/0x409/product"
+        printf 'orbital-oneplus6' > "$GADGET/strings/0x409/serialnumber"
+        mkdir -p "$GADGET/configs/c.1/strings/0x409"
+        printf 'RNDIS' > "$GADGET/configs/c.1/strings/0x409/configuration"
+        printf '250' > "$GADGET/configs/c.1/MaxPower"
+        mkdir -p "$GADGET/functions/rndis.usb0"
+        printf '02:06:00:00:00:01' > "$GADGET/functions/rndis.usb0/dev_addr"
+        printf '02:06:00:00:00:02' > "$GADGET/functions/rndis.usb0/host_addr"
+        printf 'RNDIS' > "$GADGET/functions/rndis.usb0/os_desc/interface.rndis/compatible_id"
+        printf '5162001' > "$GADGET/functions/rndis.usb0/os_desc/interface.rndis/sub_compatible_id"
+        printf '1' > "$GADGET/os_desc/use"
+        printf '0xcd' > "$GADGET/os_desc/b_vendor_code"
+        printf 'MSFT100' > "$GADGET/os_desc/qw_sign"
+        ln -s "$GADGET/configs/c.1" "$GADGET/os_desc/c.1"
+        ln -s "$GADGET/functions/rndis.usb0" "$GADGET/configs/c.1/rndis.usb0"
+        udc=''
+        for candidate in /sys/class/udc/*; do
+            [ -e "$candidate" ] || continue
+            udc="${candidate##*/}"
+            break
+        done
+        [ -n "$udc" ] || { echo 'No UDC found' >&2; exit 1; }
+        printf '%s' "$udc" > "$GADGET/UDC"
+        elapsed=0
+        while [ ! -e /sys/class/net/usb0 ] && [ "$elapsed" -lt 10 ]; do
+            sleep 1
+            elapsed=$((elapsed + 1))
+        done
+        test -e /sys/class/net/usb0
+        ip link set usb0 up
+        ;;
+    stop) cleanup ;;
+    *) echo "Usage: $0 start|stop" >&2; exit 2 ;;
+esac

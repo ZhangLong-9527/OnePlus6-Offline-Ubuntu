@@ -1,0 +1,2 @@
+repair-entry PASS
+dtbo-wrong-size PASS

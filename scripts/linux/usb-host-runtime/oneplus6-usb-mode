@@ -1,0 +1,66 @@
+#!/bin/sh
+# Keep the working boot image unchanged; apply the tested live-DT change at boot.
+set -eu
+exec 9>/run/oneplus6-usb-mode.lock
+flock -x 9
+driver=/sys/bus/platform/drivers/dwc3
+device=a600000.usb
+mode_path=/sys/kernel/debug/usb/a600000.usb/mode
+dt_path=/sys/firmware/devicetree/base/soc@0/usb@a6f8800/usb@a600000/dr_mode
+
+restore_device() {
+    if grep -q '^oneplus6_usb_host ' /proc/modules; then
+        if test -L "$driver/$device"; then
+            printf '%s' "$device" > "$driver/unbind"
+        fi
+        rmmod oneplus6_usb_host
+    fi
+    if ! test -L "$driver/$device"; then
+        printf '%s' "$device" > "$driver/bind"
+    fi
+    test "$(tr -d '\000' <"$dt_path")" = peripheral
+    test "$(cat "$mode_path")" = device
+}
+
+case "${1:-}" in
+    host)
+        expected=7.1.0-rc1-sdm845
+        test "$(uname -r)" = "$expected"
+        module=/usr/local/lib/oneplus6-usb-host/$expected/oneplus6_usb_host.ko
+        test -f "$module"
+        test "$(modinfo -F vermagic "$module")" = "$(modinfo -F vermagic cdc_acm)"
+        if grep -q '^oneplus6_usb_host ' /proc/modules; then
+            test "$(cat "$mode_path")" = host
+            modprobe cdc_acm
+            exit 0
+        fi
+        test "$(tr -d '\000' <"$dt_path")" = peripheral
+        # Gadget services must be stopped by the caller before switching roles.
+        if systemctl is-active --quiet orbital-usb-gadget.service; then
+            echo 'Stop orbital-usb-network and orbital-usb-gadget first.' >&2
+            exit 1
+        fi
+        attempts=0
+        until test -L "$driver/$device"; do
+            attempts=$((attempts + 1))
+            test "$attempts" -lt 15
+            sleep 1
+        done
+        trap 'restore_device; systemctl --no-block start orbital-usb-gadget.service orbital-usb-network.service' EXIT
+        printf '%s' "$device" > "$driver/unbind"
+        insmod "$module"
+        printf '%s' "$device" > "$driver/bind"
+        modprobe cdc_acm
+        test "$(cat "$mode_path")" = host
+        trap - EXIT
+        echo 'USB host mode ready (external peripheral power may still be required).'
+        ;;
+    device)
+        restore_device
+        echo 'USB device mode restored.'
+        ;;
+    *)
+        echo 'Usage: oneplus6-usb-mode host|device' >&2
+        exit 2
+        ;;
+esac

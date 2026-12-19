@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "status": "verified",
+  "release": {
+    "name": "\u7b2c\u4e00\u7248",
+    "version": "1",
+    "device_id": "oneplus-enchilada",
+    "ubuntu_version": "26.04.1",
+    "kernel_release": "7.1.0-rc1-sdm845"
+  },
+  "build": {
+    "started_at": "2026-10-31T16:02:38Z",
+    "finished_at": "2026-10-31T16:39:39+00:00",
+    "platform": "windows-x64-docker-desktop",
+    "mode": "quick",
+    "builder_image_id": "sha256:70094740153c39664f31c897da8617c37209e8df824ab7dcffb1b9fe719e4211",
+    "kernel_builder_image_id": "unknown",
+    "release_build": true,
+    "oneplus6_image_commit": "30bdc60a678fa08d94b66991be34a58079a20264",
+    "oneplus6_image_dirty": false,
+    "oneplus6_image_tree_sha256": "8dc06a7226a060b316da78158af5b707c57429147b2d3b29ccf8d61dd48d6d3f",
+    "publicly_reproducible": true
+  },
+  "sources": [
+    {
+      "component": "pmaports",
+      "repository": "https://gitlab.postmarketos.org/postmarketOS/pmaports.git",
+      "version": "v26.06",
+      "commit": "2a8621d64d91647f7362eac59e7cdc091ff2bba8",
+      "license": "GPL-3.0-only",
+      "dirty": false
+    },
+    {
+      "component": "kernel",
+      "repository": "https://gitlab.com/sdm845-mainline/linux.git",
+      "version": "sdm845-7.1-rc1-r0",
+      "commit": "85f1df2a4ec71d7a91dd95a7a49f889d1595ffa8",
+      "license": "GPL-2.0-only",
+      "dirty": false,
+      "patches": []
+    },
+    {
+      "component": "qrtr",
+      "repository": "https://github.com/linux-msm/qrtr.git",
+      "version": "v1.2",
+      "commit": "b51ffaf22707b6000ecfb894c5b750f3bb7843b2",
+      "license": "BSD-3-Clause",
+      "dirty": false
+    },
+    {
+      "component": "tqftpserv",
+      "repository": "https://github.com/linux-msm/tqftpserv.git",
+      "version": "v1.3",
+      "commit": "b31de6db4f31d09119293203d39636b827f16321",
+      "license": "BSD-3-Clause",
+      "dirty": false
+    },
+    {
+      "component": "pd-mapper",
+      "repository": "https://github.com/linux-msm/pd-mapper.git",
+      "version": "v1.1",
+      "commit": "5ecd2fe926aca7abfe40724177f63b942cff3947",
+      "license": "BSD-3-Clause",
+      "dirty": false
+    },
+    {
+      "component": "rmtfs",
+      "repository": "https://github.com/linux-msm/rmtfs.git",
+      "version": "v1.3",
+      "commit": "b30a3eb38f9af283f18dbd3c7755653efc52c094",
+      "license": "BSD-3-Clause",
+      "dirty": false
+    },
+    {
+      "component": "orbital",
+      "repository": "https://github.com/Alan-mx/Orbital.git",
+      "version": "public-main-2026-10-31",
+      "commit": "3ebe60607631dadfa6f584bca04e9916ce42640c",
+      "license": "MIT",
+      "dirty": false,
+      "working_tree_sha256": "c26813bcd0da8958dee2985f3e21d684e865a9787d803280b20454513d655170"
+    }
+  ],
+  "locks": [
+    {
+      "path": "config/build.env",
+      "sha256": "2df75c37cfcadedb1b51802ac91e62cd0284d0fd21e2d7719f51333ec3950e53"
+    },
+    {
+      "path": "config/source-revisions.lock.tsv",
+      "sha256": "05d485d600f0bae0f5b6342fa54ac3fa923cea601805c13568ab82069601730e"
+    },
+    {
+      "path": "config/apk-sha256.lock",
+      "sha256": "e77d9d70278751e29829a9e6e310505ef1c96236452f6092447babcb0ce78ac0"
+    },
+    {
+      "path": "config/ubuntu-packages.lock.tsv",
+      "sha256": "2bd2cd2654aeb0a14e40f12822bf90fe75a90ea56a5c666575bbc20c69e49df5"
+    },
+    {
+      "path": "config/builder-packages.lock.tsv",
+      "sha256": "6778e1b5540e299d7261b1a48581947f727d053705a71da462e9fcdeafba29fc"
+    },
+    {
+      "path": "config/kernel-builder-packages.lock.tsv",
+      "sha256": "0dfe3233989a33d83ef4a5856c1a6cd207d907ba9c19e8ecc8b6e8f167ea33ef"
+    },
+    {
+      "path": "inputs/prepared/20261031T160238Z-39c6d081/prepared.sha256",
+      "sha256": "40c3484d9822af4f0023142f27c2ea10e489386d3dbdcff3c897d7d96726221f"
+    }
+  ],
+  "packages": {
+    "base": {
+      "path": "state/ubuntu-packages-base.tsv",
+      "sha256": "2bd2cd2654aeb0a14e40f12822bf90fe75a90ea56a5c666575bbc20c69e49df5",
+      "count": 524
+    },
+    "orbital": {
+      "path": "state/ubuntu-packages-orbital.tsv",
+      "sha256": "2bd2cd2654aeb0a14e40f12822bf90fe75a90ea56a5c666575bbc20c69e49df5",
+      "count": 524
+    }
+  },
+  "validations": {
+    "boot_header_and_root_partition": true,
+    "boot_source": "prebuilt-input",
+    "sparse_logical_size_bytes": {
+      "base": 3758096384,
+      "orbital": 3758096384
+    },
+    "package_locks": true,
+    "segment_manifest_sha256": "25aaf483235d2b9afccaa17a52f42ba19d224622c8c489fe2d59ed54c9b50766",
+    "zip_sha256": "0b80c5ef5b77f9b6ac9a913737f83ddc93a74738a210ed846325b2022c9dd85d",
+    "zip_integrity": true
+  },
+  "artifacts": [
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-boot.img",
+      "size_bytes": 16220160,
+      "sha256": "0c5e907d8f9a342523f8ee883c2fb925a5e70b6f6b97ca81980ecb53fc0a87dc"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/README.md",
+      "size_bytes": 1023,
+      "sha256": "6932ad7927da8fcf1f521556b528e3e4247bf1d9e5d47a5b080da94ed8998468"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/manifest.json",
+      "size_bytes": 3727,
+      "sha256": "25aaf483235d2b9afccaa17a52f42ba19d224622c8c489fe2d59ed54c9b50766"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-001-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "c89b4059acf02e2409df3098abbd6297b0ece4add32d5f838644dd2ebaa218a9"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-002-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "c69cf3f807b948686ba12758fbacb57ed50971b4adbcefc7943f7826ebeea2f0"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-003-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "4f6254d648f23dbf9c6897749ff6d0e12c62a9dcf29b60755ac2cd2ecc5ba6ac"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-004-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "24d8e5e9ac339086daf8e723fce08997a4d685a48e2728d184569caf3e8a94f0"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-005-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "2db4b8bf86a9f55f1818248f99a76f1e1630025e6c0d7b8e9284db8cc1c48dfd"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-006-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "d6aa6c602f040a8f626f00a02c91201dfb770dd148aba8a33fc83a5375be4206"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-007-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "ebb923ed39ef3eb017e8cb4ad0962f68a0b1603b042527c11d2b1f34922f0cdc"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-008-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "36b25a0200c065bbeda124518803e40c3f55ea425f2992575fcdc14c859e2242"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-009-of-010.img",
+      "size_bytes": 402653548,
+      "sha256": "bf9642b5d8619a2cffba37bc861a3c159824d193e6498b25f0dac0cdbf78f203"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital-segments/oneplus6-rootfs-orbital-010-of-010.img",
+      "size_bytes": 134218092,
+      "sha256": "6192f7cc9e09f8c846810a551590bb88b8c7247184a456cd6d9c65ac15192e79"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-orbital.img",
+      "size_bytes": 1602411256,
+      "sha256": "e6ce3e3821f2ea05cfc05aa235b15287b4c79eb2313e253f019b7398da8a4216"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-rootfs-ubuntu.img",
+      "size_bytes": 1486064352,
+      "sha256": "aa9601026f16a54ba423eb4ff1c5ed4138fdbea2139a754f732181120d7be16a"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/oneplus6-segmented-flash.zip",
+      "size_bytes": 536938042,
+      "sha256": "0b80c5ef5b77f9b6ac9a913737f83ddc93a74738a210ed846325b2022c9dd85d"
+    },
+    {
+      "path": "out/build-20261031T160238Z-39c6d081/SHA256SUMS.txt",
+      "size_bytes": 1968,
+      "sha256": "d38b705984e5c01927b46e0872c9e1ddbdfd84041b263b39f12b3bae07063c66"
+    }
+  ]
+}

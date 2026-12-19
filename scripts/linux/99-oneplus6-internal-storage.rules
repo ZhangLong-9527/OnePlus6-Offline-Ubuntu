@@ -1,0 +1,4 @@
+# OnePlus 6 internal UFS LUNs/partitions are not removable user volumes.
+# Match the physical controller, not sdX names, labels, or filesystem types.
+# Root/home remain accessible; external USB storage has a different ancestor.
+SUBSYSTEM=="block", KERNELS=="1d84000.ufshc", ENV{UDISKS_IGNORE}="1"

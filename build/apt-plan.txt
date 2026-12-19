@@ -1,0 +1,1426 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+bluez is already the newest version (5.85-4ubuntu0.4).
+python3-dbus is already the newest version (1.4.0-1build2).
+Solving dependencies...
+The following additional packages will be installed:
+  accountsservice acl adwaita-icon-theme alsa-base anacron aptdaemon
+  aptdaemon-data at-spi2-common at-spi2-core bc bsdextrautils bubblewrap
+  colord colord-data dconf-cli desktop-file-utils dictionaries-common
+  distro-info dmidecode dmz-cursor-theme eject emacsen-common
+  evolution-data-server-common fonts-urw-base35 foomatic-db-compressed-ppds
+  fuse3 gcr gcr4 gdm3 geoclue-2.0 geocode-glib-common ghostscript
+  gir1.2-accountsservice-1.0 gir1.2-adw-1 gir1.2-atk-1.0 gir1.2-atspi-2.0
+  gir1.2-freedesktop gir1.2-gck-2 gir1.2-gcr-4 gir1.2-gdesktopenums-3.0
+  gir1.2-gdkpixbuf-2.0 gir1.2-gdm-1.0 gir1.2-geoclue-2.0
+  gir1.2-girepository-3.0 gir1.2-glib-2.0 gir1.2-gnomeautoar-0.1
+  gir1.2-gnomebg-4.0 gir1.2-gnomebluetooth-3.0 gir1.2-gnomedesktop-3.0
+  gir1.2-gnomedesktop-4.0 gir1.2-gnomeqr-4.0 gir1.2-graphene-1.0
+  gir1.2-gstreamer-1.0 gir1.2-gtk-3.0 gir1.2-gtk-4.0 gir1.2-gweather-4.0
+  gir1.2-handy-1 gir1.2-harfbuzz-0.0 gir1.2-ibus-1.0
+  gir1.2-javascriptcoregtk-4.1 gir1.2-mutter-18 gir1.2-nm-1.0 gir1.2-nma4-1.0
+  gir1.2-packagekitglib-1.0 gir1.2-pango-1.0 gir1.2-polkit-1.0 gir1.2-rsvg-2.0
+  gir1.2-snapd-2 gir1.2-soup-3.0 gir1.2-upowerglib-1.0 gir1.2-vte-2.91
+  gir1.2-webkit2-4.1 gjs glycin-loaders glycin-thumbnailers
+  gnome-bluetooth-3-common gnome-control-center gnome-control-center-data
+  gnome-desktop3-data gnome-menus gnome-online-accounts gnome-session-bin
+  gnome-session-canberra gnome-session-common gnome-settings-daemon
+  gnome-settings-daemon-common gnome-shell gnome-shell-common
+  gnome-shell-ubuntu-extensions gnome-terminal-data gpg gpgconf groff-base
+  gstreamer1.0-alsa gstreamer1.0-packagekit gstreamer1.0-pipewire
+  gstreamer1.0-plugins-base gstreamer1.0-plugins-base-apps
+  gstreamer1.0-plugins-good gstreamer1.0-tools gtk-update-icon-cache gvfs
+  gvfs-backends gvfs-common gvfs-daemons gvfs-libs heif-gdk-pixbuf
+  heif-thumbnailer hicolor-icon-theme hunspell-en-us ibus-data inputattach
+  iso-codes language-selector-common language-selector-gnome libaa1
+  libaccountsservice0 libadwaita-1-0 libaom3 libappstream5 libaspell15
+  libassuan9 libatasmart4 libatk-adaptor libatk-bridge2.0-0t64 libatk1.0-0t64
+  libatopology2t64 libatspi2.0-0t64 libavahi-glib1 libavc1394-0
+  libayatana-appindicator3-1 libayatana-ido3-0.4-0 libayatana-indicator3-7
+  libblockdev-crypto3 libblockdev-fs3 libblockdev-loop3 libblockdev-mdraid3
+  libblockdev-nvme3 libblockdev-part3 libblockdev-smart3 libblockdev-swap3
+  libblockdev-utils3 libblockdev3 libbytesize-common libbytesize1 libcaca0
+  libcairo-gobject-perl libcairo-gobject2 libcairo-perl
+  libcairo-script-interpreter2 libcairo2 libcairomm-1.16-1 libcamel-1.2-64t64
+  libcanberra-gtk3-0 libcanberra0 libcdio-cdda2t64 libcdio-paranoia2t64
+  libcdio19t64 libcdparanoia0 libcolord-gtk4-1t64 libcolord2 libcolorhug2
+  libcryptsetup12 libcue2 libdatrie1 libdbusmenu-glib4 libdbusmenu-gtk3-4
+  libdecor-0-0 libdee-1.0-4 libdeflate0 libdevmapper1.02.1 libdisplay-info3
+  libdv4t64 libecal-2.0-3 libedataserver-1.2-27t64 libeditorconfig0
+  libefivar1t64 libei1 libeis1 libenchant-2-2 libepoxy0 libexempi8 libexif12
+  libexiv2-28 libexiv2-data libextutils-depends-perl libfdisk1 libfontenc1
+  libfreeaptx0 libfribidi0 libfuse3-4 libfyaml0 libgck-1-0 libgck-2-2
+  libgcr-4-4 libgcr-base-3-1 libgcr-ui-3-1 libgd3 libgdk-pixbuf-2.0-0
+  libgdk-pixbuf2.0-common libgdm1 libgeoclue-2-0 libgeocode-glib-2-0
+  libgexiv2-2 libgif7 libgirepository-1.0-1 libgirepository-2.0-0 libgjs0
+  libglib-object-introspection-perl libglib-perl libglib2.0-bin
+  libglib2.0-data libglibmm-2.68-1t64 libglycin-2-0 libglycin-gtk4-2-0
+  libgnome-autoar-0-0 libgnome-bg-4-2t64 libgnome-bluetooth-3.0-13
+  libgnome-bluetooth-ui-3.0-13 libgnome-desktop-3-20t64
+  libgnome-desktop-4-2t64 libgnome-qr-4-0 libgoa-1.0-0b libgoa-1.0-common
+  libgoa-backend-1.0-2 libgpgme45 libgpgmepp7 libgphoto2-6t64
+  libgphoto2-port12t64 libgpm2 libgraphene-1.0-0 libgs-common libgs10
+  libgs10-common libgsf-1-114 libgsf-1-common libgsound0t64
+  libgstreamer-gl1.0-0 libgstreamer-plugins-base1.0-0
+  libgstreamer-plugins-extra1.0-0 libgstreamer1.0-0 libgtk-3-0t64
+  libgtk-3-common libgtk-4-1 libgtk-4-common libgtk3-perl libgtkmm-4.0-0
+  libgtksourceview-5-0 libgtksourceview-5-common libgtop-2.0-11
+  libgtop2-common libgusb2a libgweather-4-0t64 libgweather-4-common
+  libgxps2t64 libhandy-1-0 libharfbuzz-gobject0 libharfbuzz-icu0
+  libharfbuzz-subset0 libheif-plugin-aomdec libheif1 libhunspell-1.7-0
+  libhwy1t64 libhyphen0 libibus-1.0-5 libical3t64 libidn12 libiec61883-0
+  libieee1284-3t64 libijs-0.35 libimagequant0 libimobiledevice-1.0-6
+  libimobiledevice-glue-1.0-0 libinih1 libinireader0 libinsights0
+  libjavascriptcoregtk-4.1-0 libjavascriptcoregtk-6.0-1 libjbig0 libjbig2dec0
+  libjson-c5 libjxl-gdk-pixbuf libjxl0.11 libksba8 liblc3-1 liblcms2-2
+  libldacbt-abr2 libldacbt-enc2 libldb2 liblerc4 liblmdb0 liblsof0 libltdl7
+  liblzo2-2 libmalcontent-0-0 libmalcontent-common libmozjs-140-0
+  libmsgraph-1-1 libmtp-common libmtp9t64 libmutter-18-0
+  libnautilus-extension4 libncurses6 libnfs14 libnma-common libnma-gtk4-0
+  libnotify-bin libnotify4 libnpth0t64 libnspr4 libnss-systemd libnss3
+  libnvme1t64 liboeffis1 libopenjp2-7 liborc-0.4-0t64 libpackagekit-glib2-18
+  libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpangomm-2.48-1t64
+  libpangoxft-1.0-0 libpaper2 libparted2t64 libpci3 libpipeline1 libpixman-1-0
+  libplist-2.0-4 libpoppler-glib8t64 libpoppler156 libpopt0 libportal-gtk4-1
+  libportal1 libpulse-mainloop-glib0 libraw1394-11 librest-1.0-0 librsvg2-2
+  librsvg2-common libsamplerate0 libsane-common libsane1 libsasl2-modules
+  libsbc1 libsecret-1-0 libsecret-common libsharpyuv0 libshout3
+  libsigc++-3.0-0 libsimdutf31 libsmbclient0 libsnmp-base libsnmp40t64
+  libsoup-3.0-0 libsoup-3.0-common libspa-0.2-bluetooth libspeex1
+  libspelling-1-2 libspelling-common libstartup-notification0 libstemmer0d
+  libtag2 libtalloc2 libtdb1 libtevent0t64 libtext-iconv-perl libthai-data
+  libthai0 libtheora1 libtheoradec2 libtheoraenc2 libtiff6 libtinysparql-3.0-0
+  libtotem-plparser-common libtotem-plparser18 libtwolame0 libuchardet0
+  libudisks2-0 libunity-protocol-private0 libunity-scopes-json-def-desktop
+  libunity9 libupower-glib3 libusbmuxd-2.0-7 libv4l-0t64 libv4lconvert0t64
+  libva-drm2 libva2 libvisual-0.4-0 libvolume-key1 libvorbisfile3 libvpx12
+  libvte-2.91-0 libvte-2.91-common libwavpack1 libwayland-server0 libwbclient0
+  libwebkit2gtk-4.1-0 libwebkitgtk-6.0-4 libwebp7 libwebpdemux2 libwebpmux3
+  libwhoopsie-preferences0 libwhoopsie0 libxaw7 libxcb-res0 libxcomposite1
+  libxcursor1 libxcvt0 libxdamage1 libxfixes3 libxfont2 libxft2 libxi6
+  libxinerama1 libxkbfile1 libxkbregistry0 libxmlb2 libxmu6 libxmuu1 libxpm4
+  libxrandr2 libxrender1 libxres1 libxslt1.1 libxt6t64 libxtst6 libyelp-1-0
+  linux-sound-base localsearch lsof man-db mesa-utils-bin mokutil
+  mutter-common mutter-common-bin nautilus nautilus-data openprinting-ppds
+  p11-kit p11-kit-modules packagekit parted pci.ids pciutils pinentry-gnome3
+  pipewire-alsa pipewire-audio pkexec poppler-data printer-driver-pnm2ppa
+  python3-aptdaemon python3-aptdaemon.gtk3widgets python3-autocommand
+  python3-bcrypt python3-blinker python3-click python3-cryptography
+  python3-debconf python3-debian python3-defer python3-distro
+  python3-distro-info python3-distupgrade python3-httplib2 python3-ibus-1.0
+  python3-inflect python3-jaraco.context python3-jaraco.functools
+  python3-jaraco.text python3-jwt python3-launchpadlib
+  python3-lazr.restfulclient python3-lazr.uri python3-libevdev
+  python3-more-itertools python3-oauthlib python3-pkg-resources
+  python3-pyparsing python3-pyudev python3-setuptools
+  python3-software-properties python3-typeguard python3-typing-extensions
+  python3-update-manager python3-wadllib python3-xkit python3-zipp samba-libs
+  screen software-properties-common sound-theme-freedesktop spice-vdagent
+  tecla tinysparql ubuntu-advantage-desktop-daemon ubuntu-drivers-common
+  ubuntu-pro-client ubuntu-release-upgrader-core ubuntu-release-upgrader-gtk
+  ubuntu-session ubuntu-settings ubuntu-wallpapers ubuntu-wallpapers-resolute
+  udisks2 unzip update-manager update-manager-core update-notifier
+  update-notifier-common upower webp-pixbuf-loader whoopsie-preferences
+  x11-xkb-utils x11-xserver-utils xdg-dbus-proxy xdg-desktop-portal
+  xdg-desktop-portal-gnome xdg-desktop-portal-gtk xdg-terminal-exec
+  xdg-user-dirs xdg-user-dirs-gtk xfonts-encodings xfonts-utils xserver-common
+  xwayland yaru-theme-gnome-shell yelp yelp-xsl zenity zenity-common zip
+Suggested packages:
+  adwaita-icon-theme-legacy apmd alsa-oss oss-compat dialog default-mta
+  | mail-transport-agent rsyslog | system-log-daemon powermgmt-base
+  colord-sensor-argyll ispell | aspell | hunspell wordlist shunit2 cron
+  | cron-daemon ntp fonts-noto-cjk-extra fonts-freefont-otf
+  | fonts-freefont-ttf fonts-texgyre cups-filters hplip hplip-cups
+  printer-driver-all orca libpam-fprintd libpam-sss libpam-pkcs11
+  texlive-binaries libheif-plugin-x265 | libheif-plugin-kvazaar gnome-software
+  | gnome-packagekit gnome-user-share malcontent-gui realmd usbguard
+  gir1.2-malcontent-0 gir1.2-telepathyglib-0.12 gir1.2-telepathylogger-0.2
+  gnome-browser-connector gnome-shell-extension-prefs gnupg groff bluez-obexd
+  samba-common wsdd hunspell openoffice.org-hunspell | openoffice.org-core
+  ibus-clutter ibus-doc isoquery aspell mdadm libglu1-mesa | libglu1
+  libglut3.12 libfont-freetype-perl libcanberra-pulse libdv-bin
+  libenchant-2-voikko exiv2 libgd-tools libxml-libxml-perl gphoto2 gpm
+  libvisual-0.4-plugins libheif-plugin-libde265 libheif-plugin-x265
+  libheif-plugin-ffmpegdec libheif-plugin-jpegdec libheif-plugin-jpegenc
+  libheif-plugin-j2kdec libheif-plugin-j2kenc libheif-plugin-kvazaar
+  libheif-plugin-rav1e libheif-plugin-svtenc libusbmuxd-tools liblcms2-utils
+  libtss2-esys-3.0.2-0t64 libtss2-mu-4.0.1-0t64 libtss2-rc0t64 systemd-userdbd
+  nvme-cli libparted-dev libparted-i18n gpgsm libraw1394-doc librsvg2-bin
+  avahi-daemon libsasl2-modules-gssapi-mit | libsasl2-modules-gssapi-heimdal
+  libsasl2-modules-ldap libsasl2-modules-otp libsasl2-modules-sql
+  snmp-mibs-downloader speex unity-common gstreamer1.0-libav
+  gstreamer1.0-plugins-bad localsearch-extractor-ffmpeg
+  localsearch-extractor-iso localsearch-extractor-office apparmor www-browser
+  python3-argcomplete gnome-sushi hpijs-ppds parted-doc pinentry-doc
+  poppler-utils fonts-japanese-mincho | fonts-ipafont-mincho
+  fonts-japanese-gothic | fonts-ipafont-gothic fonts-arphic-ukai
+  fonts-arphic-uming fonts-nanum magicfilter | apsfilter python-blinker-doc
+  python-cryptography-doc python3-cryptography-vectors
+  python3-charset-normalizer zstd python-jwt-doc python3-crypto
+  python3-keyring python3-testresources python-libevdev-doc
+  python-pyparsing-doc python3-wxgtk4.0 python3-pyqt5 python-setuptools-doc
+  byobu | screenie | iselect ncurses-term python3-aptdaemon.pkcompat
+  ubuntu-wallpapers-karmic ubuntu-wallpapers-lucid ubuntu-wallpapers-maverick
+  ubuntu-wallpapers-natty ubuntu-wallpapers-oneiric ubuntu-wallpapers-precise
+  ubuntu-wallpapers-quantal ubuntu-wallpapers-raring ubuntu-wallpapers-saucy
+  ubuntu-wallpapers-trusty ubuntu-wallpapers-utopic ubuntu-wallpapers-vivid
+  ubuntu-wallpapers-wily ubuntu-wallpapers-xenial ubuntu-wallpapers-yakkety
+  ubuntu-wallpapers-zesty ubuntu-wallpapers-artful ubuntu-wallpapers-bionic
+  ubuntu-wallpapers-cosmic ubuntu-wallpapers-disco ubuntu-wallpapers-eoan
+  ubuntu-wallpapers-focal ubuntu-wallpapers-groovy ubuntu-wallpapers-hirsute
+  ubuntu-wallpapers-impish ubuntu-wallpapers-jammy ubuntu-wallpapers-kinetic
+  ubuntu-wallpapers-lunar ubuntu-wallpapers-mantic ubuntu-wallpapers-noble
+  ubuntu-wallpapers-oracular ubuntu-wallpapers-plucky btrfs-progs f2fs-tools
+  nilfs-tools reiserfsprogs udftools udisks2-btrfs udisks2-lvm2 xfsprogs
+  gir1.2-dbusmenu-glib-0.4 gir1.2-unity-5.0 nickle cairo-5c xorg-docs-core
+Recommended packages:
+  cron | cron-daemon cups cups-client cups-filters | foomatic-filters
+  avahi-daemon iio-sensor-proxy libheif-plugin-aomenc | libheif-plugin-rav1e
+  | libheif-plugin-svtenc cracklib-runtime cups-pk-helper fwupd
+  gnome-bluetooth-sendto gnome-control-center-faces gnome-remote-desktop
+  gnome-user-docs libcanberra-pulse nm-connection-editor
+  | network-manager-gnome power-profiles-daemon rygel | rygel-tracker
+  system-config-printer-common gnome-keyring-pkcs11 systemd-oomd bolt
+  evolution-data-server switcheroo-control gir1.2-dbusmenu-glib-0.4 dirmngr
+  gpg-agent gstreamer1.0-x im-config aspell-en | aspell-dictionary
+  | aspell6a-dictionary libcanberra-gtk3-module default-libdecor-0-plugin-1
+  | libdecor-0-plugin-1 dmsetup enchant-2 gpg-wks-client gpgsm libgphoto2-l10n
+  fonts-droid-fallback gstreamer1.0-gl ibus-gtk3 libgtk-3-bin libgtk-4-bin
+  ibus-gtk4 usb.ids libheif-plugin-aomenc usbmuxd libmtp-runtime
+  libpaper-utils sane-airscan sane-utils ipp-usb libgdk-pixbuf2.0-bin
+  appstream apport-gtk apt-config-icons-hidpi baobab bluez-cups brltty
+  cloud-init cups-bsd cups-filters dracut firefox fonts-liberation
+  fonts-noto-color-emoji fonts-noto-core fonts-ubuntu fwupd-signed gamemode
+  gir1.2-gmenu-3.0 gnome-characters gnome-clocks gnome-disk-utility
+  gnome-font-viewer gnome-initial-setup gnome-logs gsettings-ubuntu-schemas
+  gst-audio-thumbnailer gst-video-thumbnailer gvfs-fuse hplip ibus-gtk
+  ibus-table kdump-tools laptop-detect libnss-mdns libpam-fprintd libpam-sss
+  libwmf-0.2-7-gtk loupe nautilus-sendto
+  network-manager-config-connectivity-ubuntu network-manager-openvpn-gnome
+  network-manager-pptp-gnome orca papers pcmciautils plymouth-theme-spinner
+  policykit-desktop-privileges printer-driver-brlaser printer-driver-c2esp
+  printer-driver-foo2zjs printer-driver-m2300w printer-driver-min12xxw
+  printer-driver-ptouch printer-driver-pxljr printer-driver-sag-gdi
+  printer-driver-splix ptyxis resources seahorse snapd speech-dispatcher
+  sysprof ubuntu-docs ubuntu-insights ubuntu-report whoopsie wsdd
+  xcursor-themes xdg-utils yaru-theme-gtk yaru-theme-icon yaru-theme-sound
+  ubuntu-pro-client-l10n dosfstools ntfs-3g exfatprogs xfonts-base xauth
+  docbook-xml
+The following NEW packages will be installed:
+  accountsservice acl adwaita-icon-theme alsa-base alsa-utils anacron
+  aptdaemon aptdaemon-data at-spi2-common at-spi2-core bc bsdextrautils
+  bubblewrap colord colord-data dconf-cli desktop-file-utils
+  dictionaries-common distro-info dmidecode dmz-cursor-theme eject
+  emacsen-common evolution-data-server-common fake-hwclock fonts-noto-cjk
+  fonts-urw-base35 foomatic-db-compressed-ppds fuse3 gcr gcr4 gdm3 geoclue-2.0
+  geocode-glib-common ghostscript gir1.2-accountsservice-1.0 gir1.2-adw-1
+  gir1.2-atk-1.0 gir1.2-atspi-2.0 gir1.2-freedesktop gir1.2-gck-2 gir1.2-gcr-4
+  gir1.2-gdesktopenums-3.0 gir1.2-gdkpixbuf-2.0 gir1.2-gdm-1.0
+  gir1.2-geoclue-2.0 gir1.2-girepository-3.0 gir1.2-glib-2.0
+  gir1.2-gnomeautoar-0.1 gir1.2-gnomebg-4.0 gir1.2-gnomebluetooth-3.0
+  gir1.2-gnomedesktop-3.0 gir1.2-gnomedesktop-4.0 gir1.2-gnomeqr-4.0
+  gir1.2-graphene-1.0 gir1.2-gstreamer-1.0 gir1.2-gtk-3.0 gir1.2-gtk-4.0
+  gir1.2-gweather-4.0 gir1.2-handy-1 gir1.2-harfbuzz-0.0 gir1.2-ibus-1.0
+  gir1.2-javascriptcoregtk-4.1 gir1.2-mutter-18 gir1.2-nm-1.0 gir1.2-nma4-1.0
+  gir1.2-packagekitglib-1.0 gir1.2-pango-1.0 gir1.2-polkit-1.0 gir1.2-rsvg-2.0
+  gir1.2-snapd-2 gir1.2-soup-3.0 gir1.2-upowerglib-1.0 gir1.2-vte-2.91
+  gir1.2-webkit2-4.1 gjs glycin-loaders glycin-thumbnailers
+  gnome-bluetooth-3-common gnome-calculator gnome-control-center
+  gnome-control-center-data gnome-desktop3-data gnome-keyring gnome-menus
+  gnome-online-accounts gnome-session-bin gnome-session-canberra
+  gnome-session-common gnome-settings-daemon gnome-settings-daemon-common
+  gnome-shell gnome-shell-common gnome-shell-ubuntu-extensions
+  gnome-system-monitor gnome-terminal gnome-terminal-data gnome-text-editor
+  gpg gpgconf groff-base gstreamer1.0-alsa gstreamer1.0-packagekit
+  gstreamer1.0-pipewire gstreamer1.0-plugins-base
+  gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-good gstreamer1.0-tools
+  gtk-update-icon-cache gvfs gvfs-backends gvfs-common gvfs-daemons gvfs-libs
+  heif-gdk-pixbuf heif-thumbnailer hicolor-icon-theme hunspell-en-us ibus
+  ibus-data inputattach iso-codes language-selector-common
+  language-selector-gnome libaa1 libaccountsservice0 libadwaita-1-0 libaom3
+  libappstream5 libaspell15 libassuan9 libatasmart4 libatk-adaptor
+  libatk-bridge2.0-0t64 libatk1.0-0t64 libatopology2t64 libatspi2.0-0t64
+  libavahi-glib1 libavc1394-0 libayatana-appindicator3-1 libayatana-ido3-0.4-0
+  libayatana-indicator3-7 libblockdev-crypto3 libblockdev-fs3
+  libblockdev-loop3 libblockdev-mdraid3 libblockdev-nvme3 libblockdev-part3
+  libblockdev-smart3 libblockdev-swap3 libblockdev-utils3 libblockdev3
+  libbytesize-common libbytesize1 libcaca0 libcairo-gobject-perl
+  libcairo-gobject2 libcairo-perl libcairo-script-interpreter2 libcairo2
+  libcairomm-1.16-1 libcamel-1.2-64t64 libcanberra-gtk3-0 libcanberra0
+  libcdio-cdda2t64 libcdio-paranoia2t64 libcdio19t64 libcdparanoia0
+  libcolord-gtk4-1t64 libcolord2 libcolorhug2 libcryptsetup12 libcue2
+  libdatrie1 libdbusmenu-glib4 libdbusmenu-gtk3-4 libdecor-0-0 libdee-1.0-4
+  libdeflate0 libdevmapper1.02.1 libdisplay-info3 libdv4t64 libecal-2.0-3
+  libedataserver-1.2-27t64 libeditorconfig0 libefivar1t64 libei1 libeis1
+  libenchant-2-2 libepoxy0 libexempi8 libexif12 libexiv2-28 libexiv2-data
+  libextutils-depends-perl libfdisk1 libfontenc1 libfreeaptx0 libfribidi0
+  libfuse3-4 libfyaml0 libgck-1-0 libgck-2-2 libgcr-4-4 libgcr-base-3-1
+  libgcr-ui-3-1 libgd3 libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common libgdm1
+  libgeoclue-2-0 libgeocode-glib-2-0 libgexiv2-2 libgif7 libgirepository-1.0-1
+  libgirepository-2.0-0 libgjs0 libglib-object-introspection-perl libglib-perl
+  libglib2.0-bin libglib2.0-data libglibmm-2.68-1t64 libglycin-2-0
+  libglycin-gtk4-2-0 libgnome-autoar-0-0 libgnome-bg-4-2t64
+  libgnome-bluetooth-3.0-13 libgnome-bluetooth-ui-3.0-13
+  libgnome-desktop-3-20t64 libgnome-desktop-4-2t64 libgnome-qr-4-0
+  libgoa-1.0-0b libgoa-1.0-common libgoa-backend-1.0-2 libgpgme45 libgpgmepp7
+  libgphoto2-6t64 libgphoto2-port12t64 libgpm2 libgraphene-1.0-0 libgs-common
+  libgs10 libgs10-common libgsf-1-114 libgsf-1-common libgsound0t64
+  libgstreamer-gl1.0-0 libgstreamer-plugins-base1.0-0
+  libgstreamer-plugins-extra1.0-0 libgstreamer1.0-0 libgtk-3-0t64
+  libgtk-3-common libgtk-4-1 libgtk-4-common libgtk3-perl libgtkmm-4.0-0
+  libgtksourceview-5-0 libgtksourceview-5-common libgtop-2.0-11
+  libgtop2-common libgusb2a libgweather-4-0t64 libgweather-4-common
+  libgxps2t64 libhandy-1-0 libharfbuzz-gobject0 libharfbuzz-icu0
+  libharfbuzz-subset0 libheif-plugin-aomdec libheif1 libhunspell-1.7-0
+  libhwy1t64 libhyphen0 libibus-1.0-5 libical3t64 libidn12 libiec61883-0
+  libieee1284-3t64 libijs-0.35 libimagequant0 libimobiledevice-1.0-6
+  libimobiledevice-glue-1.0-0 libinih1 libinireader0 libinput-tools
+  libinsights0 libjavascriptcoregtk-4.1-0 libjavascriptcoregtk-6.0-1 libjbig0
+  libjbig2dec0 libjson-c5 libjxl-gdk-pixbuf libjxl0.11 libksba8 liblc3-1
+  liblcms2-2 libldacbt-abr2 libldacbt-enc2 libldb2 liblerc4 liblmdb0 liblsof0
+  libltdl7 liblzo2-2 libmalcontent-0-0 libmalcontent-common libmozjs-140-0
+  libmsgraph-1-1 libmtp-common libmtp9t64 libmutter-18-0
+  libnautilus-extension4 libncurses6 libnfs14 libnma-common libnma-gtk4-0
+  libnotify-bin libnotify4 libnpth0t64 libnspr4 libnss-systemd libnss3
+  libnvme1t64 liboeffis1 libopenjp2-7 liborc-0.4-0t64 libpackagekit-glib2-18
+  libpam-gnome-keyring libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0
+  libpangomm-2.48-1t64 libpangoxft-1.0-0 libpaper2 libparted2t64 libpci3
+  libpipeline1 libpixman-1-0 libplist-2.0-4 libpoppler-glib8t64 libpoppler156
+  libpopt0 libportal-gtk4-1 libportal1 libpulse-mainloop-glib0 libraw1394-11
+  librest-1.0-0 librsvg2-2 librsvg2-common libsamplerate0 libsane-common
+  libsane1 libsasl2-modules libsbc1 libsecret-1-0 libsecret-common
+  libsharpyuv0 libshout3 libsigc++-3.0-0 libsimdutf31 libsmbclient0
+  libsnmp-base libsnmp40t64 libspa-0.2-bluetooth libspeex1 libspelling-1-2
+  libspelling-common libstartup-notification0 libstemmer0d libtag2 libtalloc2
+  libtdb1 libtevent0t64 libtext-iconv-perl libthai-data libthai0 libtheora1
+  libtheoradec2 libtheoraenc2 libtiff6 libtinysparql-3.0-0
+  libtotem-plparser-common libtotem-plparser18 libtwolame0 libuchardet0
+  libudisks2-0 libunity-protocol-private0 libunity-scopes-json-def-desktop
+  libunity9 libupower-glib3 libusbmuxd-2.0-7 libv4l-0t64 libv4lconvert0t64
+  libva-drm2 libva2 libvisual-0.4-0 libvolume-key1 libvorbisfile3 libvpx12
+  libvte-2.91-0 libvte-2.91-common libwavpack1 libwayland-server0 libwbclient0
+  libwebkit2gtk-4.1-0 libwebkitgtk-6.0-4 libwebp7 libwebpdemux2 libwebpmux3
+  libwhoopsie-preferences0 libwhoopsie0 libxaw7 libxcb-res0 libxcomposite1
+  libxcursor1 libxcvt0 libxdamage1 libxfixes3 libxfont2 libxft2 libxi6
+  libxinerama1 libxkbfile1 libxkbregistry0 libxmlb2 libxmu6 libxmuu1 libxpm4
+  libxrandr2 libxrender1 libxres1 libxslt1.1 libxt6t64 libxtst6 libyelp-1-0
+  linux-sound-base localsearch lsof man-db mesa-utils mesa-utils-bin mokutil
+  mutter-common mutter-common-bin nautilus nautilus-data openprinting-ppds
+  p11-kit p11-kit-modules packagekit parted pci.ids pciutils picocom
+  pinentry-gnome3 pipewire-alsa pipewire-audio pkexec poppler-data
+  printer-driver-pnm2ppa python3-aptdaemon python3-aptdaemon.gtk3widgets
+  python3-autocommand python3-bcrypt python3-blinker python3-click
+  python3-cryptography python3-debconf python3-debian python3-defer
+  python3-distro python3-distupgrade python3-gi python3-httplib2
+  python3-ibus-1.0 python3-inflect python3-jaraco.context
+  python3-jaraco.functools python3-jaraco.text python3-jwt
+  python3-launchpadlib python3-lazr.restfulclient python3-lazr.uri
+  python3-libevdev python3-more-itertools python3-oauthlib
+  python3-pkg-resources python3-pyparsing python3-pyudev python3-setuptools
+  python3-software-properties python3-typeguard python3-typing-extensions
+  python3-update-manager python3-wadllib python3-xkit python3-zipp samba-libs
+  screen software-properties-common sound-theme-freedesktop spice-vdagent
+  tecla tinysparql ubuntu-advantage-desktop-daemon ubuntu-desktop-minimal
+  ubuntu-drivers-common ubuntu-pro-client ubuntu-release-upgrader-core
+  ubuntu-release-upgrader-gtk ubuntu-session ubuntu-settings ubuntu-wallpapers
+  ubuntu-wallpapers-resolute udisks2 unzip update-manager update-manager-core
+  update-notifier update-notifier-common upower webp-pixbuf-loader
+  whoopsie-preferences x11-xkb-utils x11-xserver-utils xdg-dbus-proxy
+  xdg-desktop-portal xdg-desktop-portal-gnome xdg-desktop-portal-gtk
+  xdg-terminal-exec xdg-user-dirs xdg-user-dirs-gtk xfonts-encodings
+  xfonts-utils xserver-common xwayland yaru-theme-gnome-shell yelp yelp-xsl
+  zenity zenity-common zip
+The following packages will be upgraded:
+  libsoup-3.0-0 libsoup-3.0-common python3-distro-info
+3 upgraded, 542 newly installed, 0 to remove and 21 not upgraded.
+Inst iso-codes (4.20.1-1 Ubuntu:26.04/resolute [all])
+Inst libaccountsservice0 (23.13.9-8ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst accountsservice (23.13.9-8ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst language-selector-common (0.228build1 Ubuntu:26.04/resolute [all])
+Inst libsane-common (1.4.0-1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst poppler-data (0.4.12-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-debconf (1.5.92 Ubuntu:26.04/resolute [all])
+Inst python3-debian (1.0.1ubuntu2 Ubuntu:26.04/resolute [all])
+Inst python3-distro-info [1.15] (1.15ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Inst python3-distupgrade (1:26.04.27 Ubuntu:26.04/resolute-updates [all]) []
+Inst python3-update-manager (1:26.04.5 Ubuntu:26.04/resolute [all])
+Inst libjson-c5 (0.18+ds-3 Ubuntu:26.04/resolute [arm64])
+Inst distro-info (1.15ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst ubuntu-pro-client (38ubuntu0~26.04 Ubuntu:26.04/resolute-updates [arm64])
+Inst screen (4.9.1-3ubuntu2 Ubuntu:26.04/resolute [arm64])
+Inst ubuntu-release-upgrader-core (1:26.04.27 Ubuntu:26.04/resolute-updates [all])
+Inst update-manager-core (1:26.04.5 Ubuntu:26.04/resolute [all])
+Inst update-notifier-common (3.207.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst eject (2.41.3-3ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-glib-2.0 (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libgirepository-2.0-0 (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-girepository-3.0 (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libdevmapper1.02.1 (2:1.02.205-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst libcryptsetup12 (2:2.8.4-1ubuntu4 Ubuntu:26.04/resolute [arm64])
+Inst libfribidi0 (1.0.16-5 Ubuntu:26.04/resolute [arm64])
+Inst libglib2.0-data (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libnss-systemd (259.9-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst libpopt0 (1.19+dfsg-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libtext-iconv-perl (1.7-8.1 Ubuntu:26.04/resolute [arm64])
+Inst python3-gi (3.56.2-1 Ubuntu:26.04/resolute [arm64])
+Inst xdg-user-dirs (0.19-1 Ubuntu:26.04/resolute [arm64])
+Inst bsdextrautils (2.41.3-3ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst dmidecode (3.6-2ubuntu1 Ubuntu:26.04/resolute-updates [arm64])
+Inst libfuse3-4 (3.18.2-1 Ubuntu:26.04/resolute [arm64])
+Inst fuse3 (3.18.2-1 Ubuntu:26.04/resolute [arm64])
+Inst libuchardet0 (0.0.8-2 Ubuntu:26.04/resolute [arm64])
+Inst groff-base (1.23.0-10 Ubuntu:26.04/resolute [arm64])
+Inst libgpm2 (1.20.7-12build1 Ubuntu:26.04/resolute [arm64])
+Inst liblmdb0 (0.9.31-1build2 Ubuntu:26.04/resolute [arm64])
+Inst liblsof0 (4.99.4+dfsg-2build2 Ubuntu:26.04/resolute [arm64])
+Inst libncurses6 (6.6+20251231-1 Ubuntu:26.04/resolute [arm64])
+Inst libparted2t64 (3.6-6 Ubuntu:26.04/resolute [arm64])
+Inst pci.ids (0.0~2026.02.12-1 Ubuntu:26.04/resolute [all])
+Inst libpci3 (1:3.14.0-1build2 Ubuntu:26.04/resolute [arm64])
+Inst libpipeline1 (1.5.8-2 Ubuntu:26.04/resolute [arm64])
+Inst libxmuu1 (2:1.1.3-4 Ubuntu:26.04/resolute [arm64])
+Inst lsof (4.99.4+dfsg-2build2 Ubuntu:26.04/resolute [arm64])
+Inst man-db (2.13.1-1build1 Ubuntu:26.04/resolute [arm64])
+Inst parted (3.6-6 Ubuntu:26.04/resolute [arm64])
+Inst pciutils (1:3.14.0-1build2 Ubuntu:26.04/resolute [arm64])
+Inst acl (2.3.2-2 Ubuntu:26.04/resolute [arm64])
+Inst bubblewrap (0.11.1-1ubuntu0.3 Ubuntu:26.04/resolute-security [arm64])
+Inst libpixman-1-0 (0.46.4-1 Ubuntu:26.04/resolute [arm64])
+Inst libxrender1 (1:0.9.12-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libcairo2 (1.18.4-3 Ubuntu:26.04/resolute [arm64])
+Inst libsharpyuv0 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Inst libaom3 (3.13.1-2ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libheif-plugin-aomdec (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64]) []
+Inst libheif1 (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libhwy1t64 (1.3.0-2 Ubuntu:26.04/resolute [arm64])
+Inst liblcms2-2 (2.17-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libjxl0.11 (0.11.1-6ubuntu4.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libcairo-gobject2 (1.18.4-3 Ubuntu:26.04/resolute [arm64])
+Inst libthai-data (0.1.30-1 Ubuntu:26.04/resolute [all])
+Inst libdatrie1 (0.2.14-1 Ubuntu:26.04/resolute [arm64])
+Inst libthai0 (0.1.30-1 Ubuntu:26.04/resolute [arm64])
+Inst libpango-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libpangoft2-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libpangocairo-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Inst librsvg2-2 (2.61.3+dfsg-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64]) []
+Inst glycin-loaders (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64]) []
+Inst libglycin-2-0 (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64]) []
+Inst glycin-thumbnailers (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64]) []
+Inst libgdk-pixbuf2.0-common (2.44.5+dfsg-4ubuntu1 Ubuntu:26.04/resolute [all]) []
+Inst libgdk-pixbuf-2.0-0 (2.44.5+dfsg-4ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gtk-update-icon-cache (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst hicolor-icon-theme (0.18-2build1 Ubuntu:26.04/resolute [all])
+Inst adwaita-icon-theme (50.0-1 Ubuntu:26.04/resolute [all])
+Inst linux-sound-base (1.0.25+dfsg-0ubuntu9 Ubuntu:26.04/resolute [all])
+Inst alsa-base (1.0.25+dfsg-0ubuntu9 Ubuntu:26.04/resolute [all])
+Inst libatopology2t64 (1.2.15.3-1ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libsamplerate0 (0.2.2-4build2 Ubuntu:26.04/resolute [arm64])
+Inst alsa-utils (1.2.15.2-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst anacron (2.3-45ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst at-spi2-common (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Inst libxi6 (2:1.8.2-2 Ubuntu:26.04/resolute [arm64])
+Inst libxres1 (2:1.2.1-1build2 Ubuntu:26.04/resolute [arm64])
+Inst libatspi2.0-0t64 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst libxtst6 (2:1.2.5-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst at-spi2-core (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst bc (1.07.1-4build1 Ubuntu:26.04/resolute [arm64])
+Inst colord-data (1.4.8-3 Ubuntu:26.04/resolute [all])
+Inst libcolord2 (1.4.8-3 Ubuntu:26.04/resolute [arm64])
+Inst libgusb2a (0.4.9-7 Ubuntu:26.04/resolute [arm64])
+Inst libcolorhug2 (1.4.8-3 Ubuntu:26.04/resolute [arm64])
+Inst libexif12 (0.6.25-2ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libimagequant0 (4.4.1-1 Ubuntu:26.04/resolute [arm64])
+Inst libdeflate0 (1.23-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libjbig0 (2.1-6.1ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst liblerc4 (4.0.0+ds-5ubuntu2 Ubuntu:26.04/resolute [arm64])
+Inst libwebp7 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Inst libtiff6 (4.7.0-3ubuntu5 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libxpm4 (1:3.5.17-1ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libgd3 (2.3.3-13ubuntu2 Ubuntu:26.04/resolute [arm64])
+Inst libltdl7 (2.5.4-9 Ubuntu:26.04/resolute [arm64])
+Inst libgphoto2-port12t64 (2.5.33-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libgphoto2-6t64 (2.5.33-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libieee1284-3t64 (0.2.11-14.1build2 Ubuntu:26.04/resolute [arm64])
+Inst libassuan9 (3.0.2-2build1 Ubuntu:26.04/resolute [arm64])
+Inst gpgconf (2.4.8-4ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libksba8 (1.6.7-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libnpth0t64 (1.8-3build1 Ubuntu:26.04/resolute [arm64])
+Inst gpg (2.4.8-4ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libgpgme45 (2.0.1-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libgpgmepp7 (2.0.0-2 Ubuntu:26.04/resolute [arm64])
+Inst libnspr4 (2:4.38.2-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libnss3 (2:3.120-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libopenjp2-7 (2.5.4-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libpoppler156 (26.01.0-2ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libpoppler-glib8t64 (26.01.0-2ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libsnmp-base (5.9.4+dfsg-2ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libsnmp40t64 (5.9.4+dfsg-2ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libv4lconvert0t64 (1.32.0-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libv4l-0t64 (1.32.0-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libsane1 (1.4.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst colord (1.4.8-3 Ubuntu:26.04/resolute [arm64])
+Inst dconf-cli (0.49.0-4 Ubuntu:26.04/resolute [arm64])
+Inst desktop-file-utils (0.28-1build1 Ubuntu:26.04/resolute [arm64])
+Inst emacsen-common (3.0.8build1 Ubuntu:26.04/resolute [all])
+Inst dictionaries-common (1.31.4 Ubuntu:26.04/resolute [all])
+Inst dmz-cursor-theme (0.4.5.3build1 Ubuntu:26.04/resolute [all])
+Inst evolution-data-server-common (3.56.2-8 Ubuntu:26.04/resolute [all])
+Inst fonts-noto-cjk (1:20240730+repack1-1build1 Ubuntu:26.04/resolute [all])
+Inst libfontenc1 (1:1.1.8-1build2 Ubuntu:26.04/resolute [arm64])
+Inst xfonts-encodings (1:1.0.5-0ubuntu3 Ubuntu:26.04/resolute [all])
+Inst xfonts-utils (1:7.7+7build1 Ubuntu:26.04/resolute [arm64])
+Inst fonts-urw-base35 (20200910-8build1 Ubuntu:26.04/resolute [all])
+Inst foomatic-db-compressed-ppds (20250819-1build1 Ubuntu:26.04/resolute [all])
+Inst libgck-2-2 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Inst libgcr-4-4 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Inst liblzo2-2 (2.10-3build2 Ubuntu:26.04/resolute [arm64])
+Inst libcairo-script-interpreter2 (1.18.4-3 Ubuntu:26.04/resolute [arm64])
+Inst libepoxy0 (1.5.10-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libgraphene-1.0-0 (1.10.8-5build1 Ubuntu:26.04/resolute [arm64])
+Inst libgstreamer1.0-0 (1.28.2-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst liborc-0.4-0t64 (1:0.4.42-2 Ubuntu:26.04/resolute [arm64])
+Inst libgstreamer-plugins-base1.0-0 (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libgstreamer-gl1.0-0 (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libva2 (2.23.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libva-drm2 (2.23.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libgstreamer-plugins-extra1.0-0 (1.28.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libharfbuzz-subset0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Inst libxfixes3 (1:6.0.0-2build2 Ubuntu:26.04/resolute [arm64])
+Inst libxcursor1 (1:1.2.3-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libxdamage1 (1:1.1.7-1 Ubuntu:26.04/resolute [arm64])
+Inst libxinerama1 (2:1.1.4-3build2 Ubuntu:26.04/resolute [arm64])
+Inst libxrandr2 (2:1.5.4-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libgtk-4-common (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [all])
+Inst libgtk-4-1 (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libsecret-common (0.21.7-2build1 Ubuntu:26.04/resolute [all])
+Inst libsecret-1-0 (0.21.7-2build1 Ubuntu:26.04/resolute [arm64])
+Inst gcr4 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64]) []
+Inst libgck-1-0 (3.41.2-6 Ubuntu:26.04/resolute [arm64]) []
+Inst libgcr-base-3-1 (3.41.2-6 Ubuntu:26.04/resolute [arm64]) []
+Inst libatk1.0-0t64 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64]) []
+Inst libatk-bridge2.0-0t64 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64]) []
+Inst libxcomposite1 (1:0.4.6-1build1 Ubuntu:26.04/resolute [arm64]) []
+Inst libgtk-3-common (3.24.52-0ubuntu1 Ubuntu:26.04/resolute [all]) []
+Inst libgtk-3-0t64 (3.24.52-0ubuntu1 Ubuntu:26.04/resolute [arm64]) []
+Inst libgcr-ui-3-1 (3.41.2-6 Ubuntu:26.04/resolute [arm64]) []
+Inst gcr (3.41.2-6 Ubuntu:26.04/resolute [arm64])
+Inst libgdm1 (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-gdm-1.0 (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst gnome-desktop3-data (44.5-1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst libxkbregistry0 (1.13.1-1 Ubuntu:26.04/resolute [arm64])
+Inst libgnome-desktop-4-2t64 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-session-bin (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst gnome-session-common (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Inst gnome-settings-daemon-common (50.0-1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst libfreeaptx0 (0.2.2-1build1 Ubuntu:26.04/resolute [arm64])
+Inst liblc3-1 (1.1.3+dfsg-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libldacbt-enc2 (2.0.2.3+git20200429+ed310a0-5build1 Ubuntu:26.04/resolute [arm64])
+Inst libldacbt-abr2 (2.0.2.3+git20200429+ed310a0-5build1 Ubuntu:26.04/resolute [arm64])
+Inst libsbc1 (2.1-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libspa-0.2-bluetooth (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst pipewire-alsa (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst pipewire-audio (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [all])
+Inst libtdb1 (2:1.4.14+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libvorbisfile3 (1.3.7-3build2 Ubuntu:26.04/resolute [arm64])
+Inst sound-theme-freedesktop (0.8-7build1 Ubuntu:26.04/resolute [all])
+Inst libcanberra0 (0.30-18ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst libavahi-glib1 (0.8-18ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libnotify4 (0.8.8-1 Ubuntu:26.04/resolute [arm64])
+Inst libsoup-3.0-common [3.6.6-1ubuntu0.1] (3.6.6-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libsoup-3.0-0 [3.6.6-1ubuntu0.1] (3.6.6-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst geoclue-2.0 (2.7.2-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst libgeoclue-2-0 (2.7.2-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst geocode-glib-common (3.26.4-3 Ubuntu:26.04/resolute [all])
+Inst libgeocode-glib-2-0 (3.26.4-3 Ubuntu:26.04/resolute [arm64])
+Inst libgweather-4-common (4.4.4-4 Ubuntu:26.04/resolute [all])
+Inst libgweather-4-0t64 (4.4.4-4 Ubuntu:26.04/resolute [arm64])
+Inst libpulse-mainloop-glib0 (1:17.0+dfsg1-2ubuntu4 Ubuntu:26.04/resolute [arm64])
+Inst libupower-glib3 (1.91.1-1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-settings-daemon (50.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-accountsservice-1.0 (23.13.9-8ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-freedesktop (1.86.0-6build1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gdkpixbuf-2.0 (2.44.5+dfsg-4ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-graphene-1.0 (1.10.8-5build1 Ubuntu:26.04/resolute [arm64])
+Inst libharfbuzz-gobject0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-harfbuzz-0.0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Inst libxft2 (2.3.6-1build2 Ubuntu:26.04/resolute [arm64])
+Inst libpangoxft-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-pango-1.0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gtk-4.0 (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libfyaml0 (0.9.4-1 Ubuntu:26.04/resolute [arm64])
+Inst libstemmer0d (3.0.1-1 Ubuntu:26.04/resolute [arm64])
+Inst libxmlb2 (0.3.24-2 Ubuntu:26.04/resolute [arm64])
+Inst libappstream5 (1.1.2-1 Ubuntu:26.04/resolute [arm64])
+Inst libadwaita-1-0 (1.9.1-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-adw-1 (1.9.1-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-atk-1.0 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-atspi-2.0 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-gck-2 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gcr-4 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gdesktopenums-3.0 (50.0-1ubuntu2 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-geoclue-2.0 (2.7.2-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gnomedesktop-4.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libgnome-bg-4-2t64 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gnomebg-4.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libgnome-qr-4-0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gnomeqr-4.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-bluetooth-3-common (47.1-5 Ubuntu:26.04/resolute [all])
+Inst libgnome-bluetooth-3.0-13 (47.1-5 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gnomebluetooth-3.0 (47.1-5 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gstreamer-1.0 (1.28.2-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-gweather-4.0 (4.4.4-4 Ubuntu:26.04/resolute [arm64])
+Inst libibus-1.0-5 (1.5.34~rc2-1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-ibus-1.0 (1.5.34~rc2-1 Ubuntu:26.04/resolute [arm64])
+Inst mutter-common (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [all])
+Inst mutter-common-bin (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [arm64])
+Inst libdisplay-info3 (0.3.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libeis1 (1.5.0-3 Ubuntu:26.04/resolute [arm64])
+Inst libstartup-notification0 (0.12-8build1 Ubuntu:26.04/resolute [arm64])
+Inst libwayland-server0 (1.24.0-2 Ubuntu:26.04/resolute [arm64])
+Inst libxcb-res0 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libmutter-18-0 (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-mutter-18 (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-nm-1.0 (1.54.3-2ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libnma-common (1.10.6-7 Ubuntu:26.04/resolute [all])
+Inst libnma-gtk4-0 (1.10.6-7 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-nma4-1.0 (1.10.6-7 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-polkit-1.0 (127-2ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-rsvg-2.0 (2.61.3+dfsg-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-soup-3.0 (3.6.6-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-upowerglib-1.0 (1.91.1-1 Ubuntu:26.04/resolute [arm64])
+Inst libmozjs-140-0 (140.8.0-4 Ubuntu:26.04/resolute [arm64])
+Inst libgjs0 (1.88.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gjs (1.88.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-control-center-data (1:50.3-0ubuntu0.2 Ubuntu:26.04/resolute-updates [all])
+Inst libgoa-1.0-common (3.58.0-1 Ubuntu:26.04/resolute [all])
+Inst libgoa-1.0-0b (3.58.0-1 Ubuntu:26.04/resolute [arm64])
+Inst librest-1.0-0 (0.10.2-1 Ubuntu:26.04/resolute [arm64])
+Inst libgoa-backend-1.0-2 (3.58.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-online-accounts (3.58.0-1 Ubuntu:26.04/resolute [arm64])
+Inst heif-gdk-pixbuf (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst heif-thumbnailer (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-gtk-3.0 (3.24.52-0ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libpackagekit-glib2-18 (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-packagekitglib-1.0 (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst python3-defer (1.0.6-2.1ubuntu2 Ubuntu:26.04/resolute [all])
+Inst python3-autocommand (2.2.2-4 Ubuntu:26.04/resolute [all])
+Inst python3-more-itertools (10.8.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-typing-extensions (4.15.0-2 Ubuntu:26.04/resolute [all])
+Inst python3-typeguard (4.4.4-2 Ubuntu:26.04/resolute [all])
+Inst python3-inflect (7.5.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-jaraco.context (6.0.1-2 Ubuntu:26.04/resolute [all])
+Inst python3-jaraco.functools (4.1.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-pkg-resources (78.1.1-0.1build1 Ubuntu:26.04/resolute [all])
+Inst python3-aptdaemon (2.0.2build1 Ubuntu:26.04/resolute [all]) []
+Inst aptdaemon (2.0.2build1 Ubuntu:26.04/resolute [all])
+Inst aptdaemon-data (2.0.2build1 Ubuntu:26.04/resolute [all])
+Inst libvte-2.91-common (0.84.0-2 Ubuntu:26.04/resolute [arm64])
+Inst libsimdutf31 (8.0.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libvte-2.91-0 (0.84.0-2 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-vte-2.91 (0.84.0-2 Ubuntu:26.04/resolute [arm64])
+Inst python3-aptdaemon.gtk3widgets (2.0.2build1 Ubuntu:26.04/resolute [all])
+Inst language-selector-gnome (0.228build1 Ubuntu:26.04/resolute [all])
+Inst libjxl-gdk-pixbuf (0.11.1-6ubuntu4.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst tecla (49.0-2 Ubuntu:26.04/resolute [arm64])
+Inst libplist-2.0-4 (2.7.0+git20250820-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libimobiledevice-glue-1.0-0 (1.3.2-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libusbmuxd-2.0-7 (2.1.1-1 Ubuntu:26.04/resolute [arm64])
+Inst libimobiledevice-1.0-6 (1.4.0-1build1 Ubuntu:26.04/resolute [arm64])
+Inst upower (1.91.1-1 Ubuntu:26.04/resolute [arm64])
+Inst libwebpdemux2 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Inst libwebpmux3 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Inst webp-pixbuf-loader (0.2.7-3 Ubuntu:26.04/resolute [arm64])
+Inst libwhoopsie-preferences0 (23build4 Ubuntu:26.04/resolute [arm64])
+Inst libwhoopsie0 (0.2.82ubuntu Ubuntu:26.04/resolute [arm64])
+Inst whoopsie-preferences (23build4 Ubuntu:26.04/resolute [arm64])
+Inst libcolord-gtk4-1t64 (0.3.1-2 Ubuntu:26.04/resolute [arm64])
+Inst libgsound0t64 (1.0.3-4 Ubuntu:26.04/resolute [arm64])
+Inst libgnome-bluetooth-ui-3.0-13 (47.1-5 Ubuntu:26.04/resolute [arm64])
+Inst libgtop2-common (2.41.3-2ubuntu1 Ubuntu:26.04/resolute [all])
+Inst libgtop-2.0-11 (2.41.3-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libinsights0 (0.9.3ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst libmalcontent-common (0.14.0-0ubuntu1.2 Ubuntu:26.04/resolute-updates [all])
+Inst libmalcontent-0-0 (0.14.0-0ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libtalloc2 (2:2.4.3+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libtevent0t64 (2:0.17.1+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libldb2 (2:2.11.0+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libwbclient0 (2:4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst samba-libs (2:4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libsmbclient0 (2:4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libudisks2-0 (2.10.91-1ubuntu2.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gnome-control-center (1:50.3-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gnome-shell-common (50.1-0ubuntu1.5 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst gstreamer1.0-pipewire (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libglib2.0-bin (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst ubuntu-wallpapers-resolute (26.04.2 Ubuntu:26.04/resolute [all])
+Inst ubuntu-wallpapers (26.04.2 Ubuntu:26.04/resolute [all])
+Inst libcamel-1.2-64t64 (3.56.2-8 Ubuntu:26.04/resolute [arm64])
+Inst libedataserver-1.2-27t64 (3.56.2-8 Ubuntu:26.04/resolute [arm64])
+Inst libical3t64 (3.0.20-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libecal-2.0-3 (3.56.2-8 Ubuntu:26.04/resolute [arm64])
+Inst libgnome-autoar-0-0 (0.4.5-5 Ubuntu:26.04/resolute [arm64])
+Inst gnome-shell (50.1-0ubuntu1.5 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-gnomeautoar-0.1 (0.4.5-5 Ubuntu:26.04/resolute [arm64])
+Inst libgnome-desktop-3-20t64 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-gnomedesktop-3.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gir1.2-snapd-2 (1.72-0ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst gnome-shell-ubuntu-extensions (50.26.04.8ubuntu Ubuntu:26.04/resolute-updates [all])
+Inst gvfs-common (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst gvfs-libs (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libblockdev-utils3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libvolume-key1 (0.3.12-10build2 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-crypto3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-fs3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-loop3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libbytesize-common (2.12-1 Ubuntu:26.04/resolute [all])
+Inst libbytesize1 (2.12-1 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-mdraid3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libnvme1t64 (1.16.1-4 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-nvme3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libfdisk1 (2.41.3-3ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libblockdev-part3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-swap3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libatasmart4 (0.19-6 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev-smart3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libblockdev3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Inst udisks2 (2.10.91-1ubuntu2.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gvfs-daemons (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gvfs (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libcdio19t64 (2.2.0-4build1 Ubuntu:26.04/resolute [arm64])
+Inst libcdio-cdda2t64 (10.2+2.0.2-2 Ubuntu:26.04/resolute [arm64])
+Inst libcdio-paranoia2t64 (10.2+2.0.2-2 Ubuntu:26.04/resolute [arm64])
+Inst libmsgraph-1-1 (0.3.3-3build1 Ubuntu:26.04/resolute [arm64])
+Inst libmtp-common (1.1.22-1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst libmtp9t64 (1.1.22-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libnfs14 (5.0.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gvfs-backends (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libnautilus-extension4 (1:50.2.2-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst nautilus-data (1:50.2.2-0ubuntu0.2 Ubuntu:26.04/resolute-updates [all])
+Inst libtinysparql-3.0-0 (3.11.0-1 Ubuntu:26.04/resolute [arm64])
+Inst tinysparql (3.11.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libcue2 (2.2.1-4.2 Ubuntu:26.04/resolute [arm64])
+Inst libexempi8 (2.6.6-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libinih1 (61-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libinireader0 (61-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libexiv2-data (0.28.8+dfsg-1 Ubuntu:26.04/resolute [all])
+Inst libexiv2-28 (0.28.8+dfsg-1 Ubuntu:26.04/resolute [arm64])
+Inst libgexiv2-2 (0.14.6-2 Ubuntu:26.04/resolute [arm64])
+Inst libgif7 (5.2.2-1ubuntu3.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libgsf-1-common (1.14.53-1.1 Ubuntu:26.04/resolute [all])
+Inst libgsf-1-114 (1.14.53-1.1 Ubuntu:26.04/resolute [arm64])
+Inst libgxps2t64 (0.3.2-6 Ubuntu:26.04/resolute [arm64])
+Inst libtotem-plparser-common (3.26.6-3 Ubuntu:26.04/resolute [all])
+Inst libtotem-plparser18 (3.26.6-3 Ubuntu:26.04/resolute [arm64])
+Inst localsearch (3.11.0-1ubuntu1.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst xdg-user-dirs-gtk (0.16-1 Ubuntu:26.04/resolute [arm64])
+Inst libdbusmenu-glib4 (18.10.20180917~bzr492+repack1-4build1 Ubuntu:26.04/resolute [arm64])
+Inst libglycin-gtk4-2-0 (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libportal-gtk4-1 (0.9.1-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libportal1 (0.9.1-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libdee-1.0-4 (1.2.7+17.10.20170616-8build1 Ubuntu:26.04/resolute [arm64])
+Inst libunity-protocol-private0 (7.1.4+19.04.20190319-6.1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libunity-scopes-json-def-desktop (7.1.4+19.04.20190319-6.1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst libunity9 (7.1.4+19.04.20190319-6.1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst nautilus (1:50.2.2-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libcdparanoia0 (3.10.2+debian-14ubuntu2 Ubuntu:26.04/resolute [arm64])
+Inst libtheoradec2 (1.2.0+dfsg-6 Ubuntu:26.04/resolute [arm64])
+Inst libtheoraenc2 (1.2.0+dfsg-6 Ubuntu:26.04/resolute [arm64])
+Inst libvisual-0.4-0 (0.4.2-4 Ubuntu:26.04/resolute [arm64])
+Inst gstreamer1.0-plugins-base (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libaa1 (1.4p5-51.1build1 Ubuntu:26.04/resolute [arm64])
+Inst libraw1394-11 (2.1.2-2build4 Ubuntu:26.04/resolute [arm64])
+Inst libavc1394-0 (0.5.4-5build4 Ubuntu:26.04/resolute [arm64])
+Inst libcaca0 (0.99.beta20-6ubuntu2.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libdv4t64 (1.0.0-17.1build2 Ubuntu:26.04/resolute [arm64])
+Inst libiec61883-0 (1.2.0-8 Ubuntu:26.04/resolute [arm64])
+Inst libspeex1 (1.2.1-3build1 Ubuntu:26.04/resolute [arm64])
+Inst libtheora1 (1.2.0+dfsg-6 Ubuntu:26.04/resolute [arm64])
+Inst libshout3 (2.4.6-1build3 Ubuntu:26.04/resolute [arm64])
+Inst libtag2 (2.2.1-3 Ubuntu:26.04/resolute [arm64])
+Inst libtwolame0 (0.4.0-2build4 Ubuntu:26.04/resolute [arm64])
+Inst libvpx12 (1.16.0-3 Ubuntu:26.04/resolute [arm64])
+Inst libwavpack1 (5.9.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gstreamer1.0-plugins-good (1.28.2-2ubuntu0.4 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst xdg-desktop-portal (1.21.1+ds-1ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst xdg-desktop-portal-gtk (1.15.3-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst xdg-desktop-portal-gnome (50.0-0ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libxt6t64 (1:1.2.1-1.3build1 Ubuntu:26.04/resolute [arm64])
+Inst libxmu6 (2:1.1.3-4 Ubuntu:26.04/resolute [arm64])
+Inst libxaw7 (2:1.0.16-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libxkbfile1 (1:1.1.0-1build5 Ubuntu:26.04/resolute [arm64])
+Inst x11-xkb-utils (7.7+9build1 Ubuntu:26.04/resolute [arm64])
+Inst xserver-common (2:21.1.22-1ubuntu1.3 Ubuntu:26.04/resolute-updates [all])
+Inst libdecor-0-0 (0.2.5-1 Ubuntu:26.04/resolute [arm64])
+Inst libei1 (1.5.0-3 Ubuntu:26.04/resolute [arm64])
+Inst liboeffis1 (1.5.0-3 Ubuntu:26.04/resolute [arm64])
+Inst libxcvt0 (0.1.3-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libxfont2 (1:2.0.6-2ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst xwayland (2:24.1.10-1 Ubuntu:26.04/resolute [arm64])
+Inst yaru-theme-gnome-shell (26.04.5.1ubuntu Ubuntu:26.04/resolute [all])
+Inst ubuntu-session (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Inst gnome-terminal-data (3.58.0-1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst libhandy-1-0 (1.8.3-3build1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-terminal (3.58.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst librsvg2-common (2.61.3+dfsg-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst x11-xserver-utils (7.7+11build1 Ubuntu:26.04/resolute [arm64])
+Inst gdm3 (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst libgs-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libgs10-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libidn12 (1.43-2ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libijs-0.35 (0.35-16 Ubuntu:26.04/resolute [arm64])
+Inst libjbig2dec0 (0.20-1ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libpaper2 (2.2.5-0.3maysync1 Ubuntu:26.04/resolute [arm64])
+Inst libgs10 (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst ghostscript (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gir1.2-handy-1 (1.8.3-3build1 Ubuntu:26.04/resolute [arm64])
+Inst libjavascriptcoregtk-4.1-0 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-javascriptcoregtk-4.1 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst xdg-dbus-proxy (0.1.7-1 Ubuntu:26.04/resolute [arm64])
+Inst hunspell-en-us (1:2020.12.07-4build1 Ubuntu:26.04/resolute [all])
+Inst libaspell15 (0.60.8.2-3 Ubuntu:26.04/resolute [arm64])
+Inst libhunspell-1.7-0 (1.7.2+really1.7.2-11 Ubuntu:26.04/resolute [arm64])
+Inst libenchant-2-2 (2.8.2+dfsg1-3build1 Ubuntu:26.04/resolute [arm64])
+Inst libharfbuzz-icu0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Inst libhyphen0 (2.8.8-7build4 Ubuntu:26.04/resolute [arm64])
+Inst libxslt1.1 (1.1.45-0.1 Ubuntu:26.04/resolute [arm64])
+Inst libwebkit2gtk-4.1-0 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gir1.2-webkit2-4.1 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libgtksourceview-5-common (5.18.0-3 Ubuntu:26.04/resolute [all])
+Inst libgtksourceview-5-0 (5.18.0-3 Ubuntu:26.04/resolute [arm64])
+Inst gnome-calculator (1:50.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst p11-kit-modules (0.26.2-2 Ubuntu:26.04/resolute [arm64])
+Inst p11-kit (0.26.2-2 Ubuntu:26.04/resolute [arm64])
+Inst pinentry-gnome3 (1.3.2-3ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-keyring (50.0-1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-menus (3.38.1-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst libcanberra-gtk3-0 (0.30-18ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst gnome-session-canberra (0.30-18ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst libsigc++-3.0-0 (3.6.0-2build1 Ubuntu:26.04/resolute [arm64])
+Inst libglibmm-2.68-1t64 (2.86.0-7 Ubuntu:26.04/resolute [arm64])
+Inst libcairomm-1.16-1 (1.18.0-3 Ubuntu:26.04/resolute [arm64])
+Inst libpangomm-2.48-1t64 (2.56.1-2 Ubuntu:26.04/resolute [arm64])
+Inst libgtkmm-4.0-0 (4.20.0-1build1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-system-monitor (49.1-2 Ubuntu:26.04/resolute [arm64])
+Inst libeditorconfig0 (0.12.10+~0.17.1-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libspelling-common (0.4.9-1build1 Ubuntu:26.04/resolute [all])
+Inst libspelling-1-2 (0.4.9-1build1 Ubuntu:26.04/resolute [arm64])
+Inst gnome-text-editor (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst gstreamer1.0-alsa (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst packagekit (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gstreamer1.0-packagekit (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst gstreamer1.0-tools (1.28.2-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst gstreamer1.0-plugins-base-apps (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst libdbusmenu-gtk3-4 (18.10.20180917~bzr492+repack1-4build1 Ubuntu:26.04/resolute [arm64])
+Inst ibus-data (1.5.34~rc2-1 Ubuntu:26.04/resolute [all])
+Inst python3-ibus-1.0 (1.5.34~rc2-1 Ubuntu:26.04/resolute [all])
+Inst ibus (1.5.34~rc2-1 Ubuntu:26.04/resolute [arm64])
+Inst libatk-adaptor (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Inst libayatana-ido3-0.4-0 (0.10.4-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libayatana-indicator3-7 (0.9.4-2 Ubuntu:26.04/resolute [arm64])
+Inst libayatana-appindicator3-1 (0.5.94-1build1 Ubuntu:26.04/resolute [arm64])
+Inst libcairo-perl (1.109-5build1 Ubuntu:26.04/resolute [arm64])
+Inst libextutils-depends-perl (0.8002-1 Ubuntu:26.04/resolute [all])
+Inst libglib-perl (3:1.329.4-1 Ubuntu:26.04/resolute [arm64])
+Inst libcairo-gobject-perl (1.005-4build4 Ubuntu:26.04/resolute [arm64])
+Inst libefivar1t64 (39-2 Ubuntu:26.04/resolute [arm64])
+Inst libgirepository-1.0-1 (1.86.0-6build1 Ubuntu:26.04/resolute [arm64])
+Inst libglib-object-introspection-perl (0.052-1 Ubuntu:26.04/resolute [arm64])
+Inst libgtk3-perl (0.038-3 Ubuntu:26.04/resolute [all])
+Inst libjavascriptcoregtk-6.0-1 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libnotify-bin (0.8.8-1 Ubuntu:26.04/resolute [arm64])
+Inst libpam-gnome-keyring (50.0-1 Ubuntu:26.04/resolute [arm64])
+Inst libsasl2-modules (2.1.28+dfsg1-9ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst libwebkitgtk-6.0-4 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst libyelp-1-0 (49.0-5ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst mesa-utils-bin (9.0.0-2build1 Ubuntu:26.04/resolute [arm64])
+Inst mokutil (0.7.2-2 Ubuntu:26.04/resolute [arm64])
+Inst openprinting-ppds (20250819-1build1 Ubuntu:26.04/resolute [all])
+Inst picocom (3.1-4build1 Ubuntu:26.04/resolute [arm64])
+Inst pkexec (127-2ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst printer-driver-pnm2ppa (1.13+nondbs-0ubuntu11 Ubuntu:26.04/resolute [arm64])
+Inst python3-blinker (1.9.0-2build1 Ubuntu:26.04/resolute [all])
+Inst python3-click (8.2.0+0.really.8.1.8-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-bcrypt (5.0.0-3build1 Ubuntu:26.04/resolute [arm64])
+Inst python3-cryptography (46.0.5-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst python3-pyparsing (3.3.2-2 Ubuntu:26.04/resolute [all])
+Inst python3-httplib2 (0.22.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst python3-jaraco.text (4.0.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-jwt (2.10.1-4ubuntu1.4 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst python3-lazr.uri (1.0.6-7build1 Ubuntu:26.04/resolute [all])
+Inst python3-wadllib (2.0.0-3 Ubuntu:26.04/resolute [all])
+Inst python3-distro (1.9.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-oauthlib (3.3.1-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-zipp (3.23.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-setuptools (78.1.1-0.1build1 Ubuntu:26.04/resolute [all])
+Inst python3-lazr.restfulclient (0.14.6-3build1 Ubuntu:26.04/resolute [all])
+Inst python3-launchpadlib (2.1.0-1build1 Ubuntu:26.04/resolute [all])
+Inst python3-libevdev (0.13.1-1 Ubuntu:26.04/resolute [all])
+Inst python3-pyudev (0.24.3+tests-0ubuntu2 Ubuntu:26.04/resolute [all])
+Inst python3-software-properties (0.120.2 Ubuntu:26.04/resolute-updates [all])
+Inst python3-xkit (0.5.0ubuntu8 Ubuntu:26.04/resolute [all])
+Inst software-properties-common (0.120.2 Ubuntu:26.04/resolute-updates [all])
+Inst spice-vdagent (0.23.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst ubuntu-advantage-desktop-daemon (1.13build1 Ubuntu:26.04/resolute [arm64])
+Inst inputattach (1:1.8.1-2build2 Ubuntu:26.04/resolute [arm64])
+Inst ubuntu-drivers-common (1:0.10.9ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Inst update-notifier (3.207.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64]) []
+Inst update-manager (1:26.04.5 Ubuntu:26.04/resolute [all]) []
+Inst ubuntu-release-upgrader-gtk (1:26.04.27 Ubuntu:26.04/resolute-updates [all])
+Inst ubuntu-settings (26.04.6 Ubuntu:26.04/resolute [all])
+Inst unzip (6.0-29ubuntu1 Ubuntu:26.04/resolute [arm64])
+Inst xdg-terminal-exec (0.14.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Inst yelp-xsl (49.0-2 Ubuntu:26.04/resolute [all])
+Inst yelp (49.0-5ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst zenity-common (4.2.1-1 Ubuntu:26.04/resolute [all])
+Inst zenity (4.2.1-1 Ubuntu:26.04/resolute [arm64])
+Inst zip (3.0-15ubuntu3 Ubuntu:26.04/resolute [arm64])
+Inst ubuntu-desktop-minimal (1.570.4 Ubuntu:26.04/resolute-updates [arm64])
+Inst fake-hwclock (0.14build1 Ubuntu:26.04/resolute [all])
+Inst libinput-tools (1.31.1-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Inst mesa-utils (9.0.0-2build1 Ubuntu:26.04/resolute [arm64])
+Conf iso-codes (4.20.1-1 Ubuntu:26.04/resolute [all])
+Conf libaccountsservice0 (23.13.9-8ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf accountsservice (23.13.9-8ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf language-selector-common (0.228build1 Ubuntu:26.04/resolute [all])
+Conf libsane-common (1.4.0-1ubuntu1 Ubuntu:26.04/resolute [all])
+Conf poppler-data (0.4.12-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-debconf (1.5.92 Ubuntu:26.04/resolute [all])
+Conf python3-debian (1.0.1ubuntu2 Ubuntu:26.04/resolute [all])
+Conf python3-distro-info (1.15ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Conf python3-distupgrade (1:26.04.27 Ubuntu:26.04/resolute-updates [all])
+Conf python3-update-manager (1:26.04.5 Ubuntu:26.04/resolute [all])
+Conf libjson-c5 (0.18+ds-3 Ubuntu:26.04/resolute [arm64])
+Conf distro-info (1.15ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf ubuntu-pro-client (38ubuntu0~26.04 Ubuntu:26.04/resolute-updates [arm64])
+Conf screen (4.9.1-3ubuntu2 Ubuntu:26.04/resolute [arm64])
+Conf ubuntu-release-upgrader-core (1:26.04.27 Ubuntu:26.04/resolute-updates [all])
+Conf update-manager-core (1:26.04.5 Ubuntu:26.04/resolute [all])
+Conf update-notifier-common (3.207.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf eject (2.41.3-3ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-glib-2.0 (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libgirepository-2.0-0 (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-girepository-3.0 (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libdevmapper1.02.1 (2:1.02.205-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf libcryptsetup12 (2:2.8.4-1ubuntu4 Ubuntu:26.04/resolute [arm64])
+Conf libfribidi0 (1.0.16-5 Ubuntu:26.04/resolute [arm64])
+Conf libglib2.0-data (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libnss-systemd (259.9-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libpopt0 (1.19+dfsg-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libtext-iconv-perl (1.7-8.1 Ubuntu:26.04/resolute [arm64])
+Conf python3-gi (3.56.2-1 Ubuntu:26.04/resolute [arm64])
+Conf xdg-user-dirs (0.19-1 Ubuntu:26.04/resolute [arm64])
+Conf bsdextrautils (2.41.3-3ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf dmidecode (3.6-2ubuntu1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libfuse3-4 (3.18.2-1 Ubuntu:26.04/resolute [arm64])
+Conf fuse3 (3.18.2-1 Ubuntu:26.04/resolute [arm64])
+Conf libuchardet0 (0.0.8-2 Ubuntu:26.04/resolute [arm64])
+Conf groff-base (1.23.0-10 Ubuntu:26.04/resolute [arm64])
+Conf libgpm2 (1.20.7-12build1 Ubuntu:26.04/resolute [arm64])
+Conf liblmdb0 (0.9.31-1build2 Ubuntu:26.04/resolute [arm64])
+Conf liblsof0 (4.99.4+dfsg-2build2 Ubuntu:26.04/resolute [arm64])
+Conf libncurses6 (6.6+20251231-1 Ubuntu:26.04/resolute [arm64])
+Conf libparted2t64 (3.6-6 Ubuntu:26.04/resolute [arm64])
+Conf pci.ids (0.0~2026.02.12-1 Ubuntu:26.04/resolute [all])
+Conf libpci3 (1:3.14.0-1build2 Ubuntu:26.04/resolute [arm64])
+Conf libpipeline1 (1.5.8-2 Ubuntu:26.04/resolute [arm64])
+Conf libxmuu1 (2:1.1.3-4 Ubuntu:26.04/resolute [arm64])
+Conf lsof (4.99.4+dfsg-2build2 Ubuntu:26.04/resolute [arm64])
+Conf man-db (2.13.1-1build1 Ubuntu:26.04/resolute [arm64])
+Conf parted (3.6-6 Ubuntu:26.04/resolute [arm64])
+Conf pciutils (1:3.14.0-1build2 Ubuntu:26.04/resolute [arm64])
+Conf acl (2.3.2-2 Ubuntu:26.04/resolute [arm64])
+Conf bubblewrap (0.11.1-1ubuntu0.3 Ubuntu:26.04/resolute-security [arm64])
+Conf libpixman-1-0 (0.46.4-1 Ubuntu:26.04/resolute [arm64])
+Conf libxrender1 (1:0.9.12-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libcairo2 (1.18.4-3 Ubuntu:26.04/resolute [arm64])
+Conf libsharpyuv0 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Conf libaom3 (3.13.1-2ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libheif-plugin-aomdec (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libheif1 (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libhwy1t64 (1.3.0-2 Ubuntu:26.04/resolute [arm64])
+Conf liblcms2-2 (2.17-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libjxl0.11 (0.11.1-6ubuntu4.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libcairo-gobject2 (1.18.4-3 Ubuntu:26.04/resolute [arm64])
+Conf libthai-data (0.1.30-1 Ubuntu:26.04/resolute [all])
+Conf libdatrie1 (0.2.14-1 Ubuntu:26.04/resolute [arm64])
+Conf libthai0 (0.1.30-1 Ubuntu:26.04/resolute [arm64])
+Conf libpango-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libpangoft2-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libpangocairo-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Conf librsvg2-2 (2.61.3+dfsg-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf glycin-loaders (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libglycin-2-0 (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf glycin-thumbnailers (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libgdk-pixbuf2.0-common (2.44.5+dfsg-4ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libgdk-pixbuf-2.0-0 (2.44.5+dfsg-4ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gtk-update-icon-cache (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf hicolor-icon-theme (0.18-2build1 Ubuntu:26.04/resolute [all])
+Conf adwaita-icon-theme (50.0-1 Ubuntu:26.04/resolute [all])
+Conf linux-sound-base (1.0.25+dfsg-0ubuntu9 Ubuntu:26.04/resolute [all])
+Conf alsa-base (1.0.25+dfsg-0ubuntu9 Ubuntu:26.04/resolute [all])
+Conf libatopology2t64 (1.2.15.3-1ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libsamplerate0 (0.2.2-4build2 Ubuntu:26.04/resolute [arm64])
+Conf alsa-utils (1.2.15.2-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf anacron (2.3-45ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf at-spi2-common (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Conf libxi6 (2:1.8.2-2 Ubuntu:26.04/resolute [arm64])
+Conf libxres1 (2:1.2.1-1build2 Ubuntu:26.04/resolute [arm64])
+Conf libatspi2.0-0t64 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libxtst6 (2:1.2.5-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf at-spi2-core (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf bc (1.07.1-4build1 Ubuntu:26.04/resolute [arm64])
+Conf colord-data (1.4.8-3 Ubuntu:26.04/resolute [all])
+Conf libcolord2 (1.4.8-3 Ubuntu:26.04/resolute [arm64])
+Conf libgusb2a (0.4.9-7 Ubuntu:26.04/resolute [arm64])
+Conf libcolorhug2 (1.4.8-3 Ubuntu:26.04/resolute [arm64])
+Conf libexif12 (0.6.25-2ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libimagequant0 (4.4.1-1 Ubuntu:26.04/resolute [arm64])
+Conf libdeflate0 (1.23-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libjbig0 (2.1-6.1ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf liblerc4 (4.0.0+ds-5ubuntu2 Ubuntu:26.04/resolute [arm64])
+Conf libwebp7 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Conf libtiff6 (4.7.0-3ubuntu5 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libxpm4 (1:3.5.17-1ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libgd3 (2.3.3-13ubuntu2 Ubuntu:26.04/resolute [arm64])
+Conf libltdl7 (2.5.4-9 Ubuntu:26.04/resolute [arm64])
+Conf libgphoto2-port12t64 (2.5.33-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libgphoto2-6t64 (2.5.33-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libieee1284-3t64 (0.2.11-14.1build2 Ubuntu:26.04/resolute [arm64])
+Conf libassuan9 (3.0.2-2build1 Ubuntu:26.04/resolute [arm64])
+Conf gpgconf (2.4.8-4ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libksba8 (1.6.7-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libnpth0t64 (1.8-3build1 Ubuntu:26.04/resolute [arm64])
+Conf gpg (2.4.8-4ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libgpgme45 (2.0.1-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libgpgmepp7 (2.0.0-2 Ubuntu:26.04/resolute [arm64])
+Conf libnspr4 (2:4.38.2-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libnss3 (2:3.120-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libopenjp2-7 (2.5.4-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libpoppler156 (26.01.0-2ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libpoppler-glib8t64 (26.01.0-2ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libsnmp-base (5.9.4+dfsg-2ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libsnmp40t64 (5.9.4+dfsg-2ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libv4lconvert0t64 (1.32.0-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libv4l-0t64 (1.32.0-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libsane1 (1.4.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf colord (1.4.8-3 Ubuntu:26.04/resolute [arm64])
+Conf dconf-cli (0.49.0-4 Ubuntu:26.04/resolute [arm64])
+Conf desktop-file-utils (0.28-1build1 Ubuntu:26.04/resolute [arm64])
+Conf emacsen-common (3.0.8build1 Ubuntu:26.04/resolute [all])
+Conf dictionaries-common (1.31.4 Ubuntu:26.04/resolute [all])
+Conf dmz-cursor-theme (0.4.5.3build1 Ubuntu:26.04/resolute [all])
+Conf evolution-data-server-common (3.56.2-8 Ubuntu:26.04/resolute [all])
+Conf fonts-noto-cjk (1:20240730+repack1-1build1 Ubuntu:26.04/resolute [all])
+Conf libfontenc1 (1:1.1.8-1build2 Ubuntu:26.04/resolute [arm64])
+Conf xfonts-encodings (1:1.0.5-0ubuntu3 Ubuntu:26.04/resolute [all])
+Conf xfonts-utils (1:7.7+7build1 Ubuntu:26.04/resolute [arm64])
+Conf fonts-urw-base35 (20200910-8build1 Ubuntu:26.04/resolute [all])
+Conf foomatic-db-compressed-ppds (20250819-1build1 Ubuntu:26.04/resolute [all])
+Conf libgck-2-2 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Conf libgcr-4-4 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Conf liblzo2-2 (2.10-3build2 Ubuntu:26.04/resolute [arm64])
+Conf libcairo-script-interpreter2 (1.18.4-3 Ubuntu:26.04/resolute [arm64])
+Conf libepoxy0 (1.5.10-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libgraphene-1.0-0 (1.10.8-5build1 Ubuntu:26.04/resolute [arm64])
+Conf libgstreamer1.0-0 (1.28.2-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf liborc-0.4-0t64 (1:0.4.42-2 Ubuntu:26.04/resolute [arm64])
+Conf libgstreamer-plugins-base1.0-0 (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libgstreamer-gl1.0-0 (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libva2 (2.23.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libva-drm2 (2.23.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libgstreamer-plugins-extra1.0-0 (1.28.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libharfbuzz-subset0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Conf libxfixes3 (1:6.0.0-2build2 Ubuntu:26.04/resolute [arm64])
+Conf libxcursor1 (1:1.2.3-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libxdamage1 (1:1.1.7-1 Ubuntu:26.04/resolute [arm64])
+Conf libxinerama1 (2:1.1.4-3build2 Ubuntu:26.04/resolute [arm64])
+Conf libxrandr2 (2:1.5.4-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libgtk-4-common (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [all])
+Conf libgtk-4-1 (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libsecret-common (0.21.7-2build1 Ubuntu:26.04/resolute [all])
+Conf libsecret-1-0 (0.21.7-2build1 Ubuntu:26.04/resolute [arm64])
+Conf gcr4 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Conf libgck-1-0 (3.41.2-6 Ubuntu:26.04/resolute [arm64])
+Conf libgcr-base-3-1 (3.41.2-6 Ubuntu:26.04/resolute [arm64])
+Conf libatk1.0-0t64 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libatk-bridge2.0-0t64 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libxcomposite1 (1:0.4.6-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libgtk-3-common (3.24.52-0ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libgtk-3-0t64 (3.24.52-0ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libgcr-ui-3-1 (3.41.2-6 Ubuntu:26.04/resolute [arm64])
+Conf gcr (3.41.2-6 Ubuntu:26.04/resolute [arm64])
+Conf libgdm1 (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-gdm-1.0 (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf gnome-desktop3-data (44.5-1ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libxkbregistry0 (1.13.1-1 Ubuntu:26.04/resolute [arm64])
+Conf libgnome-desktop-4-2t64 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-session-bin (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf gnome-session-common (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Conf gnome-settings-daemon-common (50.0-1ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libfreeaptx0 (0.2.2-1build1 Ubuntu:26.04/resolute [arm64])
+Conf liblc3-1 (1.1.3+dfsg-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libldacbt-enc2 (2.0.2.3+git20200429+ed310a0-5build1 Ubuntu:26.04/resolute [arm64])
+Conf libldacbt-abr2 (2.0.2.3+git20200429+ed310a0-5build1 Ubuntu:26.04/resolute [arm64])
+Conf libsbc1 (2.1-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libspa-0.2-bluetooth (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf pipewire-alsa (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf pipewire-audio (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [all])
+Conf libtdb1 (2:1.4.14+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libvorbisfile3 (1.3.7-3build2 Ubuntu:26.04/resolute [arm64])
+Conf sound-theme-freedesktop (0.8-7build1 Ubuntu:26.04/resolute [all])
+Conf libcanberra0 (0.30-18ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf libavahi-glib1 (0.8-18ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libnotify4 (0.8.8-1 Ubuntu:26.04/resolute [arm64])
+Conf libsoup-3.0-common (3.6.6-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libsoup-3.0-0 (3.6.6-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf geoclue-2.0 (2.7.2-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf libgeoclue-2-0 (2.7.2-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf geocode-glib-common (3.26.4-3 Ubuntu:26.04/resolute [all])
+Conf libgeocode-glib-2-0 (3.26.4-3 Ubuntu:26.04/resolute [arm64])
+Conf libgweather-4-common (4.4.4-4 Ubuntu:26.04/resolute [all])
+Conf libgweather-4-0t64 (4.4.4-4 Ubuntu:26.04/resolute [arm64])
+Conf libpulse-mainloop-glib0 (1:17.0+dfsg1-2ubuntu4 Ubuntu:26.04/resolute [arm64])
+Conf libupower-glib3 (1.91.1-1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-settings-daemon (50.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-accountsservice-1.0 (23.13.9-8ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-freedesktop (1.86.0-6build1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gdkpixbuf-2.0 (2.44.5+dfsg-4ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-graphene-1.0 (1.10.8-5build1 Ubuntu:26.04/resolute [arm64])
+Conf libharfbuzz-gobject0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-harfbuzz-0.0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Conf libxft2 (2.3.6-1build2 Ubuntu:26.04/resolute [arm64])
+Conf libpangoxft-1.0-0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-pango-1.0 (1.57.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gtk-4.0 (4.22.4+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libfyaml0 (0.9.4-1 Ubuntu:26.04/resolute [arm64])
+Conf libstemmer0d (3.0.1-1 Ubuntu:26.04/resolute [arm64])
+Conf libxmlb2 (0.3.24-2 Ubuntu:26.04/resolute [arm64])
+Conf libappstream5 (1.1.2-1 Ubuntu:26.04/resolute [arm64])
+Conf libadwaita-1-0 (1.9.1-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-adw-1 (1.9.1-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-atk-1.0 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-atspi-2.0 (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-gck-2 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gcr-4 (4.4.0.1-8 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gdesktopenums-3.0 (50.0-1ubuntu2 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-geoclue-2.0 (2.7.2-2ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gnomedesktop-4.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libgnome-bg-4-2t64 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gnomebg-4.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libgnome-qr-4-0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gnomeqr-4.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-bluetooth-3-common (47.1-5 Ubuntu:26.04/resolute [all])
+Conf libgnome-bluetooth-3.0-13 (47.1-5 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gnomebluetooth-3.0 (47.1-5 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gstreamer-1.0 (1.28.2-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-gweather-4.0 (4.4.4-4 Ubuntu:26.04/resolute [arm64])
+Conf libibus-1.0-5 (1.5.34~rc2-1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-ibus-1.0 (1.5.34~rc2-1 Ubuntu:26.04/resolute [arm64])
+Conf mutter-common (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [all])
+Conf mutter-common-bin (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [arm64])
+Conf libdisplay-info3 (0.3.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libeis1 (1.5.0-3 Ubuntu:26.04/resolute [arm64])
+Conf libstartup-notification0 (0.12-8build1 Ubuntu:26.04/resolute [arm64])
+Conf libwayland-server0 (1.24.0-2 Ubuntu:26.04/resolute [arm64])
+Conf libxcb-res0 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libmutter-18-0 (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-mutter-18 (50.1-0ubuntu2.5 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-nm-1.0 (1.54.3-2ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libnma-common (1.10.6-7 Ubuntu:26.04/resolute [all])
+Conf libnma-gtk4-0 (1.10.6-7 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-nma4-1.0 (1.10.6-7 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-polkit-1.0 (127-2ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-rsvg-2.0 (2.61.3+dfsg-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-soup-3.0 (3.6.6-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-upowerglib-1.0 (1.91.1-1 Ubuntu:26.04/resolute [arm64])
+Conf libmozjs-140-0 (140.8.0-4 Ubuntu:26.04/resolute [arm64])
+Conf libgjs0 (1.88.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gjs (1.88.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-control-center-data (1:50.3-0ubuntu0.2 Ubuntu:26.04/resolute-updates [all])
+Conf libgoa-1.0-common (3.58.0-1 Ubuntu:26.04/resolute [all])
+Conf libgoa-1.0-0b (3.58.0-1 Ubuntu:26.04/resolute [arm64])
+Conf librest-1.0-0 (0.10.2-1 Ubuntu:26.04/resolute [arm64])
+Conf libgoa-backend-1.0-2 (3.58.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-online-accounts (3.58.0-1 Ubuntu:26.04/resolute [arm64])
+Conf heif-gdk-pixbuf (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf heif-thumbnailer (1.21.2-3ubuntu0.7 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-gtk-3.0 (3.24.52-0ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libpackagekit-glib2-18 (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-packagekitglib-1.0 (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf python3-defer (1.0.6-2.1ubuntu2 Ubuntu:26.04/resolute [all])
+Conf python3-autocommand (2.2.2-4 Ubuntu:26.04/resolute [all])
+Conf python3-more-itertools (10.8.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-typing-extensions (4.15.0-2 Ubuntu:26.04/resolute [all])
+Conf python3-typeguard (4.4.4-2 Ubuntu:26.04/resolute [all])
+Conf python3-inflect (7.5.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-jaraco.context (6.0.1-2 Ubuntu:26.04/resolute [all])
+Conf python3-jaraco.functools (4.1.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-pkg-resources (78.1.1-0.1build1 Ubuntu:26.04/resolute [all])
+Conf python3-aptdaemon (2.0.2build1 Ubuntu:26.04/resolute [all])
+Conf aptdaemon (2.0.2build1 Ubuntu:26.04/resolute [all])
+Conf aptdaemon-data (2.0.2build1 Ubuntu:26.04/resolute [all])
+Conf libvte-2.91-common (0.84.0-2 Ubuntu:26.04/resolute [arm64])
+Conf libsimdutf31 (8.0.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libvte-2.91-0 (0.84.0-2 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-vte-2.91 (0.84.0-2 Ubuntu:26.04/resolute [arm64])
+Conf python3-aptdaemon.gtk3widgets (2.0.2build1 Ubuntu:26.04/resolute [all])
+Conf language-selector-gnome (0.228build1 Ubuntu:26.04/resolute [all])
+Conf libjxl-gdk-pixbuf (0.11.1-6ubuntu4.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf tecla (49.0-2 Ubuntu:26.04/resolute [arm64])
+Conf libplist-2.0-4 (2.7.0+git20250820-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libimobiledevice-glue-1.0-0 (1.3.2-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libusbmuxd-2.0-7 (2.1.1-1 Ubuntu:26.04/resolute [arm64])
+Conf libimobiledevice-1.0-6 (1.4.0-1build1 Ubuntu:26.04/resolute [arm64])
+Conf upower (1.91.1-1 Ubuntu:26.04/resolute [arm64])
+Conf libwebpdemux2 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Conf libwebpmux3 (1.5.0-0.1build1 Ubuntu:26.04/resolute [arm64])
+Conf webp-pixbuf-loader (0.2.7-3 Ubuntu:26.04/resolute [arm64])
+Conf libwhoopsie-preferences0 (23build4 Ubuntu:26.04/resolute [arm64])
+Conf libwhoopsie0 (0.2.82ubuntu Ubuntu:26.04/resolute [arm64])
+Conf whoopsie-preferences (23build4 Ubuntu:26.04/resolute [arm64])
+Conf libcolord-gtk4-1t64 (0.3.1-2 Ubuntu:26.04/resolute [arm64])
+Conf libgsound0t64 (1.0.3-4 Ubuntu:26.04/resolute [arm64])
+Conf libgnome-bluetooth-ui-3.0-13 (47.1-5 Ubuntu:26.04/resolute [arm64])
+Conf libgtop2-common (2.41.3-2ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libgtop-2.0-11 (2.41.3-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libinsights0 (0.9.3ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libmalcontent-common (0.14.0-0ubuntu1.2 Ubuntu:26.04/resolute-updates [all])
+Conf libmalcontent-0-0 (0.14.0-0ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libtalloc2 (2:2.4.3+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libtevent0t64 (2:0.17.1+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libldb2 (2:2.11.0+samba4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libwbclient0 (2:4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf samba-libs (2:4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libsmbclient0 (2:4.23.6+dfsg-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libudisks2-0 (2.10.91-1ubuntu2.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gnome-control-center (1:50.3-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gnome-shell-common (50.1-0ubuntu1.5 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf gstreamer1.0-pipewire (1.6.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libglib2.0-bin (2.88.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf ubuntu-wallpapers-resolute (26.04.2 Ubuntu:26.04/resolute [all])
+Conf ubuntu-wallpapers (26.04.2 Ubuntu:26.04/resolute [all])
+Conf libcamel-1.2-64t64 (3.56.2-8 Ubuntu:26.04/resolute [arm64])
+Conf libedataserver-1.2-27t64 (3.56.2-8 Ubuntu:26.04/resolute [arm64])
+Conf libical3t64 (3.0.20-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libecal-2.0-3 (3.56.2-8 Ubuntu:26.04/resolute [arm64])
+Conf libgnome-autoar-0-0 (0.4.5-5 Ubuntu:26.04/resolute [arm64])
+Conf gnome-shell (50.1-0ubuntu1.5 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-gnomeautoar-0.1 (0.4.5-5 Ubuntu:26.04/resolute [arm64])
+Conf libgnome-desktop-3-20t64 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-gnomedesktop-3.0 (44.5-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gir1.2-snapd-2 (1.72-0ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf gnome-shell-ubuntu-extensions (50.26.04.8ubuntu Ubuntu:26.04/resolute-updates [all])
+Conf gvfs-common (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf gvfs-libs (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libblockdev-utils3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libvolume-key1 (0.3.12-10build2 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-crypto3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-fs3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-loop3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libbytesize-common (2.12-1 Ubuntu:26.04/resolute [all])
+Conf libbytesize1 (2.12-1 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-mdraid3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libnvme1t64 (1.16.1-4 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-nvme3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libfdisk1 (2.41.3-3ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libblockdev-part3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-swap3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libatasmart4 (0.19-6 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev-smart3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libblockdev3 (3.4.0-1 Ubuntu:26.04/resolute [arm64])
+Conf udisks2 (2.10.91-1ubuntu2.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gvfs-daemons (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gvfs (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libcdio19t64 (2.2.0-4build1 Ubuntu:26.04/resolute [arm64])
+Conf libcdio-cdda2t64 (10.2+2.0.2-2 Ubuntu:26.04/resolute [arm64])
+Conf libcdio-paranoia2t64 (10.2+2.0.2-2 Ubuntu:26.04/resolute [arm64])
+Conf libmsgraph-1-1 (0.3.3-3build1 Ubuntu:26.04/resolute [arm64])
+Conf libmtp-common (1.1.22-1ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libmtp9t64 (1.1.22-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libnfs14 (5.0.2-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gvfs-backends (1.60.0-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libnautilus-extension4 (1:50.2.2-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf nautilus-data (1:50.2.2-0ubuntu0.2 Ubuntu:26.04/resolute-updates [all])
+Conf libtinysparql-3.0-0 (3.11.0-1 Ubuntu:26.04/resolute [arm64])
+Conf tinysparql (3.11.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libcue2 (2.2.1-4.2 Ubuntu:26.04/resolute [arm64])
+Conf libexempi8 (2.6.6-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libinih1 (61-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libinireader0 (61-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libexiv2-data (0.28.8+dfsg-1 Ubuntu:26.04/resolute [all])
+Conf libexiv2-28 (0.28.8+dfsg-1 Ubuntu:26.04/resolute [arm64])
+Conf libgexiv2-2 (0.14.6-2 Ubuntu:26.04/resolute [arm64])
+Conf libgif7 (5.2.2-1ubuntu3.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libgsf-1-common (1.14.53-1.1 Ubuntu:26.04/resolute [all])
+Conf libgsf-1-114 (1.14.53-1.1 Ubuntu:26.04/resolute [arm64])
+Conf libgxps2t64 (0.3.2-6 Ubuntu:26.04/resolute [arm64])
+Conf libtotem-plparser-common (3.26.6-3 Ubuntu:26.04/resolute [all])
+Conf libtotem-plparser18 (3.26.6-3 Ubuntu:26.04/resolute [arm64])
+Conf localsearch (3.11.0-1ubuntu1.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf xdg-user-dirs-gtk (0.16-1 Ubuntu:26.04/resolute [arm64])
+Conf libdbusmenu-glib4 (18.10.20180917~bzr492+repack1-4build1 Ubuntu:26.04/resolute [arm64])
+Conf libglycin-gtk4-2-0 (2.1.5+ds-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libportal-gtk4-1 (0.9.1-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libportal1 (0.9.1-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libdee-1.0-4 (1.2.7+17.10.20170616-8build1 Ubuntu:26.04/resolute [arm64])
+Conf libunity-protocol-private0 (7.1.4+19.04.20190319-6.1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libunity-scopes-json-def-desktop (7.1.4+19.04.20190319-6.1ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libunity9 (7.1.4+19.04.20190319-6.1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf nautilus (1:50.2.2-0ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libcdparanoia0 (3.10.2+debian-14ubuntu2 Ubuntu:26.04/resolute [arm64])
+Conf libtheoradec2 (1.2.0+dfsg-6 Ubuntu:26.04/resolute [arm64])
+Conf libtheoraenc2 (1.2.0+dfsg-6 Ubuntu:26.04/resolute [arm64])
+Conf libvisual-0.4-0 (0.4.2-4 Ubuntu:26.04/resolute [arm64])
+Conf gstreamer1.0-plugins-base (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libaa1 (1.4p5-51.1build1 Ubuntu:26.04/resolute [arm64])
+Conf libraw1394-11 (2.1.2-2build4 Ubuntu:26.04/resolute [arm64])
+Conf libavc1394-0 (0.5.4-5build4 Ubuntu:26.04/resolute [arm64])
+Conf libcaca0 (0.99.beta20-6ubuntu2.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libdv4t64 (1.0.0-17.1build2 Ubuntu:26.04/resolute [arm64])
+Conf libiec61883-0 (1.2.0-8 Ubuntu:26.04/resolute [arm64])
+Conf libspeex1 (1.2.1-3build1 Ubuntu:26.04/resolute [arm64])
+Conf libtheora1 (1.2.0+dfsg-6 Ubuntu:26.04/resolute [arm64])
+Conf libshout3 (2.4.6-1build3 Ubuntu:26.04/resolute [arm64])
+Conf libtag2 (2.2.1-3 Ubuntu:26.04/resolute [arm64])
+Conf libtwolame0 (0.4.0-2build4 Ubuntu:26.04/resolute [arm64])
+Conf libvpx12 (1.16.0-3 Ubuntu:26.04/resolute [arm64])
+Conf libwavpack1 (5.9.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gstreamer1.0-plugins-good (1.28.2-2ubuntu0.4 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf xdg-desktop-portal (1.21.1+ds-1ubuntu3.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf xdg-desktop-portal-gtk (1.15.3-2ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf xdg-desktop-portal-gnome (50.0-0ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libxt6t64 (1:1.2.1-1.3build1 Ubuntu:26.04/resolute [arm64])
+Conf libxmu6 (2:1.1.3-4 Ubuntu:26.04/resolute [arm64])
+Conf libxaw7 (2:1.0.16-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libxkbfile1 (1:1.1.0-1build5 Ubuntu:26.04/resolute [arm64])
+Conf x11-xkb-utils (7.7+9build1 Ubuntu:26.04/resolute [arm64])
+Conf xserver-common (2:21.1.22-1ubuntu1.3 Ubuntu:26.04/resolute-updates [all])
+Conf libdecor-0-0 (0.2.5-1 Ubuntu:26.04/resolute [arm64])
+Conf libei1 (1.5.0-3 Ubuntu:26.04/resolute [arm64])
+Conf liboeffis1 (1.5.0-3 Ubuntu:26.04/resolute [arm64])
+Conf libxcvt0 (0.1.3-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libxfont2 (1:2.0.6-2ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf xwayland (2:24.1.10-1 Ubuntu:26.04/resolute [arm64])
+Conf yaru-theme-gnome-shell (26.04.5.1ubuntu Ubuntu:26.04/resolute [all])
+Conf ubuntu-session (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Conf gnome-terminal-data (3.58.0-1ubuntu1 Ubuntu:26.04/resolute [all])
+Conf libhandy-1-0 (1.8.3-3build1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-terminal (3.58.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf librsvg2-common (2.61.3+dfsg-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf x11-xserver-utils (7.7+11build1 Ubuntu:26.04/resolute [arm64])
+Conf gdm3 (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libgs-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libgs10-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libidn12 (1.43-2ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libijs-0.35 (0.35-16 Ubuntu:26.04/resolute [arm64])
+Conf libjbig2dec0 (0.20-1ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libpaper2 (2.2.5-0.3maysync1 Ubuntu:26.04/resolute [arm64])
+Conf libgs10 (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf ghostscript (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gir1.2-handy-1 (1.8.3-3build1 Ubuntu:26.04/resolute [arm64])
+Conf libjavascriptcoregtk-4.1-0 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-javascriptcoregtk-4.1 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf xdg-dbus-proxy (0.1.7-1 Ubuntu:26.04/resolute [arm64])
+Conf hunspell-en-us (1:2020.12.07-4build1 Ubuntu:26.04/resolute [all])
+Conf libaspell15 (0.60.8.2-3 Ubuntu:26.04/resolute [arm64])
+Conf libhunspell-1.7-0 (1.7.2+really1.7.2-11 Ubuntu:26.04/resolute [arm64])
+Conf libenchant-2-2 (2.8.2+dfsg1-3build1 Ubuntu:26.04/resolute [arm64])
+Conf libharfbuzz-icu0 (12.3.2-2 Ubuntu:26.04/resolute [arm64])
+Conf libhyphen0 (2.8.8-7build4 Ubuntu:26.04/resolute [arm64])
+Conf libxslt1.1 (1.1.45-0.1 Ubuntu:26.04/resolute [arm64])
+Conf libwebkit2gtk-4.1-0 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gir1.2-webkit2-4.1 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libgtksourceview-5-common (5.18.0-3 Ubuntu:26.04/resolute [all])
+Conf libgtksourceview-5-0 (5.18.0-3 Ubuntu:26.04/resolute [arm64])
+Conf gnome-calculator (1:50.0-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf p11-kit-modules (0.26.2-2 Ubuntu:26.04/resolute [arm64])
+Conf p11-kit (0.26.2-2 Ubuntu:26.04/resolute [arm64])
+Conf pinentry-gnome3 (1.3.2-3ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-keyring (50.0-1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-menus (3.38.1-1ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf libcanberra-gtk3-0 (0.30-18ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf gnome-session-canberra (0.30-18ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf libsigc++-3.0-0 (3.6.0-2build1 Ubuntu:26.04/resolute [arm64])
+Conf libglibmm-2.68-1t64 (2.86.0-7 Ubuntu:26.04/resolute [arm64])
+Conf libcairomm-1.16-1 (1.18.0-3 Ubuntu:26.04/resolute [arm64])
+Conf libpangomm-2.48-1t64 (2.56.1-2 Ubuntu:26.04/resolute [arm64])
+Conf libgtkmm-4.0-0 (4.20.0-1build1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-system-monitor (49.1-2 Ubuntu:26.04/resolute [arm64])
+Conf libeditorconfig0 (0.12.10+~0.17.1-3ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libspelling-common (0.4.9-1build1 Ubuntu:26.04/resolute [all])
+Conf libspelling-1-2 (0.4.9-1build1 Ubuntu:26.04/resolute [arm64])
+Conf gnome-text-editor (50.1-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf gstreamer1.0-alsa (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf packagekit (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gstreamer1.0-packagekit (1.3.4-3ubuntu1.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf gstreamer1.0-tools (1.28.2-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf gstreamer1.0-plugins-base-apps (1.28.2-1ubuntu0.3 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf libdbusmenu-gtk3-4 (18.10.20180917~bzr492+repack1-4build1 Ubuntu:26.04/resolute [arm64])
+Conf ibus-data (1.5.34~rc2-1 Ubuntu:26.04/resolute [all])
+Conf python3-ibus-1.0 (1.5.34~rc2-1 Ubuntu:26.04/resolute [all])
+Conf ibus (1.5.34~rc2-1 Ubuntu:26.04/resolute [arm64])
+Conf libatk-adaptor (2.60.4-0ubuntu0.1 Ubuntu:26.04/resolute-updates [arm64])
+Conf libayatana-ido3-0.4-0 (0.10.4-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libayatana-indicator3-7 (0.9.4-2 Ubuntu:26.04/resolute [arm64])
+Conf libayatana-appindicator3-1 (0.5.94-1build1 Ubuntu:26.04/resolute [arm64])
+Conf libcairo-perl (1.109-5build1 Ubuntu:26.04/resolute [arm64])
+Conf libextutils-depends-perl (0.8002-1 Ubuntu:26.04/resolute [all])
+Conf libglib-perl (3:1.329.4-1 Ubuntu:26.04/resolute [arm64])
+Conf libcairo-gobject-perl (1.005-4build4 Ubuntu:26.04/resolute [arm64])
+Conf libefivar1t64 (39-2 Ubuntu:26.04/resolute [arm64])
+Conf libgirepository-1.0-1 (1.86.0-6build1 Ubuntu:26.04/resolute [arm64])
+Conf libglib-object-introspection-perl (0.052-1 Ubuntu:26.04/resolute [arm64])
+Conf libgtk3-perl (0.038-3 Ubuntu:26.04/resolute [all])
+Conf libjavascriptcoregtk-6.0-1 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libnotify-bin (0.8.8-1 Ubuntu:26.04/resolute [arm64])
+Conf libpam-gnome-keyring (50.0-1 Ubuntu:26.04/resolute [arm64])
+Conf libsasl2-modules (2.1.28+dfsg1-9ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf libwebkitgtk-6.0-4 (2.52.6-0ubuntu0.26.04.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf libyelp-1-0 (49.0-5ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf mesa-utils-bin (9.0.0-2build1 Ubuntu:26.04/resolute [arm64])
+Conf mokutil (0.7.2-2 Ubuntu:26.04/resolute [arm64])
+Conf openprinting-ppds (20250819-1build1 Ubuntu:26.04/resolute [all])
+Conf picocom (3.1-4build1 Ubuntu:26.04/resolute [arm64])
+Conf pkexec (127-2ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf printer-driver-pnm2ppa (1.13+nondbs-0ubuntu11 Ubuntu:26.04/resolute [arm64])
+Conf python3-blinker (1.9.0-2build1 Ubuntu:26.04/resolute [all])
+Conf python3-click (8.2.0+0.really.8.1.8-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-bcrypt (5.0.0-3build1 Ubuntu:26.04/resolute [arm64])
+Conf python3-cryptography (46.0.5-1ubuntu2.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf python3-pyparsing (3.3.2-2 Ubuntu:26.04/resolute [all])
+Conf python3-httplib2 (0.22.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf python3-jaraco.text (4.0.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-jwt (2.10.1-4ubuntu1.4 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf python3-lazr.uri (1.0.6-7build1 Ubuntu:26.04/resolute [all])
+Conf python3-wadllib (2.0.0-3 Ubuntu:26.04/resolute [all])
+Conf python3-distro (1.9.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-oauthlib (3.3.1-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-zipp (3.23.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-setuptools (78.1.1-0.1build1 Ubuntu:26.04/resolute [all])
+Conf python3-lazr.restfulclient (0.14.6-3build1 Ubuntu:26.04/resolute [all])
+Conf python3-launchpadlib (2.1.0-1build1 Ubuntu:26.04/resolute [all])
+Conf python3-libevdev (0.13.1-1 Ubuntu:26.04/resolute [all])
+Conf python3-pyudev (0.24.3+tests-0ubuntu2 Ubuntu:26.04/resolute [all])
+Conf python3-software-properties (0.120.2 Ubuntu:26.04/resolute-updates [all])
+Conf python3-xkit (0.5.0ubuntu8 Ubuntu:26.04/resolute [all])
+Conf software-properties-common (0.120.2 Ubuntu:26.04/resolute-updates [all])
+Conf spice-vdagent (0.23.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf ubuntu-advantage-desktop-daemon (1.13build1 Ubuntu:26.04/resolute [arm64])
+Conf inputattach (1:1.8.1-2build2 Ubuntu:26.04/resolute [arm64])
+Conf ubuntu-drivers-common (1:0.10.9ubuntu0.2 Ubuntu:26.04/resolute-updates [arm64])
+Conf update-notifier (3.207.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf update-manager (1:26.04.5 Ubuntu:26.04/resolute [all])
+Conf ubuntu-release-upgrader-gtk (1:26.04.27 Ubuntu:26.04/resolute-updates [all])
+Conf ubuntu-settings (26.04.6 Ubuntu:26.04/resolute [all])
+Conf unzip (6.0-29ubuntu1 Ubuntu:26.04/resolute [arm64])
+Conf xdg-terminal-exec (0.14.0-1ubuntu0.1 Ubuntu:26.04/resolute-updates [all])
+Conf yelp-xsl (49.0-2 Ubuntu:26.04/resolute [all])
+Conf yelp (49.0-5ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf zenity-common (4.2.1-1 Ubuntu:26.04/resolute [all])
+Conf zenity (4.2.1-1 Ubuntu:26.04/resolute [arm64])
+Conf zip (3.0-15ubuntu3 Ubuntu:26.04/resolute [arm64])
+Conf ubuntu-desktop-minimal (1.570.4 Ubuntu:26.04/resolute-updates [arm64])
+Conf fake-hwclock (0.14build1 Ubuntu:26.04/resolute [all])
+Conf libinput-tools (1.31.1-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [arm64])
+Conf mesa-utils (9.0.0-2build1 Ubuntu:26.04/resolute [arm64])

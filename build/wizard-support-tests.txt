@@ -1,0 +1,3 @@
+driver-elevation-request PASS (mocked; no system driver installation)
+transport-timeout PASS (simulator killed, no physical device access)
+delayed-fastboot-transition PASS (three snapshots, no mutation)

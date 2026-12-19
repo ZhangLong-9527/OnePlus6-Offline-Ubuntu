@@ -1,0 +1,26 @@
+PASS: 4 indexed user applications
+PASS: clash-verge exact version configured
+PASS: clash-verge desktop launcher installed
+PASS: Clash Verge.desktop is an application
+PASS: Clash Verge.desktop launcher executable exists
+PASS: clash-verge has a visible application menu entry
+PASS: chatgpt exact version configured
+PASS: chatgpt desktop launcher installed
+PASS: chatgpt.desktop is an application
+PASS: chatgpt.desktop launcher executable exists
+PASS: chatgpt has a visible application menu entry
+PASS: google-chrome-stable exact version configured
+PASS: google-chrome-stable desktop launcher installed
+PASS: com.google.Chrome.desktop is an application
+PASS: com.google.Chrome.desktop launcher executable exists
+PASS: google-chrome.desktop is an application
+PASS: google-chrome.desktop launcher executable exists
+PASS: google-chrome-stable has a visible application menu entry
+PASS: wowtype exact version configured
+PASS: wowtype desktop launcher installed
+PASS: io.github.Gloridust.WowType.Config.desktop is an application
+PASS: io.github.Gloridust.WowType.Config.desktop launcher executable exists
+PASS: wowtype has a visible application menu entry
+PASS: Vim executes as orbital
+PASS: all package dependencies configured
+GUI launches, application logins, proxy connectivity and input-method setup need phone testing.

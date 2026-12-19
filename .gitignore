@@ -1,0 +1,21 @@
+# Distributed with the full offline installer on GitHub Releases
+/images/*.img
+/appinstall/*.deb
+/drivers/
+/tools/
+*.ko
+/dist/
+
+# Local device sessions, build logs and simulated phones
+/logs/
+/build/test-work/
+/build/boot-*-live*
+*.log
+__pycache__/
+*.py[cod]
+*.tmp
+*.part
+.env
+.env.*
+.vscode/
+.idea/

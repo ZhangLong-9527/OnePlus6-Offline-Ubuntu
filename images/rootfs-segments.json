@@ -1,0 +1,85 @@
+{
+  "device": "oneplus,enchilada",
+  "block_size": 4096,
+  "logical_bytes": 8589934592,
+  "raw_sha256": "c2a1e5ac97cebabfccc187f4776b3525649f7d2fe74fb42fd52a943f97244458",
+  "segment_count": 15,
+  "segments": [
+    {
+      "file": "rootfs-001.img",
+      "bytes": 401457568,
+      "sha256": "8d1b0de971fd9ce496f693de3dbb903b44cb18f7ffdd6cce6eba785d727f8848"
+    },
+    {
+      "file": "rootfs-002.img",
+      "bytes": 401408708,
+      "sha256": "180e10234ceb5d878a9abbbf5f5c149683ab93289029a14b58b22cd3bfd1dd5c"
+    },
+    {
+      "file": "rootfs-003.img",
+      "bytes": 389920984,
+      "sha256": "305de51a58e7d62979f6e82b2c7314c5bfd922a1da94cee004654245a4bc8f9f"
+    },
+    {
+      "file": "rootfs-004.img",
+      "bytes": 390004340,
+      "sha256": "41d366cbdfb7f460c7eb1e129e7e5e13fe8a0ab5325c0053ec5db270e4806ce8"
+    },
+    {
+      "file": "rootfs-005.img",
+      "bytes": 397500024,
+      "sha256": "f41d0a61885ebbc4b132c2ca7a13790fc87a2a18888314b0b9a5b43760ad5441"
+    },
+    {
+      "file": "rootfs-006.img",
+      "bytes": 364476320,
+      "sha256": "939a2309405ff75ea998d97f454248b504c0d631550709795ba277a562c040eb"
+    },
+    {
+      "file": "rootfs-007.img",
+      "bytes": 402623040,
+      "sha256": "0a3fef38067140b1e045687ea243baa038a3829809a767750367b0fbd95d376f"
+    },
+    {
+      "file": "rootfs-008.img",
+      "bytes": 402650872,
+      "sha256": "5f7be4cb6981dbf8a32db9b4cd47d35204b03a012b512580578dffda2720584f"
+    },
+    {
+      "file": "rootfs-009.img",
+      "bytes": 396742764,
+      "sha256": "9ac6cbc73fa8f0f0c61cb9368ef0382c2eeee61c61a85acebcba0089b53cb727"
+    },
+    {
+      "file": "rootfs-010.img",
+      "bytes": 393998684,
+      "sha256": "d126044486f4498e4dd35dd3df0cdccb3d1c7c1665f901fad7b7da1371fc81fe"
+    },
+    {
+      "file": "rootfs-011.img",
+      "bytes": 402048200,
+      "sha256": "705e8c3fb2685a568977ea24ebeb807eedcdfaa607f425de9c766bdb9bfb7acf"
+    },
+    {
+      "file": "rootfs-012.img",
+      "bytes": 400131440,
+      "sha256": "4b4d87b909ae57700344e3988815d41cdb3214a08f3c417c69e64130556067a0"
+    },
+    {
+      "file": "rootfs-013.img",
+      "bytes": 393101188,
+      "sha256": "d3c9db7f9dfd064a947ab70e93bd1609065b6638bae17d9b5dc04b86a137912b"
+    },
+    {
+      "file": "rootfs-014.img",
+      "bytes": 383074052,
+      "sha256": "90d42f16980c635a10dad8c9acfa856655ab9eab15794683decdd6cabcd9f7bd"
+    },
+    {
+      "file": "rootfs-015.img",
+      "bytes": 204965808,
+      "sha256": "dd95a02881b1eb50fc8239da28c65abeb356ad8f1cb953fab6ff1c3b79b630a6"
+    }
+  ],
+  "reassembly": "simg2img all listed segments, in order, into one output file"
+}

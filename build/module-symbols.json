@@ -1,0 +1,79 @@
+{
+  "undefined_symbols": [
+    "__stack_chk_fail",
+    "_printk",
+    "of_changeset_apply",
+    "of_changeset_destroy",
+    "of_changeset_init",
+    "of_changeset_revert",
+    "of_changeset_update_prop_string",
+    "of_find_node_opts_by_path",
+    "of_machine_compatible_match",
+    "of_node_put",
+    "of_property_read_string",
+    "strcmp"
+  ],
+  "resolved_prel32_export_entries": {
+    "__stack_chk_fail": {
+      "export_entry_offset": 31804268,
+      "value_offset": 20509988,
+      "namespace": ""
+    },
+    "_printk": {
+      "export_entry_offset": 31807892,
+      "value_offset": 98500,
+      "namespace": ""
+    },
+    "of_changeset_apply": {
+      "export_entry_offset": 31900796,
+      "value_offset": 17516852,
+      "namespace": ""
+    },
+    "of_changeset_destroy": {
+      "export_entry_offset": 31900820,
+      "value_offset": 17514964,
+      "namespace": ""
+    },
+    "of_changeset_init": {
+      "export_entry_offset": 31900832,
+      "value_offset": 17514936,
+      "namespace": ""
+    },
+    "of_changeset_revert": {
+      "export_entry_offset": 31900844,
+      "value_offset": 17517692,
+      "namespace": ""
+    },
+    "of_changeset_update_prop_string": {
+      "export_entry_offset": 31900856,
+      "value_offset": 17519340,
+      "namespace": ""
+    },
+    "of_find_node_opts_by_path": {
+      "export_entry_offset": 31901624,
+      "value_offset": 17473780,
+      "namespace": ""
+    },
+    "of_machine_compatible_match": {
+      "export_entry_offset": 31902572,
+      "value_offset": 17469840,
+      "namespace": ""
+    },
+    "of_node_put": {
+      "export_entry_offset": 31902812,
+      "value_offset": 17511316,
+      "namespace": ""
+    },
+    "of_property_read_string": {
+      "export_entry_offset": 31903412,
+      "value_offset": 17494164,
+      "namespace": ""
+    },
+    "strcmp": {
+      "export_entry_offset": 31940768,
+      "value_offset": 20309456,
+      "namespace": ""
+    }
+  },
+  "missing": []
+}

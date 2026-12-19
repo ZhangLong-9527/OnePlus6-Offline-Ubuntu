@@ -1,0 +1,3906 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "device": "oneplus,enchilada",
+  "models": [
+    "A6000",
+    "A6003"
+  ],
+  "created_utc": "2026-12-19T16:47:09.2802768Z",
+  "os": "Ubuntu 26.04.1 LTS ARM64",
+  "desktop": "GNOME",
+  "kernel": "7.1.0-rc1-sdm845",
+  "default_entry": "Chinese guided USB ADB / FASTBOOT installation wizard",
+  "guided_flow": "Detect, authorize, identify, guide unlock, confirm erase, flash, repair A-slot DTBO/AVB, reboot, request phone-screen confirmation",
+  "partition_check": "Classified capacity errors; same-invocation identity-bound Android sysfs evidence for unsupported stock fastboot queries; interactive return-to-Android guide; actual capacity and image length gates retained",
+  "dtbo_compatibility": "Full 8 MiB raw zero DTBO flash, capacity gated; no erase dtbo_a, retry, or userdata replay; Repair-Startup.cmd for completed rootfs installs; command/elapsed/partial timeout diagnostics",
+  "dtbo_live_validation": "2026-12-04 A6000: zero DTBO and vbmeta_a flash succeeded, slot A activated, reboot succeeded; user confirmed Ubuntu UI. Existing 15 rootfs segments preserved; no userdata rewrite during repair.",
+  "rootfs_logical_bytes": 8589934592,
+  "rootfs_raw_sha256": "c2a1e5ac97cebabfccc187f4776b3525649f7d2fe74fb42fd52a943f97244458",
+  "validation": "ARM64 chroot, ext4 check, byte-for-byte sparse reconstruction, simulated flashing, file hashes. Rebuilt host module loaded and reboot-tested with powered WCH-Link on 2026-11-21; volume hiding verified live and after reboot. Latest repacked rootfs not reflashed.",
+  "default_usb": "peripheral / RNDIS",
+  "host_module": "exact boot config; symbol exports and vermagic checked; powered WCH-Link enumeration and serial reception reboot-tested; disabled by default in image; UGREEN dock still not enumerated",
+  "internal_volumes": "UDisks ignore rule scoped to physical UFS controller 1d84000.ufshc; root/home accessible; external USB storage does not match this rule",
+  "preinstalled_apps": [
+    {
+      "version": "2.5.10",
+      "package": "clash-verge",
+      "architecture": "arm64"
+    },
+    {
+      "version": "26.1117.31558",
+      "package": "chatgpt",
+      "architecture": "arm64"
+    },
+    {
+      "version": "158.0.8127.36-1",
+      "package": "google-chrome-stable",
+      "architecture": "arm64"
+    },
+    {
+      "version": "0.6.0-1~ubuntu26.04",
+      "package": "wowtype",
+      "architecture": "arm64"
+    }
+  ],
+  "default_editor": "Vim; installed in rootfs, usable without downloading packages after flashing",
+  "offline_install": true,
+  "minimum_host": "Windows 10/11 x64",
+  "files": [
+    {
+      "bytes": 519481554,
+      "path": "appinstall/chatgpt_arm64.deb",
+      "sha256": "81670501c6b7d784ef2b9a62b32da031e81a0eac0f50ebd933d0a9956d7bec77"
+    },
+    {
+      "bytes": 99580912,
+      "path": "appinstall/Clash.Verge_2.5.10_arm64 (1).deb",
+      "sha256": "729c3bdc84207984fd894cc0ff14e6451fc9335060b5c7efbe378a9f4dbdf8fd"
+    },
+    {
+      "bytes": 142048460,
+      "path": "appinstall/google-chrome-stable_current_arm64.deb",
+      "sha256": "e06dc16ee0150d9e2decd709dfa5c4d75c6958b6e359474d6eeadb484349129d"
+    },
+    {
+      "bytes": 3644,
+      "path": "appinstall/packages.json",
+      "sha256": "ad2d9f4e3a72125c7106c247052d50c0a66ea175117a8e758c378dd86f87cf49"
+    },
+    {
+      "bytes": 38166704,
+      "path": "appinstall/wowtype_0.6.0_ubuntu26.04_arm64.deb",
+      "sha256": "56799ebe92e20be8f3f0327ed84f3510bb63ac7f5d23431f051830ded8d32eda"
+    },
+    {
+      "bytes": 433303,
+      "path": "assets/b0b42c83a3ce867912392c76db31557b.jpg",
+      "sha256": "40f13696c5a27bd1bbe73066bc3a9fddd5a276199df86a95c54fb3f22a295430"
+    },
+    {
+      "bytes": 104318,
+      "path": "build/apt-plan.txt",
+      "sha256": "ff6dea7cd99d8437eb9d8d09cf37cf4eea0b28cffbf1aa86ff905499d65556e3"
+    },
+    {
+      "bytes": 3301,
+      "path": "build/build-host-module.py",
+      "sha256": "be4d887448747f30b2013ef890d3b81bbe1a95108aabb787f3078d1a6a4c552b"
+    },
+    {
+      "bytes": 24391,
+      "path": "build/BUILD-LOG.md",
+      "sha256": "8b1c10a1f7f4989ca244b95008913fbdad75c4ddd09cffed7c8ab0bf061794aa"
+    },
+    {
+      "bytes": 1796,
+      "path": "build/check-module-symbols.py",
+      "sha256": "94e9e841b94cdef1ca492c89c4c2975b243945e830f3928dd8605e2772808bbb"
+    },
+    {
+      "bytes": 3716,
+      "path": "build/configure-image.sh",
+      "sha256": "ac84344d953aa2ba9a3ffe833e7ebbd30b315840952f6f8239a0bdbc1994fa90"
+    },
+    {
+      "bytes": 612,
+      "path": "build/driver-provenance.json",
+      "sha256": "9df491240c0536d1d28cc7b88bb7ff599c40531eb31bbfff2862be366926d9e3"
+    },
+    {
+      "bytes": 1316,
+      "path": "build/extra-app-checks.txt",
+      "sha256": "a90c2cfb204bf16900ddec83bd95ccadd0edd4b87f959409474013ca956d2299"
+    },
+    {
+      "bytes": 564,
+      "path": "build/extra-app-plan.txt",
+      "sha256": "748fcb277e8596737ee2ef069c1d23aa41365f6b3f6a3880ce35a4db590cc0e9"
+    },
+    {
+      "bytes": 3736,
+      "path": "build/finalize.ps1",
+      "sha256": "bc50fe0535ce42815f0d624d8fc10385adaa9cabbc7b9c0985136ccdf8288f34"
+    },
+    {
+      "bytes": 1807,
+      "path": "build/get-kernel-headers.py",
+      "sha256": "9511ca9e5a7a33eb070069b072f50731ef25a1e788763102095a02376c4dc925"
+    },
+    {
+      "bytes": 832,
+      "path": "build/get-kernel-subsets.py",
+      "sha256": "1049cac9d76b0349a5bf20542c3cba052bc56bf48dd4381b76a115737d1cf94a"
+    },
+    {
+      "bytes": 1481,
+      "path": "build/image-checks.txt",
+      "sha256": "d9accb7de63c03ba853abe67a478ebe9789021f2be1ce55052435d5603645378"
+    },
+    {
+      "bytes": 296,
+      "path": "build/image-integrity.json",
+      "sha256": "c851f44c71cbcbd3d0be1523ae06e1452dad6fe1ec87b75ef45a071a97ce6291"
+    },
+    {
+      "bytes": 1669,
+      "path": "build/index-appinstall.py",
+      "sha256": "723e08a30ce13a5fe9aad35dfbcc6b2bd446e5dd1dbd77da3e819e66884d4947"
+    },
+    {
+      "bytes": 2902,
+      "path": "build/install-extra-apps.py",
+      "sha256": "768a67910793e4d45bdef727a88b51f39bc887483a96ec2b69d240159e3fe1a9"
+    },
+    {
+      "bytes": 1031,
+      "path": "build/install-packages.sh",
+      "sha256": "cc4ab435f6b2ad51fcc6ea10c0d5fa01620efd86dce2b55e626933094fb8d355"
+    },
+    {
+      "bytes": 156,
+      "path": "build/installer-tests.txt",
+      "sha256": "dfe14615364c9f933d0699438c5dfe05e5ca69231e04d3d25320055ce8f6e6d2"
+    },
+    {
+      "bytes": 733,
+      "path": "build/kernel-download-progress.txt",
+      "sha256": "fe1592d5d92d3b2a66804936c5c55ac47fcda01b19a8a441c8cf66cb417df9bf"
+    },
+    {
+      "bytes": 259132,
+      "path": "build/kernel.config",
+      "sha256": "4a44b880f600fc1f8ad6b8c5a4aee5bc9040a563093c872ccce4df6d202dd8c3"
+    },
+    {
+      "bytes": 1944,
+      "path": "build/module-symbols.json",
+      "sha256": "e6a2b310a47b01fd03efa5b7d938f1090f86ac6809ff0a0340ffa81d61bf2f0f"
+    },
+    {
+      "bytes": 2331,
+      "path": "build/pack-image.py",
+      "sha256": "49fdf8c5ec77acd630c48bbcdef4db424797aa6da82f9be4065e1e8e26c728b6"
+    },
+    {
+      "bytes": 38552,
+      "path": "build/packages.tsv",
+      "sha256": "8f29435fad3d31930b47f69d412f30888ddc28dcd70b925559ed0e8a5751629d"
+    },
+    {
+      "bytes": 509,
+      "path": "build/partition-preflight-tests.txt",
+      "sha256": "69c66e8b942b67ffbc07146e596d85ce702b866d0cae7a798258cc552f60a06c"
+    },
+    {
+      "bytes": 938,
+      "path": "build/run-build.sh",
+      "sha256": "0fd92b29b7d739569d620027797c993ec13a988c0eef0c5f70145d8b12a44dbe"
+    },
+    {
+      "bytes": 1324,
+      "path": "build/run-configure.sh",
+      "sha256": "81bc234521cb733c238c60205a39bdb39554307e9c95927d886780723bc54193"
+    },
+    {
+      "bytes": 2150,
+      "path": "build/run-extra-apps.sh",
+      "sha256": "e629b085d312a7e1955da800d448fc6868c88809de851088ca26853b7f076ed2"
+    },
+    {
+      "bytes": 5876,
+      "path": "build/test-installer.ps1",
+      "sha256": "2a2beea8d7150330dab158d13591753169c878244d24bb7283c9b1bbee1fdc18"
+    },
+    {
+      "bytes": 4520,
+      "path": "build/test-partition-preflight.ps1",
+      "sha256": "9b1ff1b1356e4a357e1f6d7ebe9ea54e32fafb19591657a98f03188994314f16"
+    },
+    {
+      "bytes": 2950,
+      "path": "build/test-wizard-support.ps1",
+      "sha256": "0d614d7c7137467c5c8519201478a329f61b9793c6c104f0ed25bf2045887748"
+    },
+    {
+      "bytes": 12213,
+      "path": "build/test-wizard.ps1",
+      "sha256": "eb3ea701c474642008a208a36489aa8b1f14ed685944ba548a76eda72b6ae3c0"
+    },
+    {
+      "bytes": 1498,
+      "path": "build/update-storage-and-serial.sh",
+      "sha256": "ca1fe3a5bd12d1df4157aefacea798de7a639faafb570ba1ab902befac842565"
+    },
+    {
+      "bytes": 2207,
+      "path": "build/validate-extra-apps.py",
+      "sha256": "c8b353a4bedb0b519c712e7eb42af0f37a9c6abe72ca74528b7a22bcd2609df4"
+    },
+    {
+      "bytes": 4148,
+      "path": "build/validate-image.py",
+      "sha256": "8f9a1f538771dba3ac240ce35526d79721ab50cb919eceb989438861742810ca"
+    },
+    {
+      "bytes": 9114,
+      "path": "build/VALIDATION.md",
+      "sha256": "363d7cc64a79ebad9abae13cb8be2a75de945f615ef9f14a892bccce8b19a6e0"
+    },
+    {
+      "bytes": 39,
+      "path": "build/wizard-additional-tests.txt",
+      "sha256": "0aedd9b931520f7fd1f42430f4f70b6073eef7107abde24da1a1781dde4684e8"
+    },
+    {
+      "bytes": 6620,
+      "path": "build/wizard-device-simulator.cs",
+      "sha256": "e45c932e732674311c503c696401fcf9c0cd89d7aea1d461afbb8ae050548cb2"
+    },
+    {
+      "bytes": 23,
+      "path": "build/wizard-package-tests.txt",
+      "sha256": "3256b8904211fdc9d13dfb7230ba54f4752f2f9dc44638c217890374490f611e"
+    },
+    {
+      "bytes": 203,
+      "path": "build/wizard-support-tests.txt",
+      "sha256": "42f8b8c56fff06d96d61f3c17fa78878483ca21fbfc0817edb82040331d8cddf"
+    },
+    {
+      "bytes": 900,
+      "path": "build/wizard-tests.txt",
+      "sha256": "07a6ebbea76f90d753450e4f450237869d4f8708e492e7342a5a4dfffe9d3f5c"
+    },
+    {
+      "bytes": 5134,
+      "path": "docs/APPS.md",
+      "sha256": "97a663f9ba205075dd794cfd46dec808de1ce3e91e90f7bc0a5f63c9fee4d344"
+    },
+    {
+      "bytes": 4865,
+      "path": "docs/DRIVERS.md",
+      "sha256": "71e327628a2fa24411e5bd25bba418f3cf16ca359420e07ac4cfa4e17a12711a"
+    },
+    {
+      "bytes": 3288,
+      "path": "docs/HARDWARE-HISTORY.md",
+      "sha256": "d5916b22dcc0ac9b760cae0192a49ecaa7bfa52f44eaae735e0f0e8d7c3babe4"
+    },
+    {
+      "bytes": 4409,
+      "path": "docs/PARTITION-CHECK.md",
+      "sha256": "da64ccaf81c429e81cf6ffaa4b3a0ca19f2e9b5437199346b0723d5c40d5e992"
+    },
+    {
+      "bytes": 15230,
+      "path": "docs/TUTORIAL.md",
+      "sha256": "ad3b6a21ae4aad651d3ffb0bceb55a9d2af0426f499acc7c0abe83405b9c8c6b"
+    },
+    {
+      "bytes": 4960,
+      "path": "drivers/android_usb.inf",
+      "sha256": "1abc2221ebfb56ed04b66baee32d5d92f2993c0bb09d1de8cc48220c39b88e2c"
+    },
+    {
+      "bytes": 38696,
+      "path": "drivers/androidusb.sys",
+      "sha256": "af409df176f2094ae01c22adbcbb3da033901a87d3eacec728419b9c62eef62f"
+    },
+    {
+      "bytes": 10188,
+      "path": "drivers/androidusba64.cat",
+      "sha256": "d21026d55d441b14f464724eb06a1e7e367ec5ccefb7ffca135691a111fc974e"
+    },
+    {
+      "bytes": 1721576,
+      "path": "drivers/google-r13/usb_driver/amd64/WdfCoInstaller01009.dll",
+      "sha256": "18487b4ff94edccc98ed59d9fca662d4a1331c5f1e14df8db3093256dd9f1c3e"
+    },
+    {
+      "bytes": 1002728,
+      "path": "drivers/google-r13/usb_driver/amd64/winusbcoinstaller2.dll",
+      "sha256": "981a17effddbc20377512ddaec9f22c2b7067e17a3e2a8ccf82bb7bb7b2420b6"
+    },
+    {
+      "bytes": 2152176,
+      "path": "drivers/google-r13/usb_driver/amd64/WUDFUpdate_01009.dll",
+      "sha256": "015f26bbcd619a0b67b5eaa985b69582bac27d5cbca99ce747a76532fcde4aff"
+    },
+    {
+      "bytes": 6957,
+      "path": "drivers/google-r13/usb_driver/android_winusb.inf",
+      "sha256": "cd1ebe134e3ace2b0c20b16ce62ca8369b1c80f497d6fa584f38dfbfc0a65ade"
+    },
+    {
+      "bytes": 12789,
+      "path": "drivers/google-r13/usb_driver/androidwinusb86.cat",
+      "sha256": "0e694405262cf118265ef4c5303cfa9f510f9630ffce12e3fe5b55e7dab81055"
+    },
+    {
+      "bytes": 12825,
+      "path": "drivers/google-r13/usb_driver/androidwinusba64.cat",
+      "sha256": "f099cdf89446b006ecdec9b81b79a6bc1f5ef6fb014578daa88d01fe5aadd90a"
+    },
+    {
+      "bytes": 1461992,
+      "path": "drivers/google-r13/usb_driver/i386/WdfCoInstaller01009.dll",
+      "sha256": "7a6bf1f950684381205c717a51af2d9c81b203cb1f3db0006a4602e2df675c77"
+    },
+    {
+      "bytes": 851176,
+      "path": "drivers/google-r13/usb_driver/i386/winusbcoinstaller2.dll",
+      "sha256": "ebe3b7708dd974ee87efed3113028d266af87ca8dbae77c47c6f7612824d3d6c"
+    },
+    {
+      "bytes": 1837296,
+      "path": "drivers/google-r13/usb_driver/i386/WUDFUpdate_01009.dll",
+      "sha256": "a902bb3bff785faaeb6432be76f798627a80b2cc45441e16440e46e6d7340f2c"
+    },
+    {
+      "bytes": 64,
+      "path": "drivers/google-r13/usb_driver/source.properties",
+      "sha256": "6c4fc964f7eacc8d106a813cbcba7cbd3cc9598dd6ca19c8061f56b2773e5e4a"
+    },
+    {
+      "bytes": 1919968,
+      "path": "drivers/wdfcoinstaller01005.dll",
+      "sha256": "181841aed878824863f61e096f26091e23a67284e40f5e0b5c24d96335761abf"
+    },
+    {
+      "bytes": 16220160,
+      "path": "images/boot.img",
+      "sha256": "0c5e907d8f9a342523f8ee883c2fb925a5e70b6f6b97ca81980ecb53fc0a87dc"
+    },
+    {
+      "bytes": 401457568,
+      "path": "images/rootfs-001.img",
+      "sha256": "8d1b0de971fd9ce496f693de3dbb903b44cb18f7ffdd6cce6eba785d727f8848"
+    },
+    {
+      "bytes": 401408708,
+      "path": "images/rootfs-002.img",
+      "sha256": "180e10234ceb5d878a9abbbf5f5c149683ab93289029a14b58b22cd3bfd1dd5c"
+    },
+    {
+      "bytes": 389920984,
+      "path": "images/rootfs-003.img",
+      "sha256": "305de51a58e7d62979f6e82b2c7314c5bfd922a1da94cee004654245a4bc8f9f"
+    },
+    {
+      "bytes": 390004340,
+      "path": "images/rootfs-004.img",
+      "sha256": "41d366cbdfb7f460c7eb1e129e7e5e13fe8a0ab5325c0053ec5db270e4806ce8"
+    },
+    {
+      "bytes": 397500024,
+      "path": "images/rootfs-005.img",
+      "sha256": "f41d0a61885ebbc4b132c2ca7a13790fc87a2a18888314b0b9a5b43760ad5441"
+    },
+    {
+      "bytes": 364476320,
+      "path": "images/rootfs-006.img",
+      "sha256": "939a2309405ff75ea998d97f454248b504c0d631550709795ba277a562c040eb"
+    },
+    {
+      "bytes": 402623040,
+      "path": "images/rootfs-007.img",
+      "sha256": "0a3fef38067140b1e045687ea243baa038a3829809a767750367b0fbd95d376f"
+    },
+    {
+      "bytes": 402650872,
+      "path": "images/rootfs-008.img",
+      "sha256": "5f7be4cb6981dbf8a32db9b4cd47d35204b03a012b512580578dffda2720584f"
+    },
+    {
+      "bytes": 396742764,
+      "path": "images/rootfs-009.img",
+      "sha256": "9ac6cbc73fa8f0f0c61cb9368ef0382c2eeee61c61a85acebcba0089b53cb727"
+    },
+    {
+      "bytes": 393998684,
+      "path": "images/rootfs-010.img",
+      "sha256": "d126044486f4498e4dd35dd3df0cdccb3d1c7c1665f901fad7b7da1371fc81fe"
+    },
+    {
+      "bytes": 402048200,
+      "path": "images/rootfs-011.img",
+      "sha256": "705e8c3fb2685a568977ea24ebeb807eedcdfaa607f425de9c766bdb9bfb7acf"
+    },
+    {
+      "bytes": 400131440,
+      "path": "images/rootfs-012.img",
+      "sha256": "4b4d87b909ae57700344e3988815d41cdb3214a08f3c417c69e64130556067a0"
+    },
+    {
+      "bytes": 393101188,
+      "path": "images/rootfs-013.img",
+      "sha256": "d3c9db7f9dfd064a947ab70e93bd1609065b6638bae17d9b5dc04b86a137912b"
+    },
+    {
+      "bytes": 383074052,
+      "path": "images/rootfs-014.img",
+      "sha256": "90d42f16980c635a10dad8c9acfa856655ab9eab15794683decdd6cabcd9f7bd"
+    },
+    {
+      "bytes": 204965808,
+      "path": "images/rootfs-015.img",
+      "sha256": "dd95a02881b1eb50fc8239da28c65abeb356ad8f1cb953fab6ff1c3b79b630a6"
+    },
+    {
+      "bytes": 2606,
+      "path": "images/rootfs-segments.json",
+      "sha256": "718cf6d45197c49a1288a5b93b883099caded58cc27e87ac6a49c4b121e7966a"
+    },
+    {
+      "bytes": 4096,
+      "path": "images/vbmeta-disabled.img",
+      "sha256": "033a258f92a16f2b860facb4c8417c188ffa811719c304c81984174202cd38a4"
+    },
+    {
+      "bytes": 1085,
+      "path": "Install-Driver.ps1",
+      "sha256": "92d0a3f1eebc16afb92d70844c9361069271526488404863de32b837f3c2b006"
+    },
+    {
+      "bytes": 3720,
+      "path": "Install.ps1",
+      "sha256": "f110c93c7307e434f4d61614b8dfc47150d374efa623fbae94dafb80972a86b4"
+    },
+    {
+      "bytes": 12079,
+      "path": "README.md",
+      "sha256": "1c4c3a2b643f8e32b96bb6d95606ac064797dfca10408eb8775153a95ae19df8"
+    },
+    {
+      "bytes": 203,
+      "path": "Repair-Startup.cmd",
+      "sha256": "da9f787e31574a7f469946160430b7f4dcf45117c6dc58a746bed69be40614fc"
+    },
+    {
+      "bytes": 600,
+      "path": "Repair-Startup.ps1",
+      "sha256": "45aae1d998f2e09136bdee3af4d6271a433be177cf4bd2c55f9832b91745b1eb"
+    },
+    {
+      "bytes": 49,
+      "path": "scripts/linux/90-oneplus6-rtc.rules",
+      "sha256": "9fdd4ad05d1c53a6d37df79d00d0bd418d77e0ea9d5c03f24ecae9a021f038f8"
+    },
+    {
+      "bytes": 297,
+      "path": "scripts/linux/99-oneplus6-internal-storage.rules",
+      "sha256": "77ed9479e8ef673e6fbf1e0d8b378ce3cd4d69989b23569f5d3a840e2f4ef725"
+    },
+    {
+      "bytes": 262,
+      "path": "scripts/linux/oneplus6-bluetooth-address.service",
+      "sha256": "17b2a96ae8f82a9e7d9f99ca12a929c841d5b7a01c2d8a5f4ad21dc06840b030"
+    },
+    {
+      "bytes": 270,
+      "path": "scripts/linux/oneplus6-clock-restore.service",
+      "sha256": "347b07506f843ac6f230ab99f506f214ec04bf1d7e2b297a92acffc88adca952"
+    },
+    {
+      "bytes": 2703,
+      "path": "scripts/linux/orbital-usb-gadget",
+      "sha256": "6e0c6a49681da8e641674c11793e4bed5aa72ed937488584540137e875e64a22"
+    },
+    {
+      "bytes": 3161,
+      "path": "scripts/linux/prepare-bluetooth-address.py",
+      "sha256": "9943576dc4eb1c0f7850fda7f87b1872b834daa6bc9035fbeb978a691dc4e322"
+    },
+    {
+      "bytes": 29,
+      "path": "scripts/linux/usb-host-runtime/Makefile",
+      "sha256": "3ab32ef55835b9256f01d4ddf0c403e18a984e9de1ae3465a8113592138eed00"
+    },
+    {
+      "bytes": 1379,
+      "path": "scripts/linux/usb-host-runtime/oneplus6_usb_host.c",
+      "sha256": "95930235612327383ff5b03185055f28e8e12e2cef9a977a7f1ce015504b3f7e"
+    },
+    {
+      "bytes": 251216,
+      "path": "scripts/linux/usb-host-runtime/oneplus6_usb_host.ko",
+      "sha256": "74fdbb802fe6b35c653681938a5cc7f69488cf2b1644c2d3377b615a6252c099"
+    },
+    {
+      "bytes": 442,
+      "path": "scripts/linux/usb-host-runtime/oneplus6-usb-host.service",
+      "sha256": "01b8d2220443a9c5ab3e582a8ab3563261b997621aeb0dfd48cad69b91ce55a9"
+    },
+    {
+      "bytes": 2288,
+      "path": "scripts/linux/usb-host-runtime/oneplus6-usb-mode",
+      "sha256": "5af6f9ff27431faf7ec3278feff85d3f60cde3904140d1baf2c9c0f802bb94a9"
+    },
+    {
+      "bytes": 2076,
+      "path": "scripts/linux/usb-host-runtime/README.md",
+      "sha256": "0cdc36b99ecdf101dbe77d23edca3eb39d6b5502e44d78ec2411779148c1642f"
+    },
+    {
+      "bytes": 467,
+      "path": "scripts/linux/usb-host-runtime/restore.sh",
+      "sha256": "fc41dd0beaaf5a6bb760bedf4b69ef3b4ca03849bf051ecfa045e46fce2d3278"
+    },
+    {
+      "bytes": 657,
+      "path": "scripts/linux/usb-host-runtime/start.sh",
+      "sha256": "bf884bcb95a277eacb75085f2e1412a422b156a9a534b5ecd7b567b7f9ad3ebe"
+    },
+    {
+      "bytes": 14897,
+      "path": "scripts/windows/Phone-Tools.ps1",
+      "sha256": "5840142e4c2aa72d818b5cfb53aaacb0b1536b3f29f246f3ccf8e0c8aa09600d"
+    },
+    {
+      "bytes": 225,
+      "path": "Start.cmd",
+      "sha256": "6dbaa5af4a6e63fc3d35cf7b0cfbf1c5b5f2568975922ba1accb0dddc172fb74"
+    },
+    {
+      "bytes": 7741592,
+      "path": "tools/platform-tools/adb.exe",
+      "sha256": "56656270da132f44e9cb4fb86a12ba965635c80423d43dcdd944d9fec4ab4622"
+    },
+    {
+      "bytes": 108184,
+      "path": "tools/platform-tools/AdbWinApi.dll",
+      "sha256": "a00cf631dd12c82561ffccefdb1a99a27c527253b04f06ca8fc1bb86ba2148c4"
+    },
+    {
+      "bytes": 73368,
+      "path": "tools/platform-tools/AdbWinUsbApi.dll",
+      "sha256": "e4d72d5ba3bf4b027f1b7a3781aae0b04712c1a52244bea277fb57dd75a85702"
+    },
+    {
+      "bytes": 2096280,
+      "path": "tools/platform-tools/fastboot.exe",
+      "sha256": "561bec25f791d2ee75ed57ac84a09960c9fadb62f531240a6896fba1cb091d1d"
+    },
+    {
+      "bytes": 243016,
+      "path": "tools/platform-tools/libwinpthread-1.dll",
+      "sha256": "6712db9c72a863d6b1f3ba63f183b9f2cf194033c3a03e1b3ecdbdfb94a79b58"
+    },
+    {
+      "bytes": 1161702,
+      "path": "tools/platform-tools/NOTICE.txt",
+      "sha256": "bfedfb7b22c5d204baecbccfbb9a6de6e848ef19f9318088f15769bfbf4b8f79"
+    },
+    {
+      "bytes": 38,
+      "path": "tools/platform-tools/source.properties",
+      "sha256": "6f16c7815ee0a1b820ca24c8fdad8e26f07da492b22c2b370c6db136425a2136"
+    },
+    {
+      "bytes": 20816,
+      "path": "tools/powershell/Accessibility.dll",
+      "sha256": "d8e31d4bf36476e75470730d469be5a471d293bbdece8708cdb1344ecba6d498"
+    },
+    {
+      "bytes": 4973,
+      "path": "tools/powershell/build.manifest",
+      "sha256": "07368749f01394e1ff712194d4732a7691699da25e17c0eb445688784e605f2e"
+    },
+    {
+      "bytes": 3277,
+      "path": "tools/powershell/build.manifest.sig",
+      "sha256": "2025d032fbc003edfbc8b4c39ee57964e9a4bb9cb100346e5cdb8ce224423e5b"
+    },
+    {
+      "bytes": 317776,
+      "path": "tools/powershell/clretwrc.dll",
+      "sha256": "4b848b0ed6ad94a455a85e93cd0c10faef62f349c7ce6f39415ae55af72655d0"
+    },
+    {
+      "bytes": 674088,
+      "path": "tools/powershell/clrgc.dll",
+      "sha256": "ebfb09f29cfdc3cd269a4a5bccc0bc6e4e7afce9a7d263e43cb52bdec98e9e43"
+    },
+    {
+      "bytes": 711464,
+      "path": "tools/powershell/clrgcexp.dll",
+      "sha256": "936c6122bb95df8bb6c7552e93ac01e426bfa5a5081dd7fc774703e05edb2d04"
+    },
+    {
+      "bytes": 2095912,
+      "path": "tools/powershell/clrjit.dll",
+      "sha256": "e33038c23f32074683e170b0ea74dae6ee74a05bb5e8ef6c9fd4cc43771b34cf"
+    },
+    {
+      "bytes": 4613456,
+      "path": "tools/powershell/coreclr.dll",
+      "sha256": "1bc65b8d45474b19adf3ca85ce881087aff599ffc72b2c1a323e878227757b65"
+    },
+    {
+      "bytes": 71552,
+      "path": "tools/powershell/createdump.exe",
+      "sha256": "da50d230f70332385b86c44f9dc3f571b60340f8b603bc0e2f201b5a19240acd"
+    },
+    {
+      "bytes": 4751552,
+      "path": "tools/powershell/D3DCompiler_47_cor3.dll",
+      "sha256": "f4ed5f4a7089fbdee2c53bd381932267965a0223738c64eb107995ce47db7930"
+    },
+    {
+      "bytes": 509736,
+      "path": "tools/powershell/DirectWriteForwarder.dll",
+      "sha256": "84a254d16d68bdea52981338cb9ed5a2cc52369b51c8c91e72c4714ee2ad199e"
+    },
+    {
+      "bytes": 3420,
+      "path": "tools/powershell/en-US/default.help.txt",
+      "sha256": "5ad33ad117ecd78ad5e84ad745e69d45e6a6a10e68a0c7333c2ce95e102fd602"
+    },
+    {
+      "bytes": 67104,
+      "path": "tools/powershell/getfilesiginforedist.dll",
+      "sha256": "153eefb2eafa8b2b909854cc1f941350efb1170e179a299de8836b8ec5ce6a7a"
+    },
+    {
+      "bytes": 30536,
+      "path": "tools/powershell/getfilesiginforedistwrapper.dll",
+      "sha256": "98860bc14f245a504a8bf44ff13db04ff31eaff86894cfa37daac5942bef5f9f"
+    },
+    {
+      "bytes": 379728,
+      "path": "tools/powershell/hostfxr.dll",
+      "sha256": "5b9358572daa76176f97f1bb80fe764b24ee1bc2cce0579230e7f9a28e3fbbed"
+    },
+    {
+      "bytes": 378664,
+      "path": "tools/powershell/hostpolicy.dll",
+      "sha256": "84275dc570382246b4b36ebb3094c2b38190c2fd80998d1da20b95dfcae1c546"
+    },
+    {
+      "bytes": 845616,
+      "path": "tools/powershell/Humanizer.dll",
+      "sha256": "e79f5bc6e68394319e345ba74853a690e2c5af3010b3e10e874ad65082267661"
+    },
+    {
+      "bytes": 23231,
+      "path": "tools/powershell/Install-PowerShellRemoting.ps1",
+      "sha256": "9eb2328e2b61bd9131cd001b4256c5e007beba353a3327491fcc857126d58b95"
+    },
+    {
+      "bytes": 17234,
+      "path": "tools/powershell/InstallPSCorePolicyDefinitions.ps1",
+      "sha256": "188fde0f623093d7fed6b5f461612341ba55b8f251625fa67d721d035bd41dfd"
+    },
+    {
+      "bytes": 145200,
+      "path": "tools/powershell/Json.More.dll",
+      "sha256": "37f4ac64ebe59367e7d7f6a0120a36a5183bb1db7623bb5da5a7b9c561ddb764"
+    },
+    {
+      "bytes": 75592,
+      "path": "tools/powershell/JsonPointer.Net.dll",
+      "sha256": "17c59587a7ca59dc229b81cd11edc0c8c5621ed9420e0ae11c32e25c2ede7c26"
+    },
+    {
+      "bytes": 812848,
+      "path": "tools/powershell/JsonSchema.Net.dll",
+      "sha256": "f46da4d56677fd2132b86be7ab593c28e868317c7138208ce052f8c9b44950ae"
+    },
+    {
+      "bytes": 1095,
+      "path": "tools/powershell/LICENSE.txt",
+      "sha256": "296604f12546653ed97726dc5fc2f3945d4cca1f07abd2589f531647177b06fc"
+    },
+    {
+      "bytes": 1361736,
+      "path": "tools/powershell/Markdig.Signed.dll",
+      "sha256": "ac92a761c035ad1b3f1216e01063b2ea4a97dbae6d4c120082d667fa5597041c"
+    },
+    {
+      "bytes": 923440,
+      "path": "tools/powershell/Microsoft.ApplicationInsights.dll",
+      "sha256": "3b80f42fb092b0f16f2434b3cea44488cda71135f64f3855554a3a9f38fb0cb2"
+    },
+    {
+      "bytes": 30512,
+      "path": "tools/powershell/Microsoft.Bcl.AsyncInterfaces.dll",
+      "sha256": "9f9a2e19bc986086d5d4e5a8a7ce47bea895a691f5fff9e5dfc5df42b6bc9aea"
+    },
+    {
+      "bytes": 18536272,
+      "path": "tools/powershell/Microsoft.CodeAnalysis.CSharp.dll",
+      "sha256": "5e9323e98d99f669acd10705c40d985dbabeaf0984285ed32922f91df223124b"
+    },
+    {
+      "bytes": 8128336,
+      "path": "tools/powershell/Microsoft.CodeAnalysis.dll",
+      "sha256": "e7a25cbdec95390e9672659872189da368032625d784c25569617617932c145f"
+    },
+    {
+      "bytes": 980816,
+      "path": "tools/powershell/Microsoft.CSharp.dll",
+      "sha256": "d8ea1fbbaafdc9734420131c5d1f4624826e411bad3e51d3eb4fb95ab154f66f"
+    },
+    {
+      "bytes": 42824,
+      "path": "tools/powershell/Microsoft.Extensions.ObjectPool.dll",
+      "sha256": "fdc66b71afbb97bfbd301d592b5f75fd54e0960395df86da0ca998afdf93fff0"
+    },
+    {
+      "bytes": 493360,
+      "path": "tools/powershell/Microsoft.Management.Infrastructure.CimCmdlets.dll",
+      "sha256": "88358dbf6c0dffa1061041f2df43f01b203edf87326d20ee983d73527978bf1c"
+    },
+    {
+      "bytes": 309040,
+      "path": "tools/powershell/microsoft.management.infrastructure.dll",
+      "sha256": "2a23f13283d8ab83d358b5d4d1bdaa58c10d17c220067c6c8416dde76f047779"
+    },
+    {
+      "bytes": 362288,
+      "path": "tools/powershell/microsoft.management.infrastructure.native.dll",
+      "sha256": "644dd29bc4cb4fc94b83944145a507e6cf3bba715d6b4710ac00753bf3bd63b7"
+    },
+    {
+      "bytes": 28192,
+      "path": "tools/powershell/microsoft.management.infrastructure.native.unmanaged.dll",
+      "sha256": "9bee4e35576355156f00e2e47ef57aa2c8ca64390c112f083a772f2219026293"
+    },
+    {
+      "bytes": 333600,
+      "path": "tools/powershell/Microsoft.PowerShell.Commands.Diagnostics.dll",
+      "sha256": "d435a4e08161410392bfc03dbbe64d0999520ce33b3ff4ff8878c6f970dfadc7"
+    },
+    {
+      "bytes": 1124128,
+      "path": "tools/powershell/Microsoft.PowerShell.Commands.Management.dll",
+      "sha256": "2181516b3a55866a2263ddab22a7547fc815240f474199088b8aba030b92264a"
+    },
+    {
+      "bytes": 1652528,
+      "path": "tools/powershell/Microsoft.PowerShell.Commands.Utility.dll",
+      "sha256": "6cfb73421e9760d77068dc7fd462fcd4cdf75a54adebe87191792c52c0822127"
+    },
+    {
+      "bytes": 579384,
+      "path": "tools/powershell/Microsoft.PowerShell.ConsoleHost.dll",
+      "sha256": "1ff302e15d7080c5eca6b97624802bb862468bd9186011ca52a6113e1bdeb182"
+    },
+    {
+      "bytes": 231200,
+      "path": "tools/powershell/Microsoft.PowerShell.CoreCLR.Eventing.dll",
+      "sha256": "cea91c892ea3b6c8134ad55bee33b0512b7bac7e61b9ad51a930808c515731f8"
+    },
+    {
+      "bytes": 993056,
+      "path": "tools/powershell/Microsoft.PowerShell.GraphicalHost.dll",
+      "sha256": "096a759c16d8b86834f4cd5393fd910efea4605d771de9f8b2cf8d2ba28b975c"
+    },
+    {
+      "bytes": 4904,
+      "path": "tools/powershell/Microsoft.PowerShell.GraphicalHost.dll.config",
+      "sha256": "04ef1b37822130ae6ac35d2ca9cb5224c87fbeb3ad2b0c48f953c87b083cc26c"
+    },
+    {
+      "bytes": 55064,
+      "path": "tools/powershell/Microsoft.PowerShell.MarkdownRender.dll",
+      "sha256": "51381b4eeb0f22543def68bf37a994f044541df0058a53288ea60255c08b6bab"
+    },
+    {
+      "bytes": 142632,
+      "path": "tools/powershell/Microsoft.PowerShell.SDK.dll",
+      "sha256": "900f52a141214b2f18425ce45eccb8e7d3659e7b8b67bf10b7d37233dc969938"
+    },
+    {
+      "bytes": 345896,
+      "path": "tools/powershell/Microsoft.PowerShell.Security.dll",
+      "sha256": "2b1c83f3e90432b117cefc4d63e3bdb3962a01a97f0beaf81a68b5b57b13bf8d"
+    },
+    {
+      "bytes": 1193768,
+      "path": "tools/powershell/Microsoft.VisualBasic.Core.dll",
+      "sha256": "578203d4915aa43283a3d6fa1083f4b80f333ef544e39ff0fcfdada1b7499a7d"
+    },
+    {
+      "bytes": 18728,
+      "path": "tools/powershell/Microsoft.VisualBasic.dll",
+      "sha256": "706f3649934698e9e74edc62c8a704cac2914b58285c886a9333851e551ae121"
+    },
+    {
+      "bytes": 247592,
+      "path": "tools/powershell/Microsoft.VisualBasic.Forms.dll",
+      "sha256": "1f77ad5ae5899b78937f9deca4b5a35d07a58155fea27f5f2c2676619ced6e24"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/Microsoft.Win32.Primitives.dll",
+      "sha256": "637adb956e9e80549239f1707db3885683504efbfc2ed8ea93a3d187ef53789c"
+    },
+    {
+      "bytes": 34600,
+      "path": "tools/powershell/Microsoft.Win32.Registry.AccessControl.dll",
+      "sha256": "aa5d740dceb65becfa75efc8b02019a0990e41d5276c2bf50d07bffadbf9b182"
+    },
+    {
+      "bytes": 116560,
+      "path": "tools/powershell/Microsoft.Win32.Registry.dll",
+      "sha256": "143a613fc7c87e09c02cac0cc1469f850120bed98c5a1602ad84fc42b6c1ae63"
+    },
+    {
+      "bytes": 116520,
+      "path": "tools/powershell/Microsoft.Win32.SystemEvents.dll",
+      "sha256": "1fab4029b47ea6643f4bb8548b7f27a2e8b764d7ec239acc891f03eababdcec3"
+    },
+    {
+      "bytes": 542520,
+      "path": "tools/powershell/Microsoft.WSMan.Management.dll",
+      "sha256": "b2448e616181484389f696662707b8afd002d389bf597a1c4f433e0c9d2a8db5"
+    },
+    {
+      "bytes": 157472,
+      "path": "tools/powershell/Microsoft.WSMan.Runtime.dll",
+      "sha256": "a9cf84646751d2debe5d81befb7f3ccb4168e57a3384c80035cd2815e235ab3c"
+    },
+    {
+      "bytes": 15219,
+      "path": "tools/powershell/Modules/CimCmdlets/CimCmdlets.psd1",
+      "sha256": "68fc495cfa29bb5e5dc965314bcb46a6c36363270856af4053fc1bf81e69cd31"
+    },
+    {
+      "bytes": 12873,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Archive/.signature.p7s",
+      "sha256": "1c4ee42e1fa99a2768fa8feddaadf70a84f8ea8f273234061a6781d41da0fad4"
+    },
+    {
+      "bytes": 17109,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Archive/en-US/ArchiveResources.psd1",
+      "sha256": "15c2c0874890e5c715aa513c744ca99803a2629466cbb3c62e41ae3cfc857d66"
+    },
+    {
+      "bytes": 14859,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Archive/Microsoft.PowerShell.Archive.psd1",
+      "sha256": "95e193e52b66e19c8acd007ab2958b5020b3fdff52227162b09c5110f01e2685"
+    },
+    {
+      "bytes": 77022,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Archive/Microsoft.PowerShell.Archive.psm1",
+      "sha256": "48f095c3a48f95aab0714c06a6efdb798c77f957948aaf02caa16cf50692d2f7"
+    },
+    {
+      "bytes": 18247,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Diagnostics/Diagnostics.format.ps1xml",
+      "sha256": "e5fe4a38786ce41ce79a6112ee616cfd12847790e51fbde36beb6f35454d1291"
+    },
+    {
+      "bytes": 20845,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Diagnostics/Event.format.ps1xml",
+      "sha256": "2ad5808e212b93441a548d68aa24cff7a49feadc287ed4f654bfd9fb0d31d43e"
+    },
+    {
+      "bytes": 20270,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Diagnostics/GetEvent.types.ps1xml",
+      "sha256": "9a3638b4a3a315dfc8d30339ffd1e1f780ae52b3328f09b2282c9f067647ddd3"
+    },
+    {
+      "bytes": 14871,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Diagnostics/Microsoft.PowerShell.Diagnostics.psd1",
+      "sha256": "76750d28ba0b76c81d76ba57e0b72b499e3deee5a1e0d1fb1e5f357ac2884240"
+    },
+    {
+      "bytes": 14757,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Host/Microsoft.PowerShell.Host.psd1",
+      "sha256": "a8f91dce58996f571e36e768e3b96157a51bfd7d745d7c45f276459282f32d20"
+    },
+    {
+      "bytes": 16056,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Management/Microsoft.PowerShell.Management.psd1",
+      "sha256": "ee6b8ff3d08d0f7205d241619f00a6533a25e2b6a1a0f6cbbdcdc212cd6b6e5e"
+    },
+    {
+      "bytes": 12873,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/.signature.p7s",
+      "sha256": "882cef83d74ad2226ec51479280913b0b6c919da35bc7365438d6ec540fb1018"
+    },
+    {
+      "bytes": 429624,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Azure.Core.dll",
+      "sha256": "0c85c8cc3856d5beb91895d1a8e00f785453f2aa538d85ee9ace030b537f0fc2"
+    },
+    {
+      "bytes": 357944,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Azure.Identity.dll",
+      "sha256": "b960ab88c55a7edf0ff7a659cbc88fda2dc8219221d46b7fcb92245b8e8eefb4"
+    },
+    {
+      "bytes": 26696,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.Bcl.AsyncInterfaces.dll",
+      "sha256": "fd587ef95461251b8d4b3d493d77102120622b1fd32b87bb98e032e1365480a1"
+    },
+    {
+      "bytes": 22048,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.Extensions.FileProviders.Abstractions.dll",
+      "sha256": "fa1fecf3c081a0ef366100169cd539ad03ee10cd18bcf89de56e9cb8d3659d4f"
+    },
+    {
+      "bytes": 45088,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.Extensions.FileSystemGlobbing.dll",
+      "sha256": "152beba2d6f82210f17696b2be9498adc9c38d32b9e2fd03ba87810b838f811d"
+    },
+    {
+      "bytes": 44064,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.Extensions.Primitives.dll",
+      "sha256": "7c6bc24a7d6a1c3c1fb4fc521174cf43e931a19f8bb88754fb738a6402848e20"
+    },
+    {
+      "bytes": 1664544,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.Identity.Client.dll",
+      "sha256": "924340c47cbc74b1b811059860defa3b136500bb97ef8b6db95631f2391741d0"
+    },
+    {
+      "bytes": 65568,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.Identity.Client.Extensions.Msal.dll",
+      "sha256": "b084586684b03456481a6aa0ac0b149f87ebbc6fb01735d8005f987031bd0343"
+    },
+    {
+      "bytes": 18976,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Microsoft.IdentityModel.Abstractions.dll",
+      "sha256": "7a77f7894d7f925c2e806737b8f4f036cd0d8b7e7843f824ba1139c10a0b3e25"
+    },
+    {
+      "bytes": 732328,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/Newtonsoft.Json.dll",
+      "sha256": "03660811c9f16b02066bf231a7efeeb40f8c118d8e6f1b81f603817731d23c3f"
+    },
+    {
+      "bytes": 613824,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Commands.dll",
+      "sha256": "762988b531247a8ac282b85e0bc81004fa9d02b9118a24c3b18b3a97f1dade48"
+    },
+    {
+      "bytes": 122800,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Common.dll",
+      "sha256": "e8932ac0c5d7e306551bc4b585f582baef7651f21c88d4976445c0bfdf29f227"
+    },
+    {
+      "bytes": 170424,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Configuration.dll",
+      "sha256": "0bb37c45575cbcccc279a4250fb7f0d87de5c0a3ddc16565542a6ed0e5682c6b"
+    },
+    {
+      "bytes": 67616,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Credentials.dll",
+      "sha256": "e5f44ddc086a8f40989c70460e22e25095d75ac402faf6ff436e6a08c9cec71f"
+    },
+    {
+      "bytes": 93728,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.DependencyResolver.Core.dll",
+      "sha256": "077951fea107ed42180aa5eaaa0be047070a0eff32a62999a8280535cb5d4f3d"
+    },
+    {
+      "bytes": 131104,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Frameworks.dll",
+      "sha256": "c79e07959989fe7e99f31171ef712f9665474e652b4c16bc729160114697f8d4"
+    },
+    {
+      "bytes": 56760,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.LibraryModel.dll",
+      "sha256": "eaf71d1d5dd771dac1510c8779c2fdc98d539c8c07934ee114679d453fa60c21"
+    },
+    {
+      "bytes": 689088,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Packaging.dll",
+      "sha256": "877e82582d7802aca0b2fd53d34175b42d01bcf713a77d6d0a9e8a73c47ee2a4"
+    },
+    {
+      "bytes": 219056,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.ProjectModel.dll",
+      "sha256": "275a531de109d62f71d745db656d295511dd53cf0fd141cc0153ad357bfc8163"
+    },
+    {
+      "bytes": 786368,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Protocol.dll",
+      "sha256": "ab3fcf87aba83ac429fb040d5c36a4b7e9af334c923f8f27041c93046d2af9cb"
+    },
+    {
+      "bytes": 65984,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/NuGet.Versioning.dll",
+      "sha256": "77b3fad9d3d369538f765035dd142d3d91785ce1308c40c5ca13bf84c9e78ecd"
+    },
+    {
+      "bytes": 41240,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Buffers.dll",
+      "sha256": "02567b9c099594434a60d6e024ce508442cd93ed80411342ef158274e3161b06"
+    },
+    {
+      "bytes": 189104,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Diagnostics.DiagnosticSource.dll",
+      "sha256": "1887592615fc08bbc91ad62307c8c11dfc14c45bf120d271d66be4a0d1a149a7"
+    },
+    {
+      "bytes": 28552,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.IO.FileSystem.AccessControl.dll",
+      "sha256": "e6026501ad4056ff2f1655b0afdfe8923bc6e8fbad67e1e9ef56e3002f49fbb9"
+    },
+    {
+      "bytes": 31016,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Memory.Data.dll",
+      "sha256": "6cf06482f4fd82af659c2eb4b7bdeae51ec171ab1ca3b3cbf0328c6a4b882242"
+    },
+    {
+      "bytes": 162616,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Memory.dll",
+      "sha256": "dad4aa9cf6576ba4b5cb64d8ddec7332dc097c340f90bb95a5b667194ee5c7ed"
+    },
+    {
+      "bytes": 126152,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Numerics.Vectors.dll",
+      "sha256": "e5b1e3defa97a3aa29cc20be0c9d525c86bb9c716f3b85f9a82ce1f30ff6310e"
+    },
+    {
+      "bytes": 38416,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "5798e9f67cdf4ded31dc6702afc92cf9578b89085746dbea96e521bd736e4ba4"
+    },
+    {
+      "bytes": 33672,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Security.AccessControl.dll",
+      "sha256": "1fda491eebdb19ea0a83cf6c16ab5dd004a1bfdfc845ede017ebe0945beb927f"
+    },
+    {
+      "bytes": 23696,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Security.Cryptography.ProtectedData.dll",
+      "sha256": "a79ad1e9e7205bd790f40d6c1900baf1a9c8caa06089878d24ed3599ac3228a9"
+    },
+    {
+      "bytes": 18312,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Security.Principal.Windows.dll",
+      "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806"
+    },
+    {
+      "bytes": 99384,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Text.Encodings.Web.dll",
+      "sha256": "27ac3607eff15d291b23978f91ff66e83a60c9987aeb4ccd8939e76c7e3ed1f0"
+    },
+    {
+      "bytes": 644904,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Text.Json.dll",
+      "sha256": "0cf5a9763c98f09e94dfcdaa4437e9508eabe2e50b408ba421d5faf734c5556a"
+    },
+    {
+      "bytes": 25984,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.Threading.Tasks.Extensions.dll",
+      "sha256": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6"
+    },
+    {
+      "bytes": 25232,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/dependencies/System.ValueTuple.dll",
+      "sha256": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4"
+    },
+    {
+      "bytes": 17567,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/InstallPSResourceGetPolicyDefinitions.ps1",
+      "sha256": "7429201a7a4be49feb0456dedbd47e9e753dda4ee871a8e6b977a0917f96745d"
+    },
+    {
+      "bytes": 1095,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/LICENSE",
+      "sha256": "be5723395260d4f07283d596f4b375810eb695653d48d52a5062c0f7070573a3"
+    },
+    {
+      "bytes": 433184,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/Microsoft.PowerShell.PSResourceGet.dll",
+      "sha256": "c9eccb0e5313ced30e7da3903c27f1a97c6e8b0793a0a91160c4bee346f3ee02"
+    },
+    {
+      "bytes": 138856,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/Microsoft.PowerShell.PSResourceGet.pdb",
+      "sha256": "a8890484e98d618f366a5aadcf34f9ab8d9d2c51ac08e7e4789e7c733d62b653"
+    },
+    {
+      "bytes": 20644,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/Microsoft.PowerShell.PSResourceGet.psd1",
+      "sha256": "13a0c3ea11f35e08dd1ee06a15ee9ee793062752ef5da63b43e7c4bc64976328"
+    },
+    {
+      "bytes": 17978,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/Microsoft.PowerShell.PSResourceGet.psm1",
+      "sha256": "303a5b8dd3749da6a7530e2f040ddc1ecfcca280120dceda473ebb2285661ce8"
+    },
+    {
+      "bytes": 158819,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/Notice.txt",
+      "sha256": "cb3714c1f7fc609fee9264c5f7e87df89121d09242a4dccefe4815e9d784aa65"
+    },
+    {
+      "bytes": 23783,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/PSGet.Format.ps1xml",
+      "sha256": "097fe2bbe4c6bc7829c64114e46e51479574b5b9e4b2f84d148f29b2fae0be9a"
+    },
+    {
+      "bytes": 1364,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/PSResourceRepository.adml",
+      "sha256": "1c8163f8163797c4b91466a94207e356256b8f770a0c591c68cd1fadd015a79a"
+    },
+    {
+      "bytes": 1839,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.PSResourceGet/PSResourceRepository.admx",
+      "sha256": "37bcb0428c05343483e7b5aa2f76ad3f804ba87830526ec42e8f8a91736d4aa9"
+    },
+    {
+      "bytes": 15451,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Security/Microsoft.PowerShell.Security.psd1",
+      "sha256": "837c19f109ca2045a8a2e5f308321071dbb151d2bd27c4f0cfe1bc8762d79d8c"
+    },
+    {
+      "bytes": 20169,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Security/Security.types.ps1xml",
+      "sha256": "63db7d9f50c5394bfcd7aa4b446e1df5ce746ec964d5047f7ef579a80f52aead"
+    },
+    {
+      "bytes": 12812,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.ThreadJob/.signature.p7s",
+      "sha256": "3db2f058a8f27f3e7be0e22e8258944f9a6412a379dffc66f99f3e592899dec4"
+    },
+    {
+      "bytes": 19596,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.ThreadJob/en-us/Microsoft.PowerShell.ThreadJob.dll-Help.xml",
+      "sha256": "6e5aa422bfde0133d9fc12cab32c404557ca7cddda1ff888bf69395595928003"
+    },
+    {
+      "bytes": 1095,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.ThreadJob/LICENSE",
+      "sha256": "296604f12546653ed97726dc5fc2f3945d4cca1f07abd2589f531647177b06fc"
+    },
+    {
+      "bytes": 34840,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.ThreadJob/Microsoft.PowerShell.ThreadJob.dll",
+      "sha256": "f89ab468ec1329474288fb0faad81600005be3da88dc2b8a2631cfbdd64f394a"
+    },
+    {
+      "bytes": 18088,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.ThreadJob/Microsoft.PowerShell.ThreadJob.psd1",
+      "sha256": "4e9cb7a6d8a94560f0025b807162baaa9c4a6af4254d3fa7e71b23e0dcc1fb25"
+    },
+    {
+      "bytes": 1979,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.ThreadJob/ThirdPartyNotices.txt",
+      "sha256": "296ff3e4a93bc8c20ca5c20d0e1a70b8c4622fadf0351a37845a63ed52585279"
+    },
+    {
+      "bytes": 16886,
+      "path": "tools/powershell/Modules/Microsoft.PowerShell.Utility/Microsoft.PowerShell.Utility.psd1",
+      "sha256": "43d02cb89754c35b6acb92a0aa1460d0659c88f9f6f4380113b7b7d8ee3eca7a"
+    },
+    {
+      "bytes": 15033,
+      "path": "tools/powershell/Modules/Microsoft.WSMan.Management/Microsoft.WSMan.Management.psd1",
+      "sha256": "4385c8dfe8f84e39935d1f63da15e0a10ec943279318214a1066cc280ace6c58"
+    },
+    {
+      "bytes": 24004,
+      "path": "tools/powershell/Modules/Microsoft.WSMan.Management/WSMan.format.ps1xml",
+      "sha256": "6b8a59f07d78eaaeadbf48641cdaea91f9e9156f826410c79a8a70730da78efe"
+    },
+    {
+      "bytes": 89504,
+      "path": "tools/powershell/Modules/PackageManagement/coreclr/netstandard2.0/Microsoft.PackageManagement.ArchiverProviders.dll",
+      "sha256": "5a140eb9bfb2ebb42f02e75da9a408a86ba6034eaa27ac57a10a534011efd509"
+    },
+    {
+      "bytes": 72080,
+      "path": "tools/powershell/Modules/PackageManagement/coreclr/netstandard2.0/Microsoft.PackageManagement.CoreProviders.dll",
+      "sha256": "50cb7269866ec2e3663221662fd1649a0c1b2736525d65231e29b39b25bb2467"
+    },
+    {
+      "bytes": 318352,
+      "path": "tools/powershell/Modules/PackageManagement/coreclr/netstandard2.0/Microsoft.PackageManagement.dll",
+      "sha256": "23689dd357312f0924305c612aa41be0bd592ad9712fed70a3da72a9c40eb712"
+    },
+    {
+      "bytes": 83864,
+      "path": "tools/powershell/Modules/PackageManagement/coreclr/netstandard2.0/Microsoft.PackageManagement.MetaProvider.PowerShell.dll",
+      "sha256": "8f5bfd7ffffe4930ad035194447b8fb24257c8c799302f04879cd5d5211a38c6"
+    },
+    {
+      "bytes": 290192,
+      "path": "tools/powershell/Modules/PackageManagement/coreclr/netstandard2.0/Microsoft.PackageManagement.NuGetProvider.dll",
+      "sha256": "c0579b5bca0adfe99dc17c253f4f00d669ad008a60854d2508bf6d79a886b4b2"
+    },
+    {
+      "bytes": 189328,
+      "path": "tools/powershell/Modules/PackageManagement/coreclr/netstandard2.0/Microsoft.PowerShell.PackageManagement.dll",
+      "sha256": "10d3f4e3aa47cfc3aac0e94c3b20000ea73cb0062e5037a79fcbe932112eb0a1"
+    },
+    {
+      "bytes": 28469,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/MSFT_PackageManagement/MSFT_PackageManagement.psm1",
+      "sha256": "b7cd11228923e8747b04ae8a03f246f1490b4d51c8a54b41d26ccb20164fe558"
+    },
+    {
+      "bytes": 31676,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/MSFT_PackageManagement/MSFT_PackageManagement.schema.mof",
+      "sha256": "8d9e6819af5265b47dc514f82eeef657449c2f3dc72ce4f4f8531fc2fccdecf0"
+    },
+    {
+      "bytes": 31412,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/MSFT_PackageManagement/MSFT_PackageManagement.strings.psd1",
+      "sha256": "50ee9087694a8325e0bc6ff4e5ae008984d46ff84cb9bcc6ed655cff1a8547a3"
+    },
+    {
+      "bytes": 53524,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/MSFT_PackageManagementSource/MSFT_PackageManagementSource.psm1",
+      "sha256": "56bd33242e6d59f02514eb3b902f65b83a3ea8ea7e44099f57892ab640823c25"
+    },
+    {
+      "bytes": 31566,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/MSFT_PackageManagementSource/MSFT_PackageManagementSource.schema.mof",
+      "sha256": "acd658401a6a84f29e091f6549f4ad6bc6e16b71005f542e4be558c40b50eafa"
+    },
+    {
+      "bytes": 32494,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/MSFT_PackageManagementSource/MSFT_PackageManagementSource.strings.psd1",
+      "sha256": "ab2dd00ee1ab028ef4c506cac98e5407fb866da40720c232a3426adbb57ea67a"
+    },
+    {
+      "bytes": 24136,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/PackageManagementDscUtilities.psm1",
+      "sha256": "ca8ea0f3e2208fdedd51c2f282ea9e9a50be7d8a38c56eef0141191f7e484776"
+    },
+    {
+      "bytes": 31104,
+      "path": "tools/powershell/Modules/PackageManagement/DSCResources/PackageManagementDscUtilities.strings.psd1",
+      "sha256": "24e1182e6f6e3eddf2528ec6d335e0d584ce37995b0d849b5dd5f5ee75a558bb"
+    },
+    {
+      "bytes": 32443,
+      "path": "tools/powershell/Modules/PackageManagement/PackageManagement.format.ps1xml",
+      "sha256": "6cc6da35a87357e213fa7a2cd0faf9b1db1bb83bdaaf9f73c952fe9ad2bb4596"
+    },
+    {
+      "bytes": 17889,
+      "path": "tools/powershell/Modules/PackageManagement/PackageManagement.psd1",
+      "sha256": "ec633e756164c26d1154fab722648e2737f3650399856d29c089f0c25b190d33"
+    },
+    {
+      "bytes": 16422,
+      "path": "tools/powershell/Modules/PackageManagement/PackageManagement.psm1",
+      "sha256": "d484e31593fe26c8e670f8a0d72d4400a3e8eb75f587df4b11554b8c000e128a"
+    },
+    {
+      "bytes": 14984,
+      "path": "tools/powershell/Modules/PackageManagement/PackageManagement.Resources.psd1",
+      "sha256": "734bfff81999a08b4145399a6284b00e46f070a7038bb4c82ab79165ff15f543"
+    },
+    {
+      "bytes": 25115,
+      "path": "tools/powershell/Modules/PackageManagement/PackageProviderFunctions.psm1",
+      "sha256": "481fded09bf8a376ec4bd53cf34c0d66c8d8b1d31ab2012a768227f92b099156"
+    },
+    {
+      "bytes": 15939,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSModule/en-US/MSFT_PSModule.strings.psd1",
+      "sha256": "4081abd182f805ab3b9705279478a2a8af17a0e43f07887e3c68962bcd09c9e8"
+    },
+    {
+      "bytes": 38882,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSModule/MSFT_PSModule.psm1",
+      "sha256": "6c724f3b86d5d5233c2906fe41206d6eb2279b6d053164f51aaf83b4891619eb"
+    },
+    {
+      "bytes": 1766,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSModule/MSFT_PSModule.schema.mfl",
+      "sha256": "cf126cc6fd7afaec54f07942f346f379725795625b80ec5fc32f547ab7b49bfc"
+    },
+    {
+      "bytes": 14446,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSModule/MSFT_PSModule.schema.mof",
+      "sha256": "2107051fab99f1e8545cc30f72fb089899b19a5bd4d33a6891fbf0df794f573a"
+    },
+    {
+      "bytes": 14171,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSRepository/en-US/MSFT_PSRepository.strings.psd1",
+      "sha256": "7520000be81f281384af99b787a4629e55269ef73d8fa162cf29390dc273a017"
+    },
+    {
+      "bytes": 23645,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSRepository/MSFT_PSRepository.psm1",
+      "sha256": "627edb8150ec8c52b33e363652d27e4fd71c1374d03c5b56d98af244d3c1cc10"
+    },
+    {
+      "bytes": 1578,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSRepository/MSFT_PSRepository.schema.mfl",
+      "sha256": "b9f9a62a3d2d0497bf81cc69a456b9e0bdbf9d1f34909a0283f088940efffc34"
+    },
+    {
+      "bytes": 14325,
+      "path": "tools/powershell/Modules/PowerShellGet/DscResources/MSFT_PSRepository/MSFT_PSRepository.schema.mof",
+      "sha256": "6aa312f0a73494723fe4caa98bd74ccf3724226bee4bfe4ec0a7229bfad7141c"
+    },
+    {
+      "bytes": 59328,
+      "path": "tools/powershell/Modules/PowerShellGet/en-US/PSGet.Resource.psd1",
+      "sha256": "b5c9da477ef0f8662708ac1a755c0b2611800805aba861663abb421e0c5f7ca4"
+    },
+    {
+      "bytes": 20118,
+      "path": "tools/powershell/Modules/PowerShellGet/Modules/PowerShellGet.LocalizationHelper/PowerShellGet.LocalizationHelper.psm1",
+      "sha256": "14a35134461abcfaa7dfe393c7b3a16605032719f5ea0ee062b4655a181c0c76"
+    },
+    {
+      "bytes": 15108,
+      "path": "tools/powershell/Modules/PowerShellGet/Modules/PowerShellGet.ResourceHelper/en-US/PowerShellGet.ResourceHelper.strings.psd1",
+      "sha256": "1302f09514e514b4a2c5a2f8d4dfcfc5087070e211357319fb516e27994c88b0"
+    },
+    {
+      "bytes": 27387,
+      "path": "tools/powershell/Modules/PowerShellGet/Modules/PowerShellGet.ResourceHelper/PowerShellGet.ResourceHelper.psm1",
+      "sha256": "640240a2632c22e75ae372414bee7136c2adc932f92a0f656c436be616b19cda"
+    },
+    {
+      "bytes": 23683,
+      "path": "tools/powershell/Modules/PowerShellGet/PowerShellGet.psd1",
+      "sha256": "b1315712ade77af6c5115d8c9ae2f9a5d8ccbfa5e9a5f00c19ab283a52057f2b"
+    },
+    {
+      "bytes": 23680,
+      "path": "tools/powershell/Modules/PowerShellGet/PSGet.Format.ps1xml",
+      "sha256": "4f12dd41e0fab7b1a97ae83a84bddb567ce9876f9e6c3496d833cfbb8e52bd7f"
+    },
+    {
+      "bytes": 59328,
+      "path": "tools/powershell/Modules/PowerShellGet/PSGet.Resource.psd1",
+      "sha256": "b5c9da477ef0f8662708ac1a755c0b2611800805aba861663abb421e0c5f7ca4"
+    },
+    {
+      "bytes": 1368306,
+      "path": "tools/powershell/Modules/PowerShellGet/PSModule.psm1",
+      "sha256": "573d4a3861cb967e52eaf6155a41f930fcd4168368a6946f65d985f30dc357ec"
+    },
+    {
+      "bytes": 14974,
+      "path": "tools/powershell/Modules/PSDiagnostics/PSDiagnostics.psd1",
+      "sha256": "79b57a5d77b84656c3bba74e5d324e81bc9f257357295372fba978a63aaaa06f"
+    },
+    {
+      "bytes": 26197,
+      "path": "tools/powershell/Modules/PSDiagnostics/PSDiagnostics.psm1",
+      "sha256": "cf5b84b50b4198d3abc4bc84cf75560d1719b44b3b876c4ddba72fa0856641c1"
+    },
+    {
+      "bytes": 12873,
+      "path": "tools/powershell/Modules/PSReadLine/.signature.p7s",
+      "sha256": "ecdf2c3bc44d32af003fd81bef96e83f19d7efc9658c07f7d78687f105f721a4"
+    },
+    {
+      "bytes": 41347,
+      "path": "tools/powershell/Modules/PSReadLine/Changes.txt",
+      "sha256": "e18c4d35a40a544877378b36b7d86b5c79daed0c6e7a55c3027c4f0f998426c0"
+    },
+    {
+      "bytes": 1324,
+      "path": "tools/powershell/Modules/PSReadLine/License.txt",
+      "sha256": "25c2fdfcdc653f65629233f5ef217a83287733d3c0299c207b0bca865508c463"
+    },
+    {
+      "bytes": 16784,
+      "path": "tools/powershell/Modules/PSReadLine/Microsoft.PowerShell.Pager.dll",
+      "sha256": "451994c3d3e38d939b4fa5f8594d0207840f45e7a210aa75f81aef85aa17c592"
+    },
+    {
+      "bytes": 339528,
+      "path": "tools/powershell/Modules/PSReadLine/Microsoft.PowerShell.PSReadLine.dll",
+      "sha256": "f8e3a5b7e3e8cad2130ce10647564a2a0ea15d98db8a0cc8d589f80154c108e2"
+    },
+    {
+      "bytes": 14920,
+      "path": "tools/powershell/Modules/PSReadLine/net6plus/Microsoft.PowerShell.PSReadLine.Polyfiller.dll",
+      "sha256": "6d33ea289b405c64bf5daa9c59e459596cac59ece399d0d215ee9f3d46afd675"
+    },
+    {
+      "bytes": 16928,
+      "path": "tools/powershell/Modules/PSReadLine/netstd/Microsoft.PowerShell.PSReadLine.Polyfiller.dll",
+      "sha256": "2e63dc86d9240243ccfb07da5d0b4fce2bc5ce5f9952658a7ce68c26bcd3e14c"
+    },
+    {
+      "bytes": 26820,
+      "path": "tools/powershell/Modules/PSReadLine/PSReadLine.format.ps1xml",
+      "sha256": "1ca887463598d38aa18236a97a4193b2228d1d8434fa73cc8c7932f42a0565cf"
+    },
+    {
+      "bytes": 15471,
+      "path": "tools/powershell/Modules/PSReadLine/PSReadLine.psd1",
+      "sha256": "dd8766bd4db0c1d17111b81d145d32448f61f48451d51c780a79be9ca98d837e"
+    },
+    {
+      "bytes": 15076,
+      "path": "tools/powershell/Modules/PSReadLine/PSReadLine.psm1",
+      "sha256": "9bc0252f616067ca5ef1d0328ec0b97c7d31c757f9fc80adee234ea6132a9c7e"
+    },
+    {
+      "bytes": 41594,
+      "path": "tools/powershell/Modules/PSReadLine/SamplePSReadLineProfile.ps1",
+      "sha256": "53b518b3d72afeb6c8a3f4abf079c93cebaf7100a12c93668b83a4d4bcd45795"
+    },
+    {
+      "bytes": 1366184,
+      "path": "tools/powershell/mscordaccore_amd64_amd64_10.0.1426.52326.dll",
+      "sha256": "b63357d6ef3c893d0d0e782136004461857b733fca19a450d87061904552e465"
+    },
+    {
+      "bytes": 1366184,
+      "path": "tools/powershell/mscordaccore.dll",
+      "sha256": "b63357d6ef3c893d0d0e782136004461857b733fca19a450d87061904552e465"
+    },
+    {
+      "bytes": 1247400,
+      "path": "tools/powershell/mscordbi.dll",
+      "sha256": "7ac409a98276508605e616ada11d9944b31322161110a78df3a093da4ed6eba2"
+    },
+    {
+      "bytes": 59688,
+      "path": "tools/powershell/mscorlib.dll",
+      "sha256": "5ff7b9c14324371cab67e190165015103701045ebc36edcb8a829e5505c2c765"
+    },
+    {
+      "bytes": 133928,
+      "path": "tools/powershell/mscorrc.dll",
+      "sha256": "9eb4ec98c78e698e0c25e9088a5670eaad1e12ab4df066eb3803c495dc0031ce"
+    },
+    {
+      "bytes": 537400,
+      "path": "tools/powershell/msquic.dll",
+      "sha256": "7b32a336b638570bff7b2f4782ebdc05b8c70fac76fdb412f3e8a3c181c32a61"
+    },
+    {
+      "bytes": 100648,
+      "path": "tools/powershell/netstandard.dll",
+      "sha256": "2844417955d5b11f8434fcc969f52bc09104f438ae2f4d5595c36c355d06e270"
+    },
+    {
+      "bytes": 1824560,
+      "path": "tools/powershell/Newtonsoft.Json.dll",
+      "sha256": "8168676524245cc40adc2824b83c97bc0bb77d425ca545fa6069307af1936a06"
+    },
+    {
+      "bytes": 158032,
+      "path": "tools/powershell/PenImc_cor3.dll",
+      "sha256": "2f0962a6475578924087f1de7b2849a1d5be1b830fc3374acbd9cce7f024a98e"
+    },
+    {
+      "bytes": 190,
+      "path": "tools/powershell/powershell.config.json",
+      "sha256": "98c0e5b6ee17eb8b8f4e4940c2b2528689cec8470db4bde427ad16d90d6a52d4"
+    },
+    {
+      "bytes": 106816,
+      "path": "tools/powershell/PowerShell.Core.Instrumentation.dll",
+      "sha256": "3d341b3e9c71a4a843eda0fe0d0d1b5b604f4beabd64ac4e57c5b5d313c4428c"
+    },
+    {
+      "bytes": 227126,
+      "path": "tools/powershell/PowerShell.Core.Instrumentation.man",
+      "sha256": "8b2585e50ede697905dfdb8e3878da2ab42039135ba23e377207cc8d96e8125f"
+    },
+    {
+      "bytes": 9675,
+      "path": "tools/powershell/PowerShellCoreExecutionPolicy.adml",
+      "sha256": "2b8c4b7d5bd585431fbf918f223a9b932d80eb9703a1976a1ce3492d4dd26966"
+    },
+    {
+      "bytes": 6198,
+      "path": "tools/powershell/PowerShellCoreExecutionPolicy.admx",
+      "sha256": "ee8eb99c1e66009d95af46e4f6c8f5c13563c9a0ad827e631149176a1b8d34d2"
+    },
+    {
+      "bytes": 8324904,
+      "path": "tools/powershell/PresentationCore.dll",
+      "sha256": "131faa87bce352c2c7ea02fa6d6c36533992fd77a3bf429d1145d21ef3650f1d"
+    },
+    {
+      "bytes": 38696,
+      "path": "tools/powershell/PresentationFramework-SystemCore.dll",
+      "sha256": "30039df602e7364c54b2ef49bdd8ee153e325f2dc9e137fca718bb9ab16934a2"
+    },
+    {
+      "bytes": 34600,
+      "path": "tools/powershell/PresentationFramework-SystemData.dll",
+      "sha256": "f02b30a0a2e8918e84be93ece68aa8a51f372512af6eb7ba955bec1930808b37"
+    },
+    {
+      "bytes": 34640,
+      "path": "tools/powershell/PresentationFramework-SystemDrawing.dll",
+      "sha256": "a27ac0832a09c13f1f7ccbe70d5a114d0635fd8d011f14546db9c49ae1d78fa3"
+    },
+    {
+      "bytes": 34600,
+      "path": "tools/powershell/PresentationFramework-SystemXml.dll",
+      "sha256": "e81bafe5dd7325151f588ce2bf82fe81ed0fe27f286a505ed616ba5095426594"
+    },
+    {
+      "bytes": 30504,
+      "path": "tools/powershell/PresentationFramework-SystemXmlLinq.dll",
+      "sha256": "9c075eb3e7df4ee1445046c3f27de36e7f9ae57d168f2fdbd7fef05061240f4d"
+    },
+    {
+      "bytes": 440144,
+      "path": "tools/powershell/PresentationFramework.Aero.dll",
+      "sha256": "a4deb0b746323c7a4bfca82628d34fa63c656e7f2a72614afbab005b669ca689"
+    },
+    {
+      "bytes": 444200,
+      "path": "tools/powershell/PresentationFramework.Aero2.dll",
+      "sha256": "e376ad95948844888cef95741d1c14ed72cffee13e6d50e88d46c2ec8fb57535"
+    },
+    {
+      "bytes": 239440,
+      "path": "tools/powershell/PresentationFramework.AeroLite.dll",
+      "sha256": "59f5915ac4db507d06d27ac6e7b00caf877d6bfb93e8ce03f7e001f49c9797c9"
+    },
+    {
+      "bytes": 272168,
+      "path": "tools/powershell/PresentationFramework.Classic.dll",
+      "sha256": "3a9e76eccf36dc65ac13fde762a86d8e083683fdf3a783994f97e8c4389ae051"
+    },
+    {
+      "bytes": 15824680,
+      "path": "tools/powershell/PresentationFramework.dll",
+      "sha256": "15ec7ac7eaecdeabf3bfb378711f2c45bcd8a59d77bcd8254b9e90b776385189"
+    },
+    {
+      "bytes": 980816,
+      "path": "tools/powershell/PresentationFramework.Fluent.dll",
+      "sha256": "502e8904dfcccbc8376373637e57d7f2f2158b0206959c13618d64e0030b0d47"
+    },
+    {
+      "bytes": 669480,
+      "path": "tools/powershell/PresentationFramework.Luna.dll",
+      "sha256": "a28201276091b94124a3b8b4b14f335fcb27944763ccc16e15af2426bee2eda1"
+    },
+    {
+      "bytes": 333648,
+      "path": "tools/powershell/PresentationFramework.Royale.dll",
+      "sha256": "7fc301d611b355b72c6b73c796c782244df8a9fd3c0dc770caeacbe82eac0a4a"
+    },
+    {
+      "bytes": 1235240,
+      "path": "tools/powershell/PresentationNative_cor3.dll",
+      "sha256": "091609705a031d5832f21548291c2670f06eadd781d465d3e1a5fad3772adc91"
+    },
+    {
+      "bytes": 1259304,
+      "path": "tools/powershell/PresentationUI.dll",
+      "sha256": "eb5586e0bee84b931e132bb4b674e8881d4d4ab0453e3e37c799f7f7ab9939b9"
+    },
+    {
+      "bytes": 25,
+      "path": "tools/powershell/preview/pwsh-preview.cmd",
+      "sha256": "7a24cb96b62009cffb38c85b6acbf48a5db5746459b85ff3e727bd952ffd8832"
+    },
+    {
+      "bytes": 151360,
+      "path": "tools/powershell/pwrshplugin.dll",
+      "sha256": "ab16acc15bfe2edc54793cf363daa7c786317b592dcf8dee33e1d433d8a254a5"
+    },
+    {
+      "bytes": 99635,
+      "path": "tools/powershell/pwsh.deps.json",
+      "sha256": "adf3baa4d6e98e38a2dcfe50c398e3b790b9444e282223f4068ebf5aabdc7ae7"
+    },
+    {
+      "bytes": 157480,
+      "path": "tools/powershell/pwsh.dll",
+      "sha256": "682c403fd13e667ff9c67f28750c8fedec8ad60f962662d83642b48a6c3f2154"
+    },
+    {
+      "bytes": 301360,
+      "path": "tools/powershell/pwsh.exe",
+      "sha256": "2a6769a3330dc1084d0154bfde7d164ab750ca7f700f313f9d417c1be78b2233"
+    },
+    {
+      "bytes": 5024,
+      "path": "tools/powershell/pwsh.profile.dsc.resource.json",
+      "sha256": "378030311fcdd7a8d6c401142275baeb6c031307ec2e12f51399b84851906380"
+    },
+    {
+      "bytes": 20471,
+      "path": "tools/powershell/pwsh.profile.resource.ps1",
+      "sha256": "99fba52494d3a615eec9775b24a8bbcbbe887c7d6d274286baab1a5cfdcb98f0"
+    },
+    {
+      "bytes": 790,
+      "path": "tools/powershell/pwsh.runtimeconfig.json",
+      "sha256": "e19382339515417833c15ce346a6f5f3b4ec97257cb25f01769b466b8f61f556"
+    },
+    {
+      "bytes": 1578792,
+      "path": "tools/powershell/ReachFramework.dll",
+      "sha256": "ce0e6c399dce33ce64d8c9591a43f390a39654a04e9876c6f7ac7718ec600c31"
+    },
+    {
+      "bytes": 18256,
+      "path": "tools/powershell/ref/Microsoft.CSharp.dll",
+      "sha256": "88fdee24404ebf44db7f84e955f44b85e98ab6a8a8955e274d0a41e6981cf899"
+    },
+    {
+      "bytes": 59176,
+      "path": "tools/powershell/ref/Microsoft.VisualBasic.Core.dll",
+      "sha256": "d10888887043f8fe9fe18d5979e33c6a03da19d4b9b454e43fe77be9cdc88fd3"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/ref/Microsoft.VisualBasic.dll",
+      "sha256": "95aa41f885965447a62b59f1b3ce1677300c51c009048c8c677b961e98e99a72"
+    },
+    {
+      "bytes": 16208,
+      "path": "tools/powershell/ref/Microsoft.Win32.Primitives.dll",
+      "sha256": "781792a6c9ff73d120655304f50f4cea8ccd4cce2a514f90ee4e734970a732d3"
+    },
+    {
+      "bytes": 21328,
+      "path": "tools/powershell/ref/Microsoft.Win32.Registry.dll",
+      "sha256": "197d29e22f33b692ec8b3321fd849c2f2e0f6714686cb1988727bd7ff9e1c128"
+    },
+    {
+      "bytes": 55632,
+      "path": "tools/powershell/ref/mscorlib.dll",
+      "sha256": "f57f948610d240ae51028069944a65d05d73920fb3c75219cadad15e877036a3"
+    },
+    {
+      "bytes": 100648,
+      "path": "tools/powershell/ref/netstandard.dll",
+      "sha256": "2844417955d5b11f8434fcc969f52bc09104f438ae2f4d5595c36c355d06e270"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/ref/System.AppContext.dll",
+      "sha256": "b03e016fa01d7cc9723044c7020940779e4af59e29bdf47f72bc6ed9d9b1d257"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/ref/System.Buffers.dll",
+      "sha256": "9bd4590fa18b9a6509efb5147158a6abbe4799e82e0efa9fa240102b6084872a"
+    },
+    {
+      "bytes": 27472,
+      "path": "tools/powershell/ref/System.Collections.Concurrent.dll",
+      "sha256": "c2397bedf543acb1929152fb6cd3c32a6a125bcb4a083938220ee62642814c9e"
+    },
+    {
+      "bytes": 55120,
+      "path": "tools/powershell/ref/System.Collections.dll",
+      "sha256": "887169794f6380e1fc110b237f6fdba15a0e6c5a2f73e7539f3e5330f17502a4"
+    },
+    {
+      "bytes": 75088,
+      "path": "tools/powershell/ref/System.Collections.Immutable.dll",
+      "sha256": "1a37547bc962e0a63aec96eceab9b83daa634f347683355e374ad4336127e562"
+    },
+    {
+      "bytes": 22824,
+      "path": "tools/powershell/ref/System.Collections.NonGeneric.dll",
+      "sha256": "d4a897b4ec3fc6919c004eb5eebd835cf23a452fe12baa6ec7df97fd44fbdaf0"
+    },
+    {
+      "bytes": 25896,
+      "path": "tools/powershell/ref/System.Collections.Specialized.dll",
+      "sha256": "69a7c1f6250767b43ffeda7d0dd5d04de44f23f1c938984331baa896590116c1"
+    },
+    {
+      "bytes": 31568,
+      "path": "tools/powershell/ref/System.ComponentModel.Annotations.dll",
+      "sha256": "15b9b734e01968c98c8b3af3395d5110fbee534865dc678398d72ff4c776f413"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/ref/System.ComponentModel.DataAnnotations.dll",
+      "sha256": "f7675a194e2f444670b94d3d3866dd3dd16b48b332cc5811268ff903e6c17a65"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/ref/System.ComponentModel.dll",
+      "sha256": "1a7dc21ad6aa770f596a65e9f9fdfcf9bb255df6f687f1b323ce4fa5deeeb741"
+    },
+    {
+      "bytes": 19280,
+      "path": "tools/powershell/ref/System.ComponentModel.EventBasedAsync.dll",
+      "sha256": "98a339cb008f59092db3f8933ff96a50b1409cb1061d9f48f77f54e76233040d"
+    },
+    {
+      "bytes": 25896,
+      "path": "tools/powershell/ref/System.ComponentModel.Primitives.dll",
+      "sha256": "b286c86fba090da249b28f8f66145aeb0cecc5ec4bffe613f039103c0dd576fe"
+    },
+    {
+      "bytes": 104784,
+      "path": "tools/powershell/ref/System.ComponentModel.TypeConverter.dll",
+      "sha256": "540d43b3c614263fc3c7f9c21532a484b2da7ebee90da8676e18d8a6eee722a3"
+    },
+    {
+      "bytes": 19240,
+      "path": "tools/powershell/ref/System.Configuration.dll",
+      "sha256": "c53f9278c6889d8562d616106413bf50198f452316b4c5002100c568d541428c"
+    },
+    {
+      "bytes": 26408,
+      "path": "tools/powershell/ref/System.Console.dll",
+      "sha256": "0cee0de93a568dfdb468febc313d3a027929e218e082c16dc8582299bb528174"
+    },
+    {
+      "bytes": 23376,
+      "path": "tools/powershell/ref/System.Core.dll",
+      "sha256": "f1dcf1577c6a675f1c85ee9f13d103495ce123ed232001646f4132d76c1480cb"
+    },
+    {
+      "bytes": 154448,
+      "path": "tools/powershell/ref/System.Data.Common.dll",
+      "sha256": "5cf24487da9a9e5833657429943237e49ffa4b13300576ab6a9134087fefa06c"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/ref/System.Data.DataSetExtensions.dll",
+      "sha256": "65bd4ccac3f6f062a68d2ff797bb3908b7f21f908c95a1e85729b8c5bbcb3b87"
+    },
+    {
+      "bytes": 23848,
+      "path": "tools/powershell/ref/System.Data.dll",
+      "sha256": "50faa33a4a4258201a57f5df04831989ab41d9eef8b285c5b98f63b5eb8e62ae"
+    },
+    {
+      "bytes": 19752,
+      "path": "tools/powershell/ref/System.Diagnostics.Contracts.dll",
+      "sha256": "1b3f2741daabd7765154da4eeb634b7bdc2220734090570cd2301028dd777167"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Diagnostics.Debug.dll",
+      "sha256": "ba04477089ee6fc9ae8c2a8e711905fe1d7a113c785cb168d28eccaed435400b"
+    },
+    {
+      "bytes": 43344,
+      "path": "tools/powershell/ref/System.Diagnostics.DiagnosticSource.dll",
+      "sha256": "d74901448d4cf9d0b98423c44b2dd5c1f48745721dc01f6ea334a05daa51e6a9"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/ref/System.Diagnostics.FileVersionInfo.dll",
+      "sha256": "62865111b3c1fa7dd82e36caf9c19ac8a4ff9ce17148e94361c7ad8ece89bfd6"
+    },
+    {
+      "bytes": 31528,
+      "path": "tools/powershell/ref/System.Diagnostics.Process.dll",
+      "sha256": "e9a24a80b6bebc920ef157868c7537f42491a0564f9fb5cf2884eaafc8f5c430"
+    },
+    {
+      "bytes": 22824,
+      "path": "tools/powershell/ref/System.Diagnostics.StackTrace.dll",
+      "sha256": "e43aad1c651b1a296e5a2e908192c17b52f33a4c9f8ad31da935f84a6b9d20d4"
+    },
+    {
+      "bytes": 17704,
+      "path": "tools/powershell/ref/System.Diagnostics.TextWriterTraceListener.dll",
+      "sha256": "84d26696dc74b7ee0ef826369e0b3f3740b8bdb5c1fa15345308fe8f82fcc08b"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/ref/System.Diagnostics.Tools.dll",
+      "sha256": "dade40a11c2594fc03c84d119050f8b4281077bbc28298e3c2f6d96673cb0667"
+    },
+    {
+      "bytes": 27944,
+      "path": "tools/powershell/ref/System.Diagnostics.TraceSource.dll",
+      "sha256": "640fc476be8879e00f70d71ad5a5dc6f64ddeae00a6e53bb54c8c1798322d1c7"
+    },
+    {
+      "bytes": 29008,
+      "path": "tools/powershell/ref/System.Diagnostics.Tracing.dll",
+      "sha256": "217d30399278821e53c909fd30d4bca8c02a5be899813545af156e8be49d4168"
+    },
+    {
+      "bytes": 49448,
+      "path": "tools/powershell/ref/System.dll",
+      "sha256": "f6eefe3c6ec36a0543014d6657255c56a9c149d8499b0cac90ad6d77acb3d139"
+    },
+    {
+      "bytes": 20264,
+      "path": "tools/powershell/ref/System.Drawing.dll",
+      "sha256": "86fe6479c86f0f99358adcb89ecba5d3fb91a30d333545a17c00ef67d86a29f1"
+    },
+    {
+      "bytes": 35664,
+      "path": "tools/powershell/ref/System.Drawing.Primitives.dll",
+      "sha256": "1b2391b97094fd37da3f44d1763bb04c29e8d1d662fcf83859559588e8cd9a85"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/ref/System.Dynamic.Runtime.dll",
+      "sha256": "3d645a280ed6d073664f229842847d8af2dc2a7126ccf27c5eeba2c55c08286d"
+    },
+    {
+      "bytes": 26448,
+      "path": "tools/powershell/ref/System.Formats.Asn1.dll",
+      "sha256": "894741df24a48926d59e881e911fe39e74532c48ce2be4147a84bb9eea26e1a8"
+    },
+    {
+      "bytes": 20264,
+      "path": "tools/powershell/ref/System.Formats.Tar.dll",
+      "sha256": "9456ada2a73c850dd960f8a059dc1d9bc5be11be91816a4363e80b51b900cf91"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Globalization.Calendars.dll",
+      "sha256": "cb2a60039ed7a7a797d133ecee1755185305632b8c78d62dcaf0d2ccb4e15ed6"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Globalization.dll",
+      "sha256": "e374eb513cb207833143ac4967155589087e4fb71a8ae9108ee1d64596b67484"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Globalization.Extensions.dll",
+      "sha256": "7d27ac98541e7e6e72dab31aed4055fc9435b777bfce0f50722440601efd77bc"
+    },
+    {
+      "bytes": 18216,
+      "path": "tools/powershell/ref/System.IO.Compression.Brotli.dll",
+      "sha256": "11174d8af6b4d1690c02e25e248245b9132127f049152a7111dc6ed4892b37c5"
+    },
+    {
+      "bytes": 21840,
+      "path": "tools/powershell/ref/System.IO.Compression.dll",
+      "sha256": "c397879cd7f1206f8191630c43705e9b5cf7296461182d9e2356c9e57675e47f"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.IO.Compression.FileSystem.dll",
+      "sha256": "3fab44511b3e88c31430c987223f46c71dda6f890a2d6ecb7b29031ccc4b6b5e"
+    },
+    {
+      "bytes": 18728,
+      "path": "tools/powershell/ref/System.IO.Compression.ZipFile.dll",
+      "sha256": "24b0e73e247d3c435518e842939f98cda7b2d2f0548a4b67cdd28e623dc267f0"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.IO.dll",
+      "sha256": "7696915987cd96348e15e6b230394a9042e278baf26d07d2414b99e8a66ce969"
+    },
+    {
+      "bytes": 20264,
+      "path": "tools/powershell/ref/System.IO.FileSystem.AccessControl.dll",
+      "sha256": "7aeef64e8d0802374f43aa4626cf8524e9a9deafcacd6ea75229ad098a1d09ef"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.IO.FileSystem.dll",
+      "sha256": "1fdccf62b58857da2d75f26f0fa31ce342e035e08b61f08a439088834c25a650"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/ref/System.IO.FileSystem.DriveInfo.dll",
+      "sha256": "0f30f6d93201d6d0205f79fe0259bb6d3a471ee3aad5cb53d78a7da69e064dc9"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.IO.FileSystem.Primitives.dll",
+      "sha256": "a72218414270188a3d11fd291ff63c407f65f0a4ff8ebaa8351990649fdaa9c5"
+    },
+    {
+      "bytes": 20776,
+      "path": "tools/powershell/ref/System.IO.FileSystem.Watcher.dll",
+      "sha256": "eccbdbf99d06acb6c4424073948a251681db2042202b0808c7139e0925c6550b"
+    },
+    {
+      "bytes": 22352,
+      "path": "tools/powershell/ref/System.IO.IsolatedStorage.dll",
+      "sha256": "f916dcc4c91f31363f71ba5eb0dff4e75ae8b6cfe74607bfc8daf30a13788e69"
+    },
+    {
+      "bytes": 18216,
+      "path": "tools/powershell/ref/System.IO.MemoryMappedFiles.dll",
+      "sha256": "cff36b54f3db104cbb9b8dcc12d1f7a16c028e949cd866a51306ca8a77b1bf35"
+    },
+    {
+      "bytes": 20264,
+      "path": "tools/powershell/ref/System.IO.Pipelines.dll",
+      "sha256": "f48c75a1a3909cf6d511c680200dc67f619c1437ba3a71809d48d5a13a86e27a"
+    },
+    {
+      "bytes": 18216,
+      "path": "tools/powershell/ref/System.IO.Pipes.AccessControl.dll",
+      "sha256": "e293a5b74471e33ea0e615e5c1adde1ba7eddbe5ae35ca02161a5d30b8bba9c4"
+    },
+    {
+      "bytes": 22312,
+      "path": "tools/powershell/ref/System.IO.Pipes.dll",
+      "sha256": "5ebb5519b0b507c529a77afdee08e90ccd745d1f760afc1059bf3d62e4efd9ee"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/ref/System.IO.UnmanagedMemoryStream.dll",
+      "sha256": "ee80874913ba2b3dc55f05ed18043ef40a42cec0c2095a68a2825ec66e069c25"
+    },
+    {
+      "bytes": 36136,
+      "path": "tools/powershell/ref/System.Linq.AsyncEnumerable.dll",
+      "sha256": "dc39f6134c81dae82d59377657fdfbd5aa20f7cefa52118ca2dd2adff0b42790"
+    },
+    {
+      "bytes": 33576,
+      "path": "tools/powershell/ref/System.Linq.dll",
+      "sha256": "288a8944aead18fab66da426c510877917209c03581955b69c00e53e2db2c114"
+    },
+    {
+      "bytes": 63312,
+      "path": "tools/powershell/ref/System.Linq.Expressions.dll",
+      "sha256": "9ac37b7dbf5a1ed613a94f14d257969181d180b5a21839ef79e744ddf2d23409"
+    },
+    {
+      "bytes": 31016,
+      "path": "tools/powershell/ref/System.Linq.Parallel.dll",
+      "sha256": "d1b9646fbf4e88e79fc38e2d486a617fbdd879ac23e763eca3fb72559e90aebb"
+    },
+    {
+      "bytes": 32040,
+      "path": "tools/powershell/ref/System.Linq.Queryable.dll",
+      "sha256": "22251a6e2397f85613952a7541dedc9b6ab47e96315deee6116869d845ab0cd2"
+    },
+    {
+      "bytes": 57128,
+      "path": "tools/powershell/ref/System.Memory.dll",
+      "sha256": "ca633099219d52dea264b12d3a13adb82b8970adf9f1e521660c137ec84fa733"
+    },
+    {
+      "bytes": 17232,
+      "path": "tools/powershell/ref/System.Net.dll",
+      "sha256": "1bb00c4e169c0a20ad8763f4105204c221b97e037464b5bacb6ec4b9d40e0ad7"
+    },
+    {
+      "bytes": 60200,
+      "path": "tools/powershell/ref/System.Net.Http.dll",
+      "sha256": "7eba8019731267309741405febe3138713357ed543e0d4eff2560e32942ff3b6"
+    },
+    {
+      "bytes": 23336,
+      "path": "tools/powershell/ref/System.Net.Http.Json.dll",
+      "sha256": "18172d687f2b4f338f5769c6eb9239ab1544c75f252314b65ba0012e8665a142"
+    },
+    {
+      "bytes": 25384,
+      "path": "tools/powershell/ref/System.Net.HttpListener.dll",
+      "sha256": "1183a24e5020522d04b7d9b3b0a4cdfaf2b9fc5ff4c26eed8e9b54779f544594"
+    },
+    {
+      "bytes": 32040,
+      "path": "tools/powershell/ref/System.Net.Mail.dll",
+      "sha256": "53140c0525418330db92e57c5f7ac3b095278fc12a9832aacb0efe3c0242426b"
+    },
+    {
+      "bytes": 17704,
+      "path": "tools/powershell/ref/System.Net.NameResolution.dll",
+      "sha256": "71433a9bb4c229d110579988425fe97213dd3cbe08185716c7e302779a05aff2"
+    },
+    {
+      "bytes": 33616,
+      "path": "tools/powershell/ref/System.Net.NetworkInformation.dll",
+      "sha256": "328cabcb53921b1ce369bef80b765d73e3b791a132cf26a8bbce615237ef8381"
+    },
+    {
+      "bytes": 20264,
+      "path": "tools/powershell/ref/System.Net.Ping.dll",
+      "sha256": "7b9217de757e7710e24a63d3fcea6ce8293fa98f478917a5a3d2a372178f532a"
+    },
+    {
+      "bytes": 37160,
+      "path": "tools/powershell/ref/System.Net.Primitives.dll",
+      "sha256": "646d8d8b008cb03dbeefedc16fbbc653c0df7bd0579fe627f549aa2afeba6d6f"
+    },
+    {
+      "bytes": 23848,
+      "path": "tools/powershell/ref/System.Net.Quic.dll",
+      "sha256": "c170d2e7591dc334aad11c399948531173330f3488228b691d5c144b864e22d5"
+    },
+    {
+      "bytes": 41256,
+      "path": "tools/powershell/ref/System.Net.Requests.dll",
+      "sha256": "f836265885650313effe83111c89331fa8890f71be6da5a2e24660d841b97e2f"
+    },
+    {
+      "bytes": 53544,
+      "path": "tools/powershell/ref/System.Net.Security.dll",
+      "sha256": "c31add084988e952f3bdf0698d19be60e850659a735f7b7a31e1d81c4eaf33f0"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/ref/System.Net.ServerSentEvents.dll",
+      "sha256": "0c85a68f6793ef6cfe8f700e0aef332b0b48853428fdedb69b24ef6a77ae678c"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Net.ServicePoint.dll",
+      "sha256": "dc7433871738ffb8ce7f7963cee7fadc2103ab4b61e461a70e60d848625ae297"
+    },
+    {
+      "bytes": 47400,
+      "path": "tools/powershell/ref/System.Net.Sockets.dll",
+      "sha256": "c82db54c45b39e95cf1e563a805730b80392f8d75959e2a257cfb5861b4d522e"
+    },
+    {
+      "bytes": 27984,
+      "path": "tools/powershell/ref/System.Net.WebClient.dll",
+      "sha256": "422ba635e8428f96dcc3e3a4d7c0b47de7a009c43e7c3b3457c82c6b1837f977"
+    },
+    {
+      "bytes": 19240,
+      "path": "tools/powershell/ref/System.Net.WebHeaderCollection.dll",
+      "sha256": "1cb52035bb6929cb7235aa977cad0586232ec0ed34015a82045297433c4762ad"
+    },
+    {
+      "bytes": 18216,
+      "path": "tools/powershell/ref/System.Net.WebProxy.dll",
+      "sha256": "69d516d504e51692243357df54cc491ff1d8f90ff602f0f75310121615e1e0ee"
+    },
+    {
+      "bytes": 19280,
+      "path": "tools/powershell/ref/System.Net.WebSockets.Client.dll",
+      "sha256": "4e4fec19656bfdcc828472fd0b01afc779a0ddd511cc72f57d6946c3648f1754"
+    },
+    {
+      "bytes": 23888,
+      "path": "tools/powershell/ref/System.Net.WebSockets.dll",
+      "sha256": "92b5a32900bb576a62adcc396b34410ef74747fe9585a6623d5f2915696c155d"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Numerics.dll",
+      "sha256": "c39d8710b4aba77631159b90e04abd81b58ff3cc9fc8433621b76683cd6aec9a"
+    },
+    {
+      "bytes": 58152,
+      "path": "tools/powershell/ref/System.Numerics.Vectors.dll",
+      "sha256": "7490abe2f786f985bc60e03d696c75bd553881cdd0285e60954c5c825f84df23"
+    },
+    {
+      "bytes": 23376,
+      "path": "tools/powershell/ref/System.ObjectModel.dll",
+      "sha256": "93e83f98d6cebca4c97758a8628a5f1c9627a7cd92f4a09f8da1cc8e13a08b81"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/ref/System.Reflection.DispatchProxy.dll",
+      "sha256": "da2b56af11bd26a1d07d8df6b25a0e88d4bf8fd0a6fe61f57541fcfcca99f089"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/ref/System.Reflection.dll",
+      "sha256": "d3d7fa31b89606d7a5c10a26ced05a29d32ab2fb87a54f10c82cd74e8e19725d"
+    },
+    {
+      "bytes": 44368,
+      "path": "tools/powershell/ref/System.Reflection.Emit.dll",
+      "sha256": "7b79d4fcd50ac9a1677a07d24cd5e6bbfb53bcbbd844a23a0aeebfe64a82edf3"
+    },
+    {
+      "bytes": 20768,
+      "path": "tools/powershell/ref/System.Reflection.Emit.ILGeneration.dll",
+      "sha256": "6d3f22aaa3090285295582bf139cd8f3463ca046e94f7a7ee8bef4a5f037b860"
+    },
+    {
+      "bytes": 19240,
+      "path": "tools/powershell/ref/System.Reflection.Emit.Lightweight.dll",
+      "sha256": "1d0bd2ebe19e74c645e8b249442f45162093607d6749edc2b2a21868e476a981"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/ref/System.Reflection.Extensions.dll",
+      "sha256": "8ccbd7bd124cbfaa1cfd9315d922dd693ad7ade5d0436d246b188e02b40919df"
+    },
+    {
+      "bytes": 122192,
+      "path": "tools/powershell/ref/System.Reflection.Metadata.dll",
+      "sha256": "76b1dd46c5b423f93dd3aa348df257e46e3202acf14a2f67fe4ee7b579cff4f8"
+    },
+    {
+      "bytes": 21800,
+      "path": "tools/powershell/ref/System.Reflection.Primitives.dll",
+      "sha256": "e9870a3e969f9580aa33049638b1631d41c528f9d361d6117e70d9563e3b6ed7"
+    },
+    {
+      "bytes": 19752,
+      "path": "tools/powershell/ref/System.Reflection.TypeExtensions.dll",
+      "sha256": "9e755833cac01171fd2374c280d591a6bc9ad27045926da865d3c1f2e4c93d9d"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Resources.Reader.dll",
+      "sha256": "181cf4b3b528f7e2a3316fb792339320a1c40c96c7b45b726ff16257097276e3"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Resources.ResourceManager.dll",
+      "sha256": "06fbffe507abc62101f0466d1570cecb074ec6a432a1ba058d4b9360ea13764f"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/ref/System.Resources.Writer.dll",
+      "sha256": "edc5fe620e948c158faa8acba6bd7ecc76abd3bca26595d4340d00780fe5a3f8"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "bb342e1fbacfe7589b71936fb000c36b54ddc96d578bc0888623e19549c1e6f3"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/ref/System.Runtime.CompilerServices.VisualC.dll",
+      "sha256": "29b23180d86007436761db8ec81fac5288c0a63e218467f094c76473ea9f0410"
+    },
+    {
+      "bytes": 862504,
+      "path": "tools/powershell/ref/System.Runtime.dll",
+      "sha256": "83718200954acb9052d8ff716053bca0fb8f591cacd59d5fe821ae8a19565382"
+    },
+    {
+      "bytes": 17704,
+      "path": "tools/powershell/ref/System.Runtime.Extensions.dll",
+      "sha256": "f7e44a3f016421af7130ccdd913c57419d3cd2a0f48e34bdd1295797f2535cf8"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Runtime.Handles.dll",
+      "sha256": "b21415740db52c068dddeb4dc61e95a41ec23b1a4c1b1623ff6b65399c7c0fdd"
+    },
+    {
+      "bytes": 101160,
+      "path": "tools/powershell/ref/System.Runtime.InteropServices.dll",
+      "sha256": "ada1b809e6918429ccc28c587f743235c4ebba7d24a733fa646a6976c7bb5973"
+    },
+    {
+      "bytes": 25936,
+      "path": "tools/powershell/ref/System.Runtime.InteropServices.JavaScript.dll",
+      "sha256": "8e8fa9d156dc39e689ff3471a4d12f3df84a8fba2928a0d87f5da54af213f75e"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/ref/System.Runtime.InteropServices.RuntimeInformation.dll",
+      "sha256": "f0b683af8a5db0f4cbaa2119f66ba93a01ee0db8ba1079acd01f01d247c111a6"
+    },
+    {
+      "bytes": 466216,
+      "path": "tools/powershell/ref/System.Runtime.Intrinsics.dll",
+      "sha256": "e079c5fda0ca806ff68c44732b926cbefdce4a52555148331a4fc19fd80efcea"
+    },
+    {
+      "bytes": 19752,
+      "path": "tools/powershell/ref/System.Runtime.Loader.dll",
+      "sha256": "c892eb97152c25813b839bce7fe518285fc18acc869d42e054842272f507d744"
+    },
+    {
+      "bytes": 36136,
+      "path": "tools/powershell/ref/System.Runtime.Numerics.dll",
+      "sha256": "aff64aa1bb78d390f77024d8b04385114027e4d3b36f42b59c49172058c68bc4"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/ref/System.Runtime.Serialization.dll",
+      "sha256": "39da6e91e025583c2d51a5180614cf278bdf7f6d850c4c011422869efca625ce"
+    },
+    {
+      "bytes": 23888,
+      "path": "tools/powershell/ref/System.Runtime.Serialization.Formatters.dll",
+      "sha256": "fe0e0f73fd8969a83f07c3dc2f62fa3148272158c4162b3660d9c4588b566e5d"
+    },
+    {
+      "bytes": 20776,
+      "path": "tools/powershell/ref/System.Runtime.Serialization.Json.dll",
+      "sha256": "28d148f440067454c06f597f5914bf064d3abf721db1861cfc1296adea77f1b9"
+    },
+    {
+      "bytes": 19752,
+      "path": "tools/powershell/ref/System.Runtime.Serialization.Primitives.dll",
+      "sha256": "5540b54d764c9297565ba2f525d3cdef4b8ed84ad80f479a9833340b8fec1e6c"
+    },
+    {
+      "bytes": 39720,
+      "path": "tools/powershell/ref/System.Runtime.Serialization.Xml.dll",
+      "sha256": "8e7eb76ed7cca0d653daa906731375fccbf65456b8645b22c4344876c5f9657c"
+    },
+    {
+      "bytes": 37160,
+      "path": "tools/powershell/ref/System.Security.AccessControl.dll",
+      "sha256": "7569b0581a843f5efec476a78234e30e3cf8f2699992ab9ea8b8f97aab1e3b4d"
+    },
+    {
+      "bytes": 32592,
+      "path": "tools/powershell/ref/System.Security.Claims.dll",
+      "sha256": "26ac297d49498eb92cffc0c09a106e4b88535453f487ba12b0df3899467623d6"
+    },
+    {
+      "bytes": 17232,
+      "path": "tools/powershell/ref/System.Security.Cryptography.Algorithms.dll",
+      "sha256": "0e5de3978293221c0e36bf52786abea8f7b74ebf06de58c9717db4507e59ac10"
+    },
+    {
+      "bytes": 16208,
+      "path": "tools/powershell/ref/System.Security.Cryptography.Cng.dll",
+      "sha256": "9198b7e57489278215a2489d66d9d52c7a9d65ae7abe399cc9d27d1b23debbf6"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/ref/System.Security.Cryptography.Csp.dll",
+      "sha256": "2774b21002a29479de3523f8781d1411e4990575b50f1316d6a9cd490980c2db"
+    },
+    {
+      "bytes": 163112,
+      "path": "tools/powershell/ref/System.Security.Cryptography.dll",
+      "sha256": "cab74a838c41469f15de7942c6b5c420fe3c70a69be6e3b6c7e98dd2ffb68260"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Security.Cryptography.Encoding.dll",
+      "sha256": "070abb893bb963b2a846ad8b8c1354563c7b362d1c492eec53538fc28a871001"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Security.Cryptography.OpenSsl.dll",
+      "sha256": "e2a8cba098ec00d19d043750e8a19374cc65d1a498b9eb15dbffe0eecc579b32"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Security.Cryptography.Primitives.dll",
+      "sha256": "89e9947ee1e7839eeac2c9c0b37a2b0c0433ff338dadec6380fac1eae375ffd3"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/ref/System.Security.Cryptography.X509Certificates.dll",
+      "sha256": "398e55927b3cfd070bc8d204740e50d012cb78f7a2dcb968a33869b4aa54e067"
+    },
+    {
+      "bytes": 18216,
+      "path": "tools/powershell/ref/System.Security.dll",
+      "sha256": "e81926edd150a900fa0d6832aa813b2c3dfb156e7116a7cca2d96640ff24e438"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Security.Principal.dll",
+      "sha256": "d1cdbae10415e4f384ecdf34cd6e427f7c1d67bb6549b7e15193006428734bb4"
+    },
+    {
+      "bytes": 26960,
+      "path": "tools/powershell/ref/System.Security.Principal.Windows.dll",
+      "sha256": "6babfb522e03fb6306564f909c4a430ce3293205534b91b09436fb6d145353af"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Security.SecureString.dll",
+      "sha256": "3347281129d6cfc4a5c912dbb9f803878c99cc60d125ca5f2adbc4718ccf348a"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/ref/System.ServiceModel.Web.dll",
+      "sha256": "9537a9d13c43511fb95b6d30dda7817851b23e864503fa336626522499b51d24"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.ServiceProcess.dll",
+      "sha256": "13fb65e12deec9ac60a8342dec6caeff8d35b56dc142cdabfab2745620d46fd0"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Text.Encoding.CodePages.dll",
+      "sha256": "403075620a95ffab0354fbe65f6609ba968b3367378c42c8400ba650953eca87"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Text.Encoding.dll",
+      "sha256": "f1531dcab1fe59529829a1a241953a5e55ef8340c8cf1a21c053eeb7c48e2a84"
+    },
+    {
+      "bytes": 20776,
+      "path": "tools/powershell/ref/System.Text.Encoding.Extensions.dll",
+      "sha256": "6e0c85234cc942a8486ebe91c292caa90ba36fbd9d1f427842570743ef3a6198"
+    },
+    {
+      "bytes": 26448,
+      "path": "tools/powershell/ref/System.Text.Encodings.Web.dll",
+      "sha256": "7d3b7851eb7fd6eb6fd2b945aa761e85c3c9c24d0400faba7cb766f4cbca29a4"
+    },
+    {
+      "bytes": 82216,
+      "path": "tools/powershell/ref/System.Text.Json.dll",
+      "sha256": "105ac7c08a63c6c41dbbf41650ff1b54c96ee11afa6ffb510cb213b78d23d71a"
+    },
+    {
+      "bytes": 36648,
+      "path": "tools/powershell/ref/System.Text.RegularExpressions.dll",
+      "sha256": "b2e82bc317bfc47444554a90832644cdb1b1cbe83f53290ecb02ccdd8855a168"
+    },
+    {
+      "bytes": 20816,
+      "path": "tools/powershell/ref/System.Threading.AccessControl.dll",
+      "sha256": "a076dd23a41eb1eb7be8cfd51e3b5ad8528a69904ea60a8b379c7f6ebfe50b8c"
+    },
+    {
+      "bytes": 19240,
+      "path": "tools/powershell/ref/System.Threading.Channels.dll",
+      "sha256": "4ccfa4888ecc59b0c004c4a6eee84efd5f9dd3d5baa3d816448e71b2857088a2"
+    },
+    {
+      "bytes": 33616,
+      "path": "tools/powershell/ref/System.Threading.dll",
+      "sha256": "bdf1caf4bc601e81a7bba8dd9cdf51d98383ec9812d7cdbb258872036292f142"
+    },
+    {
+      "bytes": 18768,
+      "path": "tools/powershell/ref/System.Threading.Overlapped.dll",
+      "sha256": "00b21c92ab1018d860c0aa0b8b1d27309a8f3845131517acbde9032207745f85"
+    },
+    {
+      "bytes": 32080,
+      "path": "tools/powershell/ref/System.Threading.Tasks.Dataflow.dll",
+      "sha256": "b93340f775cc9a111916fccae6005ac797319b95a20c105667e48b11e66d9bfa"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/ref/System.Threading.Tasks.dll",
+      "sha256": "a908649b99249e9533d674ed8838f2cace1f6a4071d848bf9edf7b96dc4ebc5f"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Threading.Tasks.Extensions.dll",
+      "sha256": "b35a1faeecc0fb706b06f470a13fb3b1d2addfef1cd5a81fb1bdbd75ad6c8fdd"
+    },
+    {
+      "bytes": 20264,
+      "path": "tools/powershell/ref/System.Threading.Tasks.Parallel.dll",
+      "sha256": "74519be417dca600063ca7314aa7283952692b3ef7ce73c5901dfc44e8d0c7d6"
+    },
+    {
+      "bytes": 23848,
+      "path": "tools/powershell/ref/System.Threading.Thread.dll",
+      "sha256": "91e5f9ccf9b897052a4f80576ae5f603a33f75015a15d2bd6e300fa7134c0136"
+    },
+    {
+      "bytes": 18256,
+      "path": "tools/powershell/ref/System.Threading.ThreadPool.dll",
+      "sha256": "68f2a3a92af010d330dbf60b68f6b31add69017ea08aeeb0729b1ebaf13efd86"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Threading.Timer.dll",
+      "sha256": "a7763eba808803faab8e904fd5b467d9c7dd5c18ddd9a584d7c686f08d27e10e"
+    },
+    {
+      "bytes": 16720,
+      "path": "tools/powershell/ref/System.Transactions.dll",
+      "sha256": "bfffd1196acf43fc9c88ebb561bb3a964ede3d8269bba09cf3258ead1ab4fcc4"
+    },
+    {
+      "bytes": 25896,
+      "path": "tools/powershell/ref/System.Transactions.Local.dll",
+      "sha256": "115d0a61264399ffc357dd29b9035e2bb2cd9a340378241c64530c2abbcabc5f"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.ValueTuple.dll",
+      "sha256": "03a5049c71a54d9e8c2f2b9180529804d3e956ad6432a0668946115b29d3a830"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/ref/System.Web.dll",
+      "sha256": "5fc03752ad1c79c05bdf71cfc841f7c16cfcc4366365d8f7f31e22cff3cadd7f"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/ref/System.Web.HttpUtility.dll",
+      "sha256": "4f3c4a195ba35f8b7c63972a6496912ac9e76e1c9fbcdb28a6a479a400afa07b"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/ref/System.Windows.dll",
+      "sha256": "b2a12218c022eba72d8acbc36c012211f965bb49c2fe92c0aaf0964ee785c800"
+    },
+    {
+      "bytes": 23336,
+      "path": "tools/powershell/ref/System.Xml.dll",
+      "sha256": "8b35480d266706f1c8db8e70216a72ba26d3fb25725f8a1131731e4d380410ef"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Xml.Linq.dll",
+      "sha256": "f66daa73628bd932749377aa5094ebad056a63748223ed0dedb4b7dcd49e22b9"
+    },
+    {
+      "bytes": 116008,
+      "path": "tools/powershell/ref/System.Xml.ReaderWriter.dll",
+      "sha256": "83b97de9ae16e51138ac4122ebcd4ac5d573e36ece6cc53670f5ae158dfef5c9"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/ref/System.Xml.Serialization.dll",
+      "sha256": "4a38c5a78410d11d32df42565312306eefc1bee5c73a6c5c8c661b0cf1ac0717"
+    },
+    {
+      "bytes": 34088,
+      "path": "tools/powershell/ref/System.Xml.XDocument.dll",
+      "sha256": "117b22c47c96c522e3869e64d1b611ba432d87c6bfcd680a98d89214d2af6d2f"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/ref/System.Xml.XmlDocument.dll",
+      "sha256": "fc671e921ca4cae98c3b1cd0ad0fdf1e75f115917c9fa0826f194efbd149c1ba"
+    },
+    {
+      "bytes": 50984,
+      "path": "tools/powershell/ref/System.Xml.XmlSerializer.dll",
+      "sha256": "aa69bc4e804078583f3e3b63e08b895c68a2db2462dfa07a9d04a054f67e26b1"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/ref/System.Xml.XPath.dll",
+      "sha256": "d7a0ce15ae4b9eaa51e6c9bb6fc0e5ab3ff22e4a5f0ef53728363b6685dfe540"
+    },
+    {
+      "bytes": 16208,
+      "path": "tools/powershell/ref/System.Xml.XPath.XDocument.dll",
+      "sha256": "477567062778b4aa20769570cdf43e6ba634cfa5496030088a512fa5be28b351"
+    },
+    {
+      "bytes": 16208,
+      "path": "tools/powershell/ref/WindowsBase.dll",
+      "sha256": "a88115b54a4782631612f995f857624994143e783aca58dfe2fe0800417a49e6"
+    },
+    {
+      "bytes": 17462,
+      "path": "tools/powershell/RegisterManifest.ps1",
+      "sha256": "5e0177268b7af89247ea4e7bd232925a8c0b32664317989ff2eb9d312c45dc1f"
+    },
+    {
+      "bytes": 16871,
+      "path": "tools/powershell/RegisterMicrosoftUpdate.ps1",
+      "sha256": "bbadcda7735abea766d9ee41a8d4f03b275692ea6bb3851d9f999d61256c63d5"
+    },
+    {
+      "bytes": 6434,
+      "path": "tools/powershell/Schemas/PSMaml/base.xsd",
+      "sha256": "b860ef30b01c57486a56948800e9b2da116ec473cbecbb33fa9f71b8ceab90ae"
+    },
+    {
+      "bytes": 5297,
+      "path": "tools/powershell/Schemas/PSMaml/baseConditional.xsd",
+      "sha256": "d26d4ef29124b2f9107b167d73e611f649fb2021d30c48a8616c6cc96230de81"
+    },
+    {
+      "bytes": 917,
+      "path": "tools/powershell/Schemas/PSMaml/block.xsd",
+      "sha256": "9a8b3c184394711480c38d71db4850659b87729df9eac5a2235bdcf37a2020cf"
+    },
+    {
+      "bytes": 3872,
+      "path": "tools/powershell/Schemas/PSMaml/blockCommon.xsd",
+      "sha256": "928717b190b014f271c09c2ffb7633c1e660b26f0ecbdd926662121914795789"
+    },
+    {
+      "bytes": 1282,
+      "path": "tools/powershell/Schemas/PSMaml/blockSoftware.xsd",
+      "sha256": "88aa3462598b7c394350f83ef366e5f83885c50a9c6966f02179228277358334"
+    },
+    {
+      "bytes": 13061,
+      "path": "tools/powershell/Schemas/PSMaml/command.xsd",
+      "sha256": "a3da7f8f2260a826ce253c33bda8576246b4298794765edc4f80a433357c6b87"
+    },
+    {
+      "bytes": 4279,
+      "path": "tools/powershell/Schemas/PSMaml/conditionSet.xsd",
+      "sha256": "506415cd77ede25b33c3e28fb89012b282e90b5d01f266323a83fea9625f8eab"
+    },
+    {
+      "bytes": 11403,
+      "path": "tools/powershell/Schemas/PSMaml/developer.xsd",
+      "sha256": "ab9a7ddb85084f331ed79cb34374509767d9a64c510b0264682d5e682dc59497"
+    },
+    {
+      "bytes": 115907,
+      "path": "tools/powershell/Schemas/PSMaml/developerCommand.rld",
+      "sha256": "cd8a9a6b113db5005f2a5c8321e52368411691b5f0c5eb90595e2a97b0fdee89"
+    },
+    {
+      "bytes": 14520,
+      "path": "tools/powershell/Schemas/PSMaml/developerCommand.xsd",
+      "sha256": "bbc9b2dd6d4473f09ce95a4e44b7f654a8d34a70197beabacd1c9ff5233c3dec"
+    },
+    {
+      "bytes": 2896,
+      "path": "tools/powershell/Schemas/PSMaml/developerDscResource.xsd",
+      "sha256": "7c22d9a1393062734e4923657c48d9117f6ac824d4e3f85ef88d8de23f8c7bdf"
+    },
+    {
+      "bytes": 10238,
+      "path": "tools/powershell/Schemas/PSMaml/developerManaged.xsd",
+      "sha256": "5585fd25ed4fa8d39b75e9a83082eab1d305b00839e7bcf05a24530e3d91d6ea"
+    },
+    {
+      "bytes": 3693,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedClass.xsd",
+      "sha256": "4cb1c23d86d22b4bcc5aca98cd309c37f54a30358d673115d460feeacb78df9a"
+    },
+    {
+      "bytes": 2557,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedConstructor.xsd",
+      "sha256": "0ca55a744ad968b537742ed37cd62852df01cd96533d4e17874ad4f75271c8dc"
+    },
+    {
+      "bytes": 2558,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedDelegate.xsd",
+      "sha256": "961daa1c4b3513b83cf2e37fdb1361be0d123e8b2cfe7f32510ad534fea98e3d"
+    },
+    {
+      "bytes": 2306,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedEnumeration.xsd",
+      "sha256": "3ab7329914d7a9a6d711a62405089e736ce714ee4de72f3493222887a72fdd39"
+    },
+    {
+      "bytes": 3108,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedEvent.xsd",
+      "sha256": "93ebd3af5a078830839b10c9db753cd445dc2d1a78a5449c90ac605e7ffc397c"
+    },
+    {
+      "bytes": 2803,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedField.xsd",
+      "sha256": "b17f73add6678c4bc259065add380a9070531bc24a66af3c4cad3cf3d811f3a5"
+    },
+    {
+      "bytes": 2882,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedInterface.xsd",
+      "sha256": "b851d8be146f1f51e5857045c28726585cc96a29c5a5a57dfc86cf7c509d8234"
+    },
+    {
+      "bytes": 2544,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedMethod.xsd",
+      "sha256": "36eb2bc76b2cdbfd908df62e16ca915f7490ce75cf7bc386974ef89aa77b32ff"
+    },
+    {
+      "bytes": 3359,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedNamespace.xsd",
+      "sha256": "68d68d8cec8181c0c3046b419426ee1bd4d0371abfdbf9a6789755b0f5764d91"
+    },
+    {
+      "bytes": 1896,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedOperator.xsd",
+      "sha256": "053c18557be353860222e14d7ce5e5844f5a746ba45347a9e08da1d5a2b29f3b"
+    },
+    {
+      "bytes": 2573,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedOverload.xsd",
+      "sha256": "7d2695d2f6ab6eb3c0bab6125eee415545c3eabe0923b1b37519f2d4a8b9251d"
+    },
+    {
+      "bytes": 2843,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedProperty.xsd",
+      "sha256": "832a25485eaa9060868e9258aa1f93626804ed439ee2b43b2d74f9cb0dc438c4"
+    },
+    {
+      "bytes": 2951,
+      "path": "tools/powershell/Schemas/PSMaml/developerManagedStructure.xsd",
+      "sha256": "b7d1f7ddbcfef43bd171fd78d5a255089a97762ad67c116b6a6998815905901f"
+    },
+    {
+      "bytes": 12604,
+      "path": "tools/powershell/Schemas/PSMaml/developerReference.xsd",
+      "sha256": "42c585d48c418c7eb47cba298a147923597b967e236997bb815301b57e31cb92"
+    },
+    {
+      "bytes": 4112,
+      "path": "tools/powershell/Schemas/PSMaml/developerStructure.xsd",
+      "sha256": "d1c0e02bb7207095e49efc216a574b596a82e97b88e686e1c7a9717362623c44"
+    },
+    {
+      "bytes": 6746,
+      "path": "tools/powershell/Schemas/PSMaml/developerXaml.xsd",
+      "sha256": "83ed2ee26cf6ab4c95a880f1424f7d5e09385b71239b84b3cffb58288eeff3b2"
+    },
+    {
+      "bytes": 2144,
+      "path": "tools/powershell/Schemas/PSMaml/endUser.xsd",
+      "sha256": "24caee5d0536ed81eb68d6fd836cf08849e056497b6064971a145397a04eb853"
+    },
+    {
+      "bytes": 10070,
+      "path": "tools/powershell/Schemas/PSMaml/hierarchy.xsd",
+      "sha256": "d50d8096a11350a8e3b6873cf9cbc173b8a4322324b16f949538b1b98857c5b4"
+    },
+    {
+      "bytes": 7644,
+      "path": "tools/powershell/Schemas/PSMaml/inline.xsd",
+      "sha256": "5a1a2d4586203bb3d6a4e6ec93e4d09d0ab66d33539b88a2550a36100d1e16fd"
+    },
+    {
+      "bytes": 8860,
+      "path": "tools/powershell/Schemas/PSMaml/inlineCommon.xsd",
+      "sha256": "02071402b963966ad574ab09bb42719bdb1ce6cd7e9af260a13faf9ebb580c55"
+    },
+    {
+      "bytes": 8016,
+      "path": "tools/powershell/Schemas/PSMaml/inlineSoftware.xsd",
+      "sha256": "c444cd1121a8b83b0ffe5a8467cc10d2d810c5a7765f4b4406d1eb329cd8901d"
+    },
+    {
+      "bytes": 6400,
+      "path": "tools/powershell/Schemas/PSMaml/inlineUi.xsd",
+      "sha256": "e7ff025576e482632878709e208b95916ccdca2af108c1c7b9218fb8472c1ae3"
+    },
+    {
+      "bytes": 1208,
+      "path": "tools/powershell/Schemas/PSMaml/ITPro.xsd",
+      "sha256": "767328ad7b14ec90731e52d04ef27873ea674d34dd30297cb0fba2a11242e96e"
+    },
+    {
+      "bytes": 14422,
+      "path": "tools/powershell/Schemas/PSMaml/Maml_HTML_Style.xsl",
+      "sha256": "99e1ad569c30396efc7f37acd08a8f0f41b20ff82e513d738e331c0eac5ddc1c"
+    },
+    {
+      "bytes": 363,
+      "path": "tools/powershell/Schemas/PSMaml/Maml_HTML.xsl",
+      "sha256": "bda0f195c928e6c18e226a83c77a1477dd88b70025d78f12d92605bbd10723bb"
+    },
+    {
+      "bytes": 115835,
+      "path": "tools/powershell/Schemas/PSMaml/Maml.rld",
+      "sha256": "a711a691fdfdbeeef09cb23543a8ac3d6bbf92aabeec05939fca51665229e710"
+    },
+    {
+      "bytes": 30575,
+      "path": "tools/powershell/Schemas/PSMaml/Maml.tbr",
+      "sha256": "0ffd2e7097b51e0c6e1c1a18867658312d39ac68d8179049521f9ecaeb2cbf08"
+    },
+    {
+      "bytes": 1571,
+      "path": "tools/powershell/Schemas/PSMaml/Maml.xsd",
+      "sha256": "fda94a92fe41a7280d7f5ece13cfc0042d4e1049e8ff961717628412317f6ae2"
+    },
+    {
+      "bytes": 211,
+      "path": "tools/powershell/Schemas/PSMaml/Maml.xsx",
+      "sha256": "639e5ed55bb9fd20672c74c20020c6c96b5ff721e45e9a337133af858998b08c"
+    },
+    {
+      "bytes": 14517,
+      "path": "tools/powershell/Schemas/PSMaml/ManagedDeveloper.xsd",
+      "sha256": "3b89cb9a72549c46a56d9ea2ea12ac53cbc7ddd3392012fdd9d69ef261961ad2"
+    },
+    {
+      "bytes": 3391,
+      "path": "tools/powershell/Schemas/PSMaml/ManagedDeveloperStructure.xsd",
+      "sha256": "0fa8eacf615f4a726f846d2938e18e84bb641bb28579bd9e2ab83f3d46d505fa"
+    },
+    {
+      "bytes": 6766,
+      "path": "tools/powershell/Schemas/PSMaml/ProviderHelp.xsd",
+      "sha256": "0e6adbe5b896f075bf55ae6f2c1966e0e5596f79bc282c2d17cc36ccf41c30cf"
+    },
+    {
+      "bytes": 2250,
+      "path": "tools/powershell/Schemas/PSMaml/shellExecute.xsd",
+      "sha256": "52f48b0830346e30c782aa5c379dc547d0f40265ff1504276c904b819446409e"
+    },
+    {
+      "bytes": 5973,
+      "path": "tools/powershell/Schemas/PSMaml/structure.xsd",
+      "sha256": "f35e24830e9e1a6ac79dedfbc3f2ef03eff8d41ef8c2414e8ba1c1a52e527391"
+    },
+    {
+      "bytes": 4186,
+      "path": "tools/powershell/Schemas/PSMaml/structureGlossary.xsd",
+      "sha256": "4425e365ba3b646b11e5625644d5f98b0151f60ed2ba0a28316570d7d68f6fa5"
+    },
+    {
+      "bytes": 4173,
+      "path": "tools/powershell/Schemas/PSMaml/structureList.xsd",
+      "sha256": "176d55d7715ddecccbe51330e9c012e09972ae3e4a9c9ac8d1c5869b9510540a"
+    },
+    {
+      "bytes": 1994,
+      "path": "tools/powershell/Schemas/PSMaml/structureProcedure.xsd",
+      "sha256": "d323aeb14f98a01583e538dd92ef445e1094db861dc7205d5d2062976de539b3"
+    },
+    {
+      "bytes": 6137,
+      "path": "tools/powershell/Schemas/PSMaml/structureTable.xsd",
+      "sha256": "63d397b018e5d3783ae3057658d7adcb44f968bfd81329d2fcea1abb91f2c7b8"
+    },
+    {
+      "bytes": 6794,
+      "path": "tools/powershell/Schemas/PSMaml/structureTaskExecution.xsd",
+      "sha256": "c37308c8cdb9ac988c94a850a848fc79707fb5d268f7e17072d6d2fb8e83e852"
+    },
+    {
+      "bytes": 22391,
+      "path": "tools/powershell/Schemas/PSMaml/task.xsd",
+      "sha256": "808a13ceeebda94c0152b93a52a7825e20b5c01780a3ec6c2ae0c8ac0230ed74"
+    },
+    {
+      "bytes": 3239,
+      "path": "tools/powershell/Schemas/PSMaml/troubleshooting.xsd",
+      "sha256": "fba82fda979c33074968ed01ad95970fcf1151f3e7c298955bd501d5ca554633"
+    },
+    {
+      "bytes": 160040,
+      "path": "tools/powershell/sni.dll",
+      "sha256": "68705c4ef9ab818f2956a78e05f3fefce501a1448793b073b46110beb49b47d6"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/System.AppContext.dll",
+      "sha256": "b03e016fa01d7cc9723044c7020940779e4af59e29bdf47f72bc6ed9d9b1d257"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/System.Buffers.dll",
+      "sha256": "9bd4590fa18b9a6509efb5147158a6abbe4799e82e0efa9fa240102b6084872a"
+    },
+    {
+      "bytes": 476968,
+      "path": "tools/powershell/System.CodeDom.dll",
+      "sha256": "4ec8ebe59c797cb076807450e8920e9b1da3c3b89ff3b0ea14bc7b42e63aca53"
+    },
+    {
+      "bytes": 231248,
+      "path": "tools/powershell/System.Collections.Concurrent.dll",
+      "sha256": "7f2ac0ec3bb9425017006cc750dc94a3c37ed175ba2f4eaa3f8f8e5cf35472e0"
+    },
+    {
+      "bytes": 296744,
+      "path": "tools/powershell/System.Collections.dll",
+      "sha256": "78d429a901a73a09cda6037befaa56b79bfa557000b2a69ba1c1210253c0b21d"
+    },
+    {
+      "bytes": 976680,
+      "path": "tools/powershell/System.Collections.Immutable.dll",
+      "sha256": "ce2385891f525991c59d99a86cfaf8d5a81c56f24b01a433f42eb85071832121"
+    },
+    {
+      "bytes": 104272,
+      "path": "tools/powershell/System.Collections.NonGeneric.dll",
+      "sha256": "82ab716ab740669598d8cda36a92690bcc4b01ebba8b21c0c4f0a7a8ee1d9248"
+    },
+    {
+      "bytes": 104232,
+      "path": "tools/powershell/System.Collections.Specialized.dll",
+      "sha256": "d9ed158ef29df6146151d13260ddbb2310da7150eb98c2637ce91d057f7786cb"
+    },
+    {
+      "bytes": 198480,
+      "path": "tools/powershell/System.ComponentModel.Annotations.dll",
+      "sha256": "f2c3fda351505065effbb42e175e50b4c9bcb4c4f560ebacc868d50d29252eab"
+    },
+    {
+      "bytes": 718640,
+      "path": "tools/powershell/System.ComponentModel.Composition.dll",
+      "sha256": "50e0af15cab91c4692012f308c12da87abb647a27ee5a4dde61ae4c2caa31db5"
+    },
+    {
+      "bytes": 108360,
+      "path": "tools/powershell/System.ComponentModel.Composition.Registration.dll",
+      "sha256": "26182b1682a32fa6df27355210806f53bb0cb9f592ccd689d1ddc05d4f02f83b"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/System.ComponentModel.DataAnnotations.dll",
+      "sha256": "f7675a194e2f444670b94d3d3866dd3dd16b48b332cc5811268ff903e6c17a65"
+    },
+    {
+      "bytes": 30504,
+      "path": "tools/powershell/System.ComponentModel.dll",
+      "sha256": "72b3608363e47f2cf3cf3fc9fe2fcefb760e5292ebb9d650fa4ced3896dab5f9"
+    },
+    {
+      "bytes": 46888,
+      "path": "tools/powershell/System.ComponentModel.EventBasedAsync.dll",
+      "sha256": "d060e7f58feb609db4f47e2a6da25c4a9b406b97589004d4022d31d673aacc52"
+    },
+    {
+      "bytes": 79656,
+      "path": "tools/powershell/System.ComponentModel.Primitives.dll",
+      "sha256": "953db884b5edfc396ed4036413240e538cdbb858c06354d976d7b2e6ccce7167"
+    },
+    {
+      "bytes": 767824,
+      "path": "tools/powershell/System.ComponentModel.TypeConverter.dll",
+      "sha256": "8faabcf0ea88a11425d247b19d9cc8a64a78a7c07ff977854cf4a9166e0415b7"
+    },
+    {
+      "bytes": 1046352,
+      "path": "tools/powershell/System.Configuration.ConfigurationManager.dll",
+      "sha256": "89f3fbf13708e1baad3e47ed53b66def64fb9e0858e8e025a96a48c770d64e66"
+    },
+    {
+      "bytes": 19240,
+      "path": "tools/powershell/System.Configuration.dll",
+      "sha256": "c53f9278c6889d8562d616106413bf50198f452316b4c5002100c568d541428c"
+    },
+    {
+      "bytes": 169808,
+      "path": "tools/powershell/System.Console.dll",
+      "sha256": "8be68e4cb2f0b64b5f37f7a7aa82db2ae1648115a9b7b9381a3cfac7cdb4aeb5"
+    },
+    {
+      "bytes": 23376,
+      "path": "tools/powershell/System.Core.dll",
+      "sha256": "f1dcf1577c6a675f1c85ee9f13d103495ce123ed232001646f4132d76c1480cb"
+    },
+    {
+      "bytes": 2770768,
+      "path": "tools/powershell/System.Data.Common.dll",
+      "sha256": "e6be5f74d117b7300523041ec239d2c7b64fc495ef954f48f81ca71507e510c6"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.Data.DataSetExtensions.dll",
+      "sha256": "65bd4ccac3f6f062a68d2ff797bb3908b7f21f908c95a1e85729b8c5bbcb3b87"
+    },
+    {
+      "bytes": 25384,
+      "path": "tools/powershell/System.Data.dll",
+      "sha256": "dc01c232769d86816af9d67e492902487bfc87f787f811ca098f42f4988ad789"
+    },
+    {
+      "bytes": 612184,
+      "path": "tools/powershell/System.Data.Odbc.dll",
+      "sha256": "4bb9ee64bf25070a77e1316724115ebbeb2c7e8788786d9f2ea52da7610528a6"
+    },
+    {
+      "bytes": 853832,
+      "path": "tools/powershell/System.Data.OleDb.dll",
+      "sha256": "1c336ae49fbb4f505683698d23afb2e1091b219db12d10d864198a1bb2145b76"
+    },
+    {
+      "bytes": 2434888,
+      "path": "tools/powershell/System.Data.SqlClient.dll",
+      "sha256": "b210dcd2fd489bc58e6f1bc12379ead5508cab028dcc84ddd79df06e218be370"
+    },
+    {
+      "bytes": 23376,
+      "path": "tools/powershell/System.Design.dll",
+      "sha256": "d25d182067c375f7bb6351e3ad05129f862e3547688965dfcad643a2e0e5e216"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/System.Diagnostics.Contracts.dll",
+      "sha256": "baeabf6461eb78165280fe2a0fca951146de0d8f672ec20a159aa1f431bb409a"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Diagnostics.Debug.dll",
+      "sha256": "ba04477089ee6fc9ae8c2a8e711905fe1d7a113c785cb168d28eccaed435400b"
+    },
+    {
+      "bytes": 501584,
+      "path": "tools/powershell/System.Diagnostics.DiagnosticSource.dll",
+      "sha256": "c84547ea80b944c4683901e03c2e0c00e462a7b12a3657f5f3e1474a5d52edaf"
+    },
+    {
+      "bytes": 366376,
+      "path": "tools/powershell/System.Diagnostics.EventLog.dll",
+      "sha256": "4ac09a562b9db830e33ba9c4dabf61c526993304d92a568d334ec95683c2a739"
+    },
+    {
+      "bytes": 800552,
+      "path": "tools/powershell/System.Diagnostics.EventLog.Messages.dll",
+      "sha256": "403a772d71ed4a5f537bac3e02746f5acc4a13d73bd895fc564af4866cb0e7b6"
+    },
+    {
+      "bytes": 46888,
+      "path": "tools/powershell/System.Diagnostics.FileVersionInfo.dll",
+      "sha256": "b86967674838e9e7465e171d334f6b970720ebcf005326e45c1c08e5720a0054"
+    },
+    {
+      "bytes": 300840,
+      "path": "tools/powershell/System.Diagnostics.PerformanceCounter.dll",
+      "sha256": "fa2027c3f17137ea92a00361521f29ea41ee1fa0af7b9475b2e8d311d95c0338"
+    },
+    {
+      "bytes": 329552,
+      "path": "tools/powershell/System.Diagnostics.Process.dll",
+      "sha256": "1acaee1d612a45f2f287675b5b84defed1b34a90cc659641f97043f45076fbe7"
+    },
+    {
+      "bytes": 46928,
+      "path": "tools/powershell/System.Diagnostics.StackTrace.dll",
+      "sha256": "c464ff65bb7a1ef7e70b0c610aea951e8f71045cfde50602832969aa02253b6e"
+    },
+    {
+      "bytes": 67368,
+      "path": "tools/powershell/System.Diagnostics.TextWriterTraceListener.dll",
+      "sha256": "a1656873dae8b3f2a56714f5a9bcf179e8064a992943cd0b275e83310fd4edff"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/System.Diagnostics.Tools.dll",
+      "sha256": "dade40a11c2594fc03c84d119050f8b4281077bbc28298e3c2f6d96673cb0667"
+    },
+    {
+      "bytes": 141136,
+      "path": "tools/powershell/System.Diagnostics.TraceSource.dll",
+      "sha256": "248c392f7df6bd5de9be9411dfbbd61fd6ae9ea6f896eb8a9dd6445cb54af2f2"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/System.Diagnostics.Tracing.dll",
+      "sha256": "b8274d672ee21b7ab2b579aec0c55795cb9fb3e1f15e9b3c2ee07d90260a3fa2"
+    },
+    {
+      "bytes": 710448,
+      "path": "tools/powershell/System.DirectoryServices.AccountManagement.dll",
+      "sha256": "ca9a66e7b7b85db43a330a2d9e28410cf407e95732c8ffa313bde11f01f33df6"
+    },
+    {
+      "bytes": 1021736,
+      "path": "tools/powershell/System.DirectoryServices.dll",
+      "sha256": "1895e4441cb625926992b763995f8add7d9b6aa955c8bdb04a704ef652f22bf8"
+    },
+    {
+      "bytes": 366384,
+      "path": "tools/powershell/System.DirectoryServices.Protocols.dll",
+      "sha256": "d29267a59f96c2b92145ef9d9e1ba7f3687f73840ae02943e86be0a7bbf4a3b4"
+    },
+    {
+      "bytes": 50512,
+      "path": "tools/powershell/System.dll",
+      "sha256": "ea77299c8ae8751e2868343efc838167b2612c58863690b83692de4d66a34578"
+    },
+    {
+      "bytes": 923432,
+      "path": "tools/powershell/System.Drawing.Common.dll",
+      "sha256": "f674f108deb97b3bd7bca94a444f06053f15abfe69a0c14611fd8a9e8b4756bb"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.Drawing.Design.dll",
+      "sha256": "a6060ef27a2f6036bb88fc4a08f2e5d664acdabce8edb6f1bba86383005a9236"
+    },
+    {
+      "bytes": 20776,
+      "path": "tools/powershell/System.Drawing.dll",
+      "sha256": "3271eab17b8f78e57ce3488c3b14feacf1e3b3e9cee9c7cd38a0ab2294076233"
+    },
+    {
+      "bytes": 132944,
+      "path": "tools/powershell/System.Drawing.Primitives.dll",
+      "sha256": "5f04571de46d5defec5e946b618b7b1b10b9c613492a8089ba926d3dad0c6916"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/System.Dynamic.Runtime.dll",
+      "sha256": "3d645a280ed6d073664f229842847d8af2dc2a7126ccf27c5eeba2c55c08286d"
+    },
+    {
+      "bytes": 239440,
+      "path": "tools/powershell/System.Formats.Asn1.dll",
+      "sha256": "614c4e1729c2011b1e40424d7b00b3dd2b76ca7abb438c62d93048c97d9ad44a"
+    },
+    {
+      "bytes": 137000,
+      "path": "tools/powershell/System.Formats.Nrbf.dll",
+      "sha256": "2234f86d5fc9b7dda453b5169ebc796f6d70545789b29ed7e417e0f66dd10ad6"
+    },
+    {
+      "bytes": 288552,
+      "path": "tools/powershell/System.Formats.Tar.dll",
+      "sha256": "d8552ece59785ee1790ed8d2bdad03c0059c26a461f19c76d215c24aff8af190"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Globalization.Calendars.dll",
+      "sha256": "cb2a60039ed7a7a797d133ecee1755185305632b8c78d62dcaf0d2ccb4e15ed6"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Globalization.dll",
+      "sha256": "e374eb513cb207833143ac4967155589087e4fb71a8ae9108ee1d64596b67484"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Globalization.Extensions.dll",
+      "sha256": "7d27ac98541e7e6e72dab31aed4055fc9435b777bfce0f50722440601efd77bc"
+    },
+    {
+      "bytes": 83792,
+      "path": "tools/powershell/System.IO.Compression.Brotli.dll",
+      "sha256": "b3525059b5751482765b660d86d90de7e9728707c65d9cc5a63f1152ec43a952"
+    },
+    {
+      "bytes": 419624,
+      "path": "tools/powershell/System.IO.Compression.dll",
+      "sha256": "5f7c0695725d3485c86d0bf445c99be1fd320f17b11048a905041ff187dd4cbc"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.IO.Compression.FileSystem.dll",
+      "sha256": "3fab44511b3e88c31430c987223f46c71dda6f890a2d6ecb7b29031ccc4b6b5e"
+    },
+    {
+      "bytes": 937296,
+      "path": "tools/powershell/System.IO.Compression.Native.dll",
+      "sha256": "ce43bb776a6df4abe190d0e77096046475709f8e8b0c823e10cb7b39099c32a4"
+    },
+    {
+      "bytes": 100136,
+      "path": "tools/powershell/System.IO.Compression.ZipFile.dll",
+      "sha256": "02096ce99b1fef365d4ba9c03edf0e18f7981dac6943ab56676ad66d0bb2c9ff"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.IO.dll",
+      "sha256": "7696915987cd96348e15e6b230394a9042e278baf26d07d2414b99e8a66ce969"
+    },
+    {
+      "bytes": 104232,
+      "path": "tools/powershell/System.IO.FileSystem.AccessControl.dll",
+      "sha256": "b14b8ee22bd83e07c6a004179b70aa7b2958791aef5e834c5de72c49308419fd"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.IO.FileSystem.dll",
+      "sha256": "1fdccf62b58857da2d75f26f0fa31ce342e035e08b61f08a439088834c25a650"
+    },
+    {
+      "bytes": 55120,
+      "path": "tools/powershell/System.IO.FileSystem.DriveInfo.dll",
+      "sha256": "1dc8cf48e1bf26700064f54e510fab4ad0f5482ad113261a71807f9c194180dd"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.IO.FileSystem.Primitives.dll",
+      "sha256": "a72218414270188a3d11fd291ff63c407f65f0a4ff8ebaa8351990649fdaa9c5"
+    },
+    {
+      "bytes": 87848,
+      "path": "tools/powershell/System.IO.FileSystem.Watcher.dll",
+      "sha256": "c60472fbd6ff9bb4a909605ab9fd08462eeb1cb058cec3deb49a21f84e4ab602"
+    },
+    {
+      "bytes": 87888,
+      "path": "tools/powershell/System.IO.IsolatedStorage.dll",
+      "sha256": "be0350b4aa7e08c5a88a0d887aeee22e11144dc73f10805e36b2bb21440a6298"
+    },
+    {
+      "bytes": 83792,
+      "path": "tools/powershell/System.IO.MemoryMappedFiles.dll",
+      "sha256": "1c60d7b873037f161663cc1f98ccadad1493195952b3f8dd318468ac451ac4ae"
+    },
+    {
+      "bytes": 321320,
+      "path": "tools/powershell/System.IO.Packaging.dll",
+      "sha256": "31c2da0cbc8db6bdd13f644a1a6c45cc04f590708824fde9555827c22550f9f3"
+    },
+    {
+      "bytes": 190248,
+      "path": "tools/powershell/System.IO.Pipelines.dll",
+      "sha256": "0306263c46f0fe7ebe87f4427d3365a23e92faed787b81c54337349688662629"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.IO.Pipes.AccessControl.dll",
+      "sha256": "e7af8e95bc18598a4cf42daae14d61518bc9944ed68c11a0742765419f04f2c8"
+    },
+    {
+      "bytes": 165672,
+      "path": "tools/powershell/System.IO.Pipes.dll",
+      "sha256": "e631dad2c1c1657f40b512d15ed4a636d20341e8a0c6df34f2cd7d9b20848836"
+    },
+    {
+      "bytes": 165704,
+      "path": "tools/powershell/System.IO.Ports.dll",
+      "sha256": "257bc7993494540af92ffe71b8066e2795effbdd52f1726ca01c68701c346cac"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.IO.UnmanagedMemoryStream.dll",
+      "sha256": "ee80874913ba2b3dc55f05ed18043ef40a42cec0c2095a68a2825ec66e069c25"
+    },
+    {
+      "bytes": 1292112,
+      "path": "tools/powershell/System.Linq.AsyncEnumerable.dll",
+      "sha256": "2d74c61b46462f83d17c46fbda7087977d293bd0f6808742910d0f6a29d5f5e8"
+    },
+    {
+      "bytes": 698152,
+      "path": "tools/powershell/System.Linq.dll",
+      "sha256": "1c6886fb239a6af59da0dc1561d9f010e2e983a1e826d6e8f8a61f7ea42a3af1"
+    },
+    {
+      "bytes": 3639080,
+      "path": "tools/powershell/System.Linq.Expressions.dll",
+      "sha256": "eb9139d158b544c11b65cd32c6bfbbc2a11bfe5e9ec61ecc94999843afd5cd2c"
+    },
+    {
+      "bytes": 775976,
+      "path": "tools/powershell/System.Linq.Parallel.dll",
+      "sha256": "162297aa003a7a0951b3333418584f2de68d9a31146e0c4ebbf3a275ef250ee4"
+    },
+    {
+      "bytes": 182056,
+      "path": "tools/powershell/System.Linq.Queryable.dll",
+      "sha256": "03fd086266f5ed63a077df4fdb5c69ce08799484aed94485965604148fc44461"
+    },
+    {
+      "bytes": 19666784,
+      "path": "tools/powershell/System.Management.Automation.dll",
+      "sha256": "e767f5c26347b254dd06fa0b65e18424cc4eb93fc3102c5a8fdd9dd88355db97"
+    },
+    {
+      "bytes": 833344,
+      "path": "tools/powershell/System.Management.dll",
+      "sha256": "745fd13ddb05d95c5e8961531cfe4c6650516f4bf8dfabede9aa1c28c9b3dd93"
+    },
+    {
+      "bytes": 161576,
+      "path": "tools/powershell/System.Memory.dll",
+      "sha256": "5bbec55d9b01c664055180840b651b1b1f01c15f7f45ee84192b95a09f2c355b"
+    },
+    {
+      "bytes": 17232,
+      "path": "tools/powershell/System.Net.dll",
+      "sha256": "1bb00c4e169c0a20ad8763f4105204c221b97e037464b5bacb6ec4b9d40e0ad7"
+    },
+    {
+      "bytes": 1746728,
+      "path": "tools/powershell/System.Net.Http.dll",
+      "sha256": "fc7ad004bdaca8763dcb23ab3a5fb01c9aed9735f678563f4f03254c9c956f8f"
+    },
+    {
+      "bytes": 128808,
+      "path": "tools/powershell/System.Net.Http.Json.dll",
+      "sha256": "651a91c2658632929ba7f50d415b2db6151fd96969be0b47e4f9672d648ec86f"
+    },
+    {
+      "bytes": 304944,
+      "path": "tools/powershell/System.Net.Http.WinHttpHandler.dll",
+      "sha256": "8000d5c126ee2e6246bec36d4174823cf7c606f3b730e608e7d9b5f643220f01"
+    },
+    {
+      "bytes": 534312,
+      "path": "tools/powershell/System.Net.HttpListener.dll",
+      "sha256": "5e514d43d23325ceaeeabc00906f6f782424e8b2b01fc050ede60559a8202851"
+    },
+    {
+      "bytes": 481064,
+      "path": "tools/powershell/System.Net.Mail.dll",
+      "sha256": "b65a90cdfdc51ee4a5c2cd4e0764ec42b46c8e098aaa6d4f57e8e8c3fb3560aa"
+    },
+    {
+      "bytes": 124752,
+      "path": "tools/powershell/System.Net.NameResolution.dll",
+      "sha256": "cc5b82c8101e3af2ab05dea804d333109f954f32ec49a9e4e71e3679ef4d7d58"
+    },
+    {
+      "bytes": 157480,
+      "path": "tools/powershell/System.Net.NetworkInformation.dll",
+      "sha256": "3b97a77bab7f4a5215b12b7d0f16d47d6a617bcafa59d6e4b9efd3b695bbe0f7"
+    },
+    {
+      "bytes": 91984,
+      "path": "tools/powershell/System.Net.Ping.dll",
+      "sha256": "2b91becc5ea71a9b91f544df76ad0c5a29a87798484b37b9c2f05a8a598f1ae3"
+    },
+    {
+      "bytes": 210768,
+      "path": "tools/powershell/System.Net.Primitives.dll",
+      "sha256": "01d8bef670ac4265708686d37076d8d21daf3152cd0e7b2aa264302c369f70be"
+    },
+    {
+      "bytes": 358184,
+      "path": "tools/powershell/System.Net.Quic.dll",
+      "sha256": "ae641f56bcad5c06551f90b855d7a61c9bd401d0c0a9985ccd662da860c3d5bb"
+    },
+    {
+      "bytes": 374568,
+      "path": "tools/powershell/System.Net.Requests.dll",
+      "sha256": "5e462536c5b743dbef0522174a576ecb7be0dd52c5074e64b7ca73bc7dc570d0"
+    },
+    {
+      "bytes": 665424,
+      "path": "tools/powershell/System.Net.Security.dll",
+      "sha256": "c03a6cba2d1e841f78293188b8356e0890a03ad9860eb5f602e69ac8ddd253c4"
+    },
+    {
+      "bytes": 83752,
+      "path": "tools/powershell/System.Net.ServerSentEvents.dll",
+      "sha256": "d39e3896fa6e4b42dcb6aabace1e9d2f8c15c6ecfe10868668dd9de119aa675b"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Net.ServicePoint.dll",
+      "sha256": "dc7433871738ffb8ce7f7963cee7fadc2103ab4b61e461a70e60d848625ae297"
+    },
+    {
+      "bytes": 530216,
+      "path": "tools/powershell/System.Net.Sockets.dll",
+      "sha256": "7e8787c401641f3d749847c552ad8c8c600896e1aaead24c93440039801dc98f"
+    },
+    {
+      "bytes": 165672,
+      "path": "tools/powershell/System.Net.WebClient.dll",
+      "sha256": "8cd16344c501ab69ee11eb1108efb37d4c789de9bf421bb3e8703800ca1a8b1d"
+    },
+    {
+      "bytes": 63312,
+      "path": "tools/powershell/System.Net.WebHeaderCollection.dll",
+      "sha256": "f5973c353b9204e5c1cceec843707c7be368293428d52f62bc746400346103b3"
+    },
+    {
+      "bytes": 42792,
+      "path": "tools/powershell/System.Net.WebProxy.dll",
+      "sha256": "9bb235262aa0f2530fe8cadf095432438746dc3bf5d1090caa7d0eb4ee2dca7f"
+    },
+    {
+      "bytes": 104272,
+      "path": "tools/powershell/System.Net.WebSockets.Client.dll",
+      "sha256": "9ae53fe2d695d041d834fe741c52a60d77031667dde8078281cf56904aa65fb3"
+    },
+    {
+      "bytes": 243536,
+      "path": "tools/powershell/System.Net.WebSockets.dll",
+      "sha256": "dc3632ff6a2f4118904eb64edc433c0d79c497b3ad2c01e1287cc86da14de612"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Numerics.dll",
+      "sha256": "c39d8710b4aba77631159b90e04abd81b58ff3cc9fc8433621b76683cd6aec9a"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Numerics.Vectors.dll",
+      "sha256": "2025fbc96c75d61d82cee26ccacb100d773a4e393630e2697a5c7bc6c4ee5a8e"
+    },
+    {
+      "bytes": 79696,
+      "path": "tools/powershell/System.ObjectModel.dll",
+      "sha256": "16f21d6da2db3ce7a1c0b904bc2f3658685156a2155e5aaba8a3d45f4bc06c74"
+    },
+    {
+      "bytes": 968488,
+      "path": "tools/powershell/System.Printing.dll",
+      "sha256": "add5b13aa4c1ba084b16678872c56702dedc4571afed34900715aff170e2ceb3"
+    },
+    {
+      "bytes": 16033616,
+      "path": "tools/powershell/System.Private.CoreLib.dll",
+      "sha256": "69d56e12535d3a8f2f8f89ac8f97577e6dc788d26f2e7b69be8fb5f6ff17ff28"
+    },
+    {
+      "bytes": 2062120,
+      "path": "tools/powershell/System.Private.DataContractSerialization.dll",
+      "sha256": "4e329edac8f17617d2d46d2d472e21c48614276a9879f3f7b4be2cb2841ed3f6"
+    },
+    {
+      "bytes": 255784,
+      "path": "tools/powershell/System.Private.Uri.dll",
+      "sha256": "eb07de9b8f80dbc1c2cad80598e184a8369f6cbd9d105d50bcc6cd3428e61ce8"
+    },
+    {
+      "bytes": 1906472,
+      "path": "tools/powershell/System.Private.Windows.Core.dll",
+      "sha256": "f4c8f8218280630e2d44c185f70da7bca716d058cd6ea9411b55873fbf34bd23"
+    },
+    {
+      "bytes": 427816,
+      "path": "tools/powershell/System.Private.Windows.GdiPlus.dll",
+      "sha256": "4f00cc57380834ac704d86a7d22ae5035b7d171c3bd7a0e3a7dd0dd901054f7c"
+    },
+    {
+      "bytes": 7788328,
+      "path": "tools/powershell/System.Private.Xml.dll",
+      "sha256": "3467185933c682c10a67eb6b4eb78df5a1debc63d4def7708d23db9fb79780fc"
+    },
+    {
+      "bytes": 390992,
+      "path": "tools/powershell/System.Private.Xml.Linq.dll",
+      "sha256": "3c2edaf8c5fafb005e25631b8ed48a64050bd126a8a5cba2f84b6869d6a6df47"
+    },
+    {
+      "bytes": 190280,
+      "path": "tools/powershell/System.Reflection.Context.dll",
+      "sha256": "29e4c8dff2bf5f1e70e30b413f970356dd116d3b3f5ec01d141980e7cd2dd855"
+    },
+    {
+      "bytes": 75560,
+      "path": "tools/powershell/System.Reflection.DispatchProxy.dll",
+      "sha256": "93b0f758fac7aef8eb3256174fe621ac9de7db98e044e22d4b6cdbf7b462c5a7"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/System.Reflection.dll",
+      "sha256": "d3d7fa31b89606d7a5c10a26ced05a29d32ab2fb87a54f10c82cd74e8e19725d"
+    },
+    {
+      "bytes": 309032,
+      "path": "tools/powershell/System.Reflection.Emit.dll",
+      "sha256": "f0c3777ec9c76eeb3198de980054247fda2d184e8dd3d3693bc433613a6df364"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Reflection.Emit.ILGeneration.dll",
+      "sha256": "3f8d14d45f250218d9c66f158b7a218ac73d1f2df75dbcf71a09f12f1711bf5f"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Reflection.Emit.Lightweight.dll",
+      "sha256": "f43856d942af20cd256a7358afad7fdb50df4e9e307e29beb34dff8dbd094b6c"
+    },
+    {
+      "bytes": 15184,
+      "path": "tools/powershell/System.Reflection.Extensions.dll",
+      "sha256": "8ccbd7bd124cbfaa1cfd9315d922dd693ad7ade5d0436d246b188e02b40919df"
+    },
+    {
+      "bytes": 1156904,
+      "path": "tools/powershell/System.Reflection.Metadata.dll",
+      "sha256": "5af6e802d91f1e404a95c55e23310185e7de09adac62ffd6fd56b98a6b31b15d"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Reflection.Primitives.dll",
+      "sha256": "9cc0088b3e2d6a0771063dafd2c924538dff5087c20610f7826a088a38c27ae0"
+    },
+    {
+      "bytes": 42832,
+      "path": "tools/powershell/System.Reflection.TypeExtensions.dll",
+      "sha256": "479a0a76d0360120f262ca9d501637916382a5d162f10c29d37b01888f5fd00d"
+    },
+    {
+      "bytes": 194384,
+      "path": "tools/powershell/System.Resources.Extensions.dll",
+      "sha256": "bbd077e7eaf56b86ef94223dd0a66f0f08922ada45e53d20472c9f2d39668b55"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Resources.Reader.dll",
+      "sha256": "181cf4b3b528f7e2a3316fb792339320a1c40c96c7b45b726ff16257097276e3"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Resources.ResourceManager.dll",
+      "sha256": "06fbffe507abc62101f0466d1570cecb074ec6a432a1ba058d4b9360ea13764f"
+    },
+    {
+      "bytes": 50984,
+      "path": "tools/powershell/System.Resources.Writer.dll",
+      "sha256": "1dd70e4933c113a2a9963f79068a1e0fe52bcbb5dfaf54255dd41af5b4e05d35"
+    },
+    {
+      "bytes": 202584,
+      "path": "tools/powershell/System.Runtime.Caching.dll",
+      "sha256": "826331c0cac4cd067db63e7ff656c7e6d136a1a8b55c633927f963fc1b7b18fc"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "bb342e1fbacfe7589b71936fb000c36b54ddc96d578bc0888623e19549c1e6f3"
+    },
+    {
+      "bytes": 30544,
+      "path": "tools/powershell/System.Runtime.CompilerServices.VisualC.dll",
+      "sha256": "657abf22f77265e6e111fa0c6f55fa176373dd447fcc0f0c4145da91fcdda047"
+    },
+    {
+      "bytes": 44840,
+      "path": "tools/powershell/System.Runtime.dll",
+      "sha256": "d6b4189c8e9afce3629b27c902c198a54ad3a355ec8409d3880b3b68fb1cf445"
+    },
+    {
+      "bytes": 17704,
+      "path": "tools/powershell/System.Runtime.Extensions.dll",
+      "sha256": "f7e44a3f016421af7130ccdd913c57419d3cd2a0f48e34bdd1295797f2535cf8"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Runtime.Handles.dll",
+      "sha256": "b21415740db52c068dddeb4dc61e95a41ec23b1a4c1b1623ff6b65399c7c0fdd"
+    },
+    {
+      "bytes": 112424,
+      "path": "tools/powershell/System.Runtime.InteropServices.dll",
+      "sha256": "bde2bb33524a73e2964cd47ddf753150d685b31ebb1c4779e66ca426b2b419bf"
+    },
+    {
+      "bytes": 51024,
+      "path": "tools/powershell/System.Runtime.InteropServices.JavaScript.dll",
+      "sha256": "1c91d7b7dd6da38c6426a4be35b3458ef3d127ea84533941528694e9db1a145c"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.Runtime.InteropServices.RuntimeInformation.dll",
+      "sha256": "f0b683af8a5db0f4cbaa2119f66ba93a01ee0db8ba1079acd01f01d247c111a6"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/System.Runtime.Intrinsics.dll",
+      "sha256": "61cedf60e24e672bbde2869ceaee84342d22823315aae7fb7b768e9a6e6893a2"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.Runtime.Loader.dll",
+      "sha256": "b55e68bf26539914d8eb80718dc5b183f36d53c7fa20103f52c06796d33aa0c6"
+    },
+    {
+      "bytes": 354128,
+      "path": "tools/powershell/System.Runtime.Numerics.dll",
+      "sha256": "46b0e0c9b0198446a5d4ae8579433a038d7f1199e0378ee6213a0390bdd9a99c"
+    },
+    {
+      "bytes": 17192,
+      "path": "tools/powershell/System.Runtime.Serialization.dll",
+      "sha256": "39da6e91e025583c2d51a5180614cf278bdf7f6d850c4c011422869efca625ce"
+    },
+    {
+      "bytes": 124752,
+      "path": "tools/powershell/System.Runtime.Serialization.Formatters.dll",
+      "sha256": "18e20e41f0d87206ff1fbede425b7737be7c554c1704af3c684e83bbdec63157"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Runtime.Serialization.Json.dll",
+      "sha256": "87249d372d73fc7fcdc057be0efba1c36fe7318af832463dcfbf55fd067bfa97"
+    },
+    {
+      "bytes": 38696,
+      "path": "tools/powershell/System.Runtime.Serialization.Primitives.dll",
+      "sha256": "5981ef301f6a849ae73bfa0eeb4956992fc15b00f705c35f208eaf6793a37ab3"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/System.Runtime.Serialization.Xml.dll",
+      "sha256": "ab0c54734d37e5aac3f726fe7806ff8de5c5bce757f7993135540154a72ade79"
+    },
+    {
+      "bytes": 227112,
+      "path": "tools/powershell/System.Security.AccessControl.dll",
+      "sha256": "c83dce7b6b0737d14771c9ad38a8726787a91472be503d8f911bfe91668efadb"
+    },
+    {
+      "bytes": 100136,
+      "path": "tools/powershell/System.Security.Claims.dll",
+      "sha256": "77c7616c8f073677f8a057ef032b21d8f6dfeb19179b936bd54bab268e71cbf5"
+    },
+    {
+      "bytes": 17232,
+      "path": "tools/powershell/System.Security.Cryptography.Algorithms.dll",
+      "sha256": "0e5de3978293221c0e36bf52786abea8f7b74ebf06de58c9717db4507e59ac10"
+    },
+    {
+      "bytes": 16208,
+      "path": "tools/powershell/System.Security.Cryptography.Cng.dll",
+      "sha256": "9198b7e57489278215a2489d66d9d52c7a9d65ae7abe399cc9d27d1b23debbf6"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/System.Security.Cryptography.Csp.dll",
+      "sha256": "2774b21002a29479de3523f8781d1411e4990575b50f1316d6a9cd490980c2db"
+    },
+    {
+      "bytes": 2549544,
+      "path": "tools/powershell/System.Security.Cryptography.dll",
+      "sha256": "b043b1ed136164fd69606a9e7f26f1fc05d0c7cb888c0c00e3b58544623cc7e5"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Security.Cryptography.Encoding.dll",
+      "sha256": "070abb893bb963b2a846ad8b8c1354563c7b362d1c492eec53538fc28a871001"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Security.Cryptography.OpenSsl.dll",
+      "sha256": "e2a8cba098ec00d19d043750e8a19374cc65d1a498b9eb15dbffe0eecc579b32"
+    },
+    {
+      "bytes": 767824,
+      "path": "tools/powershell/System.Security.Cryptography.Pkcs.dll",
+      "sha256": "02fad0ef8d9581b078d1cf7b1be0ea49372d741de7846f1d942683f13bd2e490"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Security.Cryptography.Primitives.dll",
+      "sha256": "89e9947ee1e7839eeac2c9c0b37a2b0c0433ff338dadec6380fac1eae375ffd3"
+    },
+    {
+      "bytes": 59216,
+      "path": "tools/powershell/System.Security.Cryptography.ProtectedData.dll",
+      "sha256": "47b44deea2768d8b527c4ba2fbd9a4d6396a55f7810c2acc69f67d03f85c8d6d"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/System.Security.Cryptography.X509Certificates.dll",
+      "sha256": "398e55927b3cfd070bc8d204740e50d012cb78f7a2dcb968a33869b4aa54e067"
+    },
+    {
+      "bytes": 472872,
+      "path": "tools/powershell/System.Security.Cryptography.Xml.dll",
+      "sha256": "d6f2142e5bbf1621d7f9c3abc12bfee7a674a20cb2e8e337554ad836f0e4d264"
+    },
+    {
+      "bytes": 18216,
+      "path": "tools/powershell/System.Security.dll",
+      "sha256": "e81926edd150a900fa0d6832aa813b2c3dfb156e7116a7cca2d96640ff24e438"
+    },
+    {
+      "bytes": 190248,
+      "path": "tools/powershell/System.Security.Permissions.dll",
+      "sha256": "3a10e3da38a9c635d9e7aa4fd286d9da92b8f2f2dac3bebb6a9f193a043615bb"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Security.Principal.dll",
+      "sha256": "d1cdbae10415e4f384ecdf34cd6e427f7c1d67bb6549b7e15193006428734bb4"
+    },
+    {
+      "bytes": 177960,
+      "path": "tools/powershell/System.Security.Principal.Windows.dll",
+      "sha256": "25f1d31f27d8e9a97fa203160dbf9a8a7be8188328ac74516002d0ac071961d9"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Security.SecureString.dll",
+      "sha256": "3347281129d6cfc4a5c912dbb9f803878c99cc60d125ca5f2adbc4718ccf348a"
+    },
+    {
+      "bytes": 25160,
+      "path": "tools/powershell/System.ServiceModel.dll",
+      "sha256": "cf390c8379f3249937da11dad3a5ba88804a7453503a246be01fc849b899653b"
+    },
+    {
+      "bytes": 15432,
+      "path": "tools/powershell/System.ServiceModel.Duplex.dll",
+      "sha256": "5e7d8985922c7d7d673d2d204c2f6d12e3f70f70d0e9ff15507fecd2026a8815"
+    },
+    {
+      "bytes": 481112,
+      "path": "tools/powershell/System.ServiceModel.Http.dll",
+      "sha256": "3850d459d8b5bcfee99a68b22918441f965626ae1170e5618edceff56aa84efd"
+    },
+    {
+      "bytes": 476976,
+      "path": "tools/powershell/System.ServiceModel.NetFramingBase.dll",
+      "sha256": "4f59b6562b4bdf4ac2f28d7c90403fc8e0c4ef47c50fb91bcb97136445057db9"
+    },
+    {
+      "bytes": 137024,
+      "path": "tools/powershell/System.ServiceModel.NetTcp.dll",
+      "sha256": "58c5e1d5120abc3aff04198213f55aa8dae4d8334018f358674bdce881ccdb7c"
+    },
+    {
+      "bytes": 5388112,
+      "path": "tools/powershell/System.ServiceModel.Primitives.dll",
+      "sha256": "9fc23ddd9936e68df0021058f3fb5fe3f7ec3f0f7751c9f86024b2e271cc370c"
+    },
+    {
+      "bytes": 16928,
+      "path": "tools/powershell/System.ServiceModel.Security.dll",
+      "sha256": "99ec51765cf53b36dc1064a48db4c910edb17c92e176e03b947e5e200b82f7d2"
+    },
+    {
+      "bytes": 313152,
+      "path": "tools/powershell/System.ServiceModel.Syndication.dll",
+      "sha256": "f4b0c2c899b2c292b54961150590765bd743714967163ff8bb7bcc9ba6f2be0b"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/System.ServiceModel.Web.dll",
+      "sha256": "9537a9d13c43511fb95b6d30dda7817851b23e864503fa336626522499b51d24"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.ServiceProcess.dll",
+      "sha256": "13fb65e12deec9ac60a8342dec6caeff8d35b56dc142cdabfab2745620d46fd0"
+    },
+    {
+      "bytes": 149320,
+      "path": "tools/powershell/System.ServiceProcess.ServiceController.dll",
+      "sha256": "43bca18ec795c825365eb0a70ec9bf59af485850e8b6a43bf3c68e8a18e26348"
+    },
+    {
+      "bytes": 1386288,
+      "path": "tools/powershell/System.Speech.dll",
+      "sha256": "0ae1e550c446be2ab0eddbd2d2fe09709eec55a42643621036575e22a878f578"
+    },
+    {
+      "bytes": 861992,
+      "path": "tools/powershell/System.Text.Encoding.CodePages.dll",
+      "sha256": "e3f7a38a01cd863716d83ae322a007a2d052044cd8bfc2b5b1c268ac05c9d931"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Text.Encoding.dll",
+      "sha256": "f1531dcab1fe59529829a1a241953a5e55ef8340c8cf1a21c053eeb7c48e2a84"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Text.Encoding.Extensions.dll",
+      "sha256": "fbbc0dde38272605b8b95271cca7202ca04d5fa115acbcee936e1bed611fd23c"
+    },
+    {
+      "bytes": 124752,
+      "path": "tools/powershell/System.Text.Encodings.Web.dll",
+      "sha256": "319eb068c30ae985653a31911086141f5ba26b99e0ce7ff083f455ad42d4c584"
+    },
+    {
+      "bytes": 1890088,
+      "path": "tools/powershell/System.Text.Json.dll",
+      "sha256": "ff440fd7d4ae3d5a6d080c1ebaaae7d5f4145ea162ab12bf8931e92b4311f469"
+    },
+    {
+      "bytes": 1034024,
+      "path": "tools/powershell/System.Text.RegularExpressions.dll",
+      "sha256": "244be34f8333ff60b1fa87f54feea7e8338e2ff96fdb148a4d4bf12b7c981c86"
+    },
+    {
+      "bytes": 75560,
+      "path": "tools/powershell/System.Threading.AccessControl.dll",
+      "sha256": "6f4b852763d9bdf83013893f294cd021a0efd84243374e52e148d8b665ebc8ec"
+    },
+    {
+      "bytes": 157480,
+      "path": "tools/powershell/System.Threading.Channels.dll",
+      "sha256": "26f3f523ae3a685b462c1b192ac752cfa8da5db5ba4e2714b2e64635e717a4d6"
+    },
+    {
+      "bytes": 83792,
+      "path": "tools/powershell/System.Threading.dll",
+      "sha256": "6c2137fb877e647a6c0f8909db8ca7af1e6fe95f19c6e531f6a74539fabcc6ad"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Threading.Overlapped.dll",
+      "sha256": "9442e2b745620403121ff4868fd430a2178029c22ae6a8dcac77d957ada4be42"
+    },
+    {
+      "bytes": 472872,
+      "path": "tools/powershell/System.Threading.Tasks.Dataflow.dll",
+      "sha256": "bbf7de8812c20b8e61f9833d72814dd858c4781fa35500b2374c7e5f19d3a246"
+    },
+    {
+      "bytes": 16680,
+      "path": "tools/powershell/System.Threading.Tasks.dll",
+      "sha256": "a908649b99249e9533d674ed8838f2cace1f6a4071d848bf9edf7b96dc4ebc5f"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Threading.Tasks.Extensions.dll",
+      "sha256": "b35a1faeecc0fb706b06f470a13fb3b1d2addfef1cd5a81fb1bdbd75ad6c8fdd"
+    },
+    {
+      "bytes": 132904,
+      "path": "tools/powershell/System.Threading.Tasks.Parallel.dll",
+      "sha256": "2853f090ef0c1bd47f91800ef71b0b44084b1f703b3b699919466e065ba2fee2"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Threading.Thread.dll",
+      "sha256": "5e1c4834abd41d88f79872557c69d20502e2d220bde333870e31d1a1eb4eacd2"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Threading.ThreadPool.dll",
+      "sha256": "2135197f9cbc09004ca02055bf54b5e3d0e2d7a9d61c477e4ef129321eb0b4c2"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Threading.Timer.dll",
+      "sha256": "a7763eba808803faab8e904fd5b467d9c7dd5c18ddd9a584d7c686f08d27e10e"
+    },
+    {
+      "bytes": 16720,
+      "path": "tools/powershell/System.Transactions.dll",
+      "sha256": "bfffd1196acf43fc9c88ebb561bb3a964ede3d8269bba09cf3258ead1ab4fcc4"
+    },
+    {
+      "bytes": 640808,
+      "path": "tools/powershell/System.Transactions.Local.dll",
+      "sha256": "213df40904a1b088fce848eb34bbc91785cee298632e06670518d306536af23b"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.ValueTuple.dll",
+      "sha256": "03a5049c71a54d9e8c2f2b9180529804d3e956ad6432a0668946115b29d3a830"
+    },
+    {
+      "bytes": 15144,
+      "path": "tools/powershell/System.Web.dll",
+      "sha256": "5fc03752ad1c79c05bdf71cfc841f7c16cfcc4366365d8f7f31e22cff3cadd7f"
+    },
+    {
+      "bytes": 63312,
+      "path": "tools/powershell/System.Web.HttpUtility.dll",
+      "sha256": "1097a135ce82145a8f7dbacc0b8a4d8951e067652814ff6d9fff0927b21706ce"
+    },
+    {
+      "bytes": 800560,
+      "path": "tools/powershell/System.Web.Services.Description.dll",
+      "sha256": "5d972c661fba83ec3f8a3b391d775e6e6ecc01ae63c132368d52aed2dca6b4d3"
+    },
+    {
+      "bytes": 1439528,
+      "path": "tools/powershell/System.Windows.Controls.Ribbon.dll",
+      "sha256": "08e476e63d236bb06b1130c97bc10b153ed65726d3c6698cd9b7a671ed769a5a"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.Windows.dll",
+      "sha256": "b2a12218c022eba72d8acbc36c012211f965bb49c2fe92c0aaf0964ee785c800"
+    },
+    {
+      "bytes": 120656,
+      "path": "tools/powershell/System.Windows.Extensions.dll",
+      "sha256": "1466d104dff2dfb0a71c1e081a202d0ea0d448f5efc1a366585dfe94ac6561fb"
+    },
+    {
+      "bytes": 6092624,
+      "path": "tools/powershell/System.Windows.Forms.Design.dll",
+      "sha256": "46c28e8236e1837d7485df07bd51fa0df9e2e33dc2fc96bd7d4fe117958fc9cb"
+    },
+    {
+      "bytes": 16208,
+      "path": "tools/powershell/System.Windows.Forms.Design.Editors.dll",
+      "sha256": "64fc4ed956694af5305bf72703c13b092ee647611eb0b4a9edf2f83e6bb27997"
+    },
+    {
+      "bytes": 13715240,
+      "path": "tools/powershell/System.Windows.Forms.dll",
+      "sha256": "ea1f6fd012bd9e10e8774733774691a03683eae2c76169aff406f0aff9a7ea83"
+    },
+    {
+      "bytes": 3622736,
+      "path": "tools/powershell/System.Windows.Forms.Primitives.dll",
+      "sha256": "93e54d724afd731164c8de2a78e0eeea57b9f616cd9ef75547f576b4170188c0"
+    },
+    {
+      "bytes": 141096,
+      "path": "tools/powershell/System.Windows.Input.Manipulations.dll",
+      "sha256": "7a4729ab0a28e64f208adf68a1e1a2368b86f84e64d3cc2cf11619d2e01df0dc"
+    },
+    {
+      "bytes": 30504,
+      "path": "tools/powershell/System.Windows.Presentation.dll",
+      "sha256": "3381e52c1790bbf3b518484253118e515cce31ccbb7e9c5161ffed3f2cfa605d"
+    },
+    {
+      "bytes": 386856,
+      "path": "tools/powershell/System.Windows.Primitives.dll",
+      "sha256": "9848918a37606cd495ecb97f78a7fd187149db28a2072c9748b7e6cf0d9273ef"
+    },
+    {
+      "bytes": 1394472,
+      "path": "tools/powershell/System.Xaml.dll",
+      "sha256": "614fd9ebb6c12a2d7f52abcdc2e63ec5fc277793d417c5a8d5a8bd017376befd"
+    },
+    {
+      "bytes": 23336,
+      "path": "tools/powershell/System.Xml.dll",
+      "sha256": "8b35480d266706f1c8db8e70216a72ba26d3fb25725f8a1131731e4d380410ef"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Xml.Linq.dll",
+      "sha256": "f66daa73628bd932749377aa5094ebad056a63748223ed0dedb4b7dcd49e22b9"
+    },
+    {
+      "bytes": 21800,
+      "path": "tools/powershell/System.Xml.ReaderWriter.dll",
+      "sha256": "496dc55783342234033fe7162f618938691f25dd818633cdd386dba6e4e1c271"
+    },
+    {
+      "bytes": 16168,
+      "path": "tools/powershell/System.Xml.Serialization.dll",
+      "sha256": "4a38c5a78410d11d32df42565312306eefc1bee5c73a6c5c8c661b0cf1ac0717"
+    },
+    {
+      "bytes": 15696,
+      "path": "tools/powershell/System.Xml.XDocument.dll",
+      "sha256": "fd3c02115f7ad89770a70f18f83c8e4cdf8c78bb4f88046923f3285fa853c7f4"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Xml.XmlDocument.dll",
+      "sha256": "fc671e921ca4cae98c3b1cd0ad0fdf1e75f115917c9fa0826f194efbd149c1ba"
+    },
+    {
+      "bytes": 17704,
+      "path": "tools/powershell/System.Xml.XmlSerializer.dll",
+      "sha256": "8e9bd064b432d8617038f2100b8268b8f46e4c22a6c09395ad0519e657c8801b"
+    },
+    {
+      "bytes": 15656,
+      "path": "tools/powershell/System.Xml.XPath.dll",
+      "sha256": "03c3c78e671c3abf1d10c830eb67b8761bec7b6dcc0ae74462736df3616434dd"
+    },
+    {
+      "bytes": 30504,
+      "path": "tools/powershell/System.Xml.XPath.XDocument.dll",
+      "sha256": "d68c378b07f099610b2eda021a232499cac2d6b96fce72b20a4f0b07efc85513"
+    },
+    {
+      "bytes": 210587,
+      "path": "tools/powershell/ThirdPartyNotices.txt",
+      "sha256": "5a2d792aa9dae45da7579398ca08c0fbb47d78c563cce492e311b9d5eb9a2142"
+    },
+    {
+      "bytes": 407336,
+      "path": "tools/powershell/UIAutomationClient.dll",
+      "sha256": "993e67f301f55f3dede8fd589b7543c2e520c98ca5a734c89ac2eec7f3ee34e9"
+    },
+    {
+      "bytes": 857896,
+      "path": "tools/powershell/UIAutomationClientSideProviders.dll",
+      "sha256": "04d5da9ead564f9f2c5b9dffe1e791157773e9b365a80e9ca8a4eb07923e7907"
+    },
+    {
+      "bytes": 63272,
+      "path": "tools/powershell/UIAutomationProvider.dll",
+      "sha256": "9b3f88894f62f09a8fbab4bbb34fd00480cf3faf8a5dc2e742c039cfdf6949ef"
+    },
+    {
+      "bytes": 296784,
+      "path": "tools/powershell/UIAutomationTypes.dll",
+      "sha256": "058d422dc28f4ef9da309febf4d896f53febc01e72a78f50f2c2d58254a94811"
+    },
+    {
+      "bytes": 134624,
+      "path": "tools/powershell/vcruntime140_cor3.dll",
+      "sha256": "20b396fbed8ab6fc9e70e0aa4c7d148480d2c38246aa8422d0f383ff118ec70e"
+    },
+    {
+      "bytes": 2176848,
+      "path": "tools/powershell/WindowsBase.dll",
+      "sha256": "e960804a80a3623ef7f4de714c008dcc3333a154e38fcae44cad2a65204b7277"
+    },
+    {
+      "bytes": 214824,
+      "path": "tools/powershell/WindowsFormsIntegration.dll",
+      "sha256": "90367c9c5639f9e09b9f3e744a5443a183bca4a10d0b12a5100c515acf7e785d"
+    },
+    {
+      "bytes": 1956648,
+      "path": "tools/powershell/wpfgfx_cor3.dll",
+      "sha256": "48a8e8100fd38183a0fabfe7fad0bf9e9d28d65a0827298ef0910b31e6e94cbd"
+    },
+    {
+      "bytes": 8570,
+      "path": "ubuntu-native/oneplus6-v1-build-manifest.json",
+      "sha256": "015977a90dbfddf01af45a8031c448bb317e4314dfdad6410bafb1ce38a64797"
+    },
+    {
+      "bytes": 3877,
+      "path": "Verify.ps1",
+      "sha256": "97153f8a24b66cc9ea4c36caa5da9ae1aa228df4c779d7f2f7ed89a097b7f1ba"
+    },
+    {
+      "bytes": 18505,
+      "path": "Wizard.ps1",
+      "sha256": "67d0ec1d4748378c3a7d6829d4c602cf36616735b205ab56525aead5206126ef"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Restore saved clock after OnePlus 6 RTC initialization
+Wants=dev-rtc0.device
+After=dev-rtc0.device
+Before=chrony.service gdm.service
+JobTimeoutSec=20s
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/fake-hwclock load
+
+[Install]
+WantedBy=multi-user.target

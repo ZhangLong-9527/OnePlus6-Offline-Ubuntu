@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "source": "User-supplied local Debian packages; hashes pin these exact input files.",
+  "packages": [
+    {
+      "file": "Clash.Verge_2.5.10_arm64 (1).deb",
+      "bytes": 99580912,
+      "sha256": "729c3bdc84207984fd894cc0ff14e6451fc9335060b5c7efbe378a9f4dbdf8fd",
+      "Package": "clash-verge",
+      "Version": "2.5.10",
+      "Architecture": "arm64",
+      "Installed-Size": "293673",
+      "Depends": "openssl, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0",
+      "maintainer_scripts": [
+        "postinst",
+        "prerm"
+      ]
+    },
+    {
+      "file": "chatgpt_arm64.deb",
+      "bytes": 519481554,
+      "sha256": "81670501c6b7d784ef2b9a62b32da031e81a0eac0f50ebd933d0a9956d7bec77",
+      "Package": "chatgpt",
+      "Version": "26.1117.31558",
+      "Architecture": "arm64",
+      "Installed-Size": "1633770",
+      "Depends": "libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.32.0), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.28), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.5), libgdk-pixbuf-2.0-0 (>= 2.36.9), libgl1, libglib2.0-0 (>= 2.49.3), libglib2.0-bin, libgtk-3-0 (>= 3.9.10), libnotify4, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpango-1.0-0 (>= 1.14.0), libssl3 (>= 3.0.0), libstdc++6 (>= 9), libtss2-esys-3.0.2-0 (>= 2.3.1), libtss2-mu0 (>= 3.0.1) | libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tcti-device0 (>= 3.0.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, mesa-vulkan-drivers | vulkan-icd, xdg-utils, xz-utils",
+      "maintainer_scripts": [
+        "postinst",
+        "postrm",
+        "prerm"
+      ]
+    },
+    {
+      "file": "google-chrome-stable_current_arm64.deb",
+      "bytes": 142048460,
+      "sha256": "e06dc16ee0150d9e2decd709dfa5c4d75c6958b6e359474d6eeadb484349129d",
+      "Package": "google-chrome-stable",
+      "Version": "158.0.8127.36-1",
+      "Architecture": "arm64",
+      "Installed-Size": "459176",
+      "Depends": "ca-certificates, fonts-liberation, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.25), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.49.3), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.35), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libvulkan1, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, wget, xdg-utils (>= 1.0.2)",
+      "maintainer_scripts": [
+        "postinst",
+        "postrm",
+        "prerm"
+      ]
+    },
+    {
+      "file": "wowtype_0.6.0_ubuntu26.04_arm64.deb",
+      "bytes": 38166704,
+      "sha256": "56799ebe92e20be8f3f0327ed84f3510bb63ac7f5d23431f051830ded8d32eda",
+      "Package": "wowtype",
+      "Version": "0.6.0-1~ubuntu26.04",
+      "Architecture": "arm64",
+      "Installed-Size": "83500",
+      "Depends": "libasound2t64 (>= 1.1.0), libc6 (>= 2.43), libfcitx5config6 (>= 5.1.19), libfcitx5core7 (>= 5.1.19), libfcitx5utils2 (>= 5.1.19), libgcc-s1 (>= 4.2), libstdc++6 (>= 14), fcitx5, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1",
+      "maintainer_scripts": [
+        "postinst"
+      ]
+    }
+  ]
+}

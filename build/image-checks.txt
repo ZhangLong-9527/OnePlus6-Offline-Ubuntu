@@ -1,0 +1,40 @@
+PASS: ARM64 rootfs
+PASS: dpkg audit clean
+PASS: gnome-shell present
+PASS: gnome-terminal present
+PASS: bluetoothctl present
+PASS: btmgmt present
+PASS: ssh present
+PASS: dbus-run-session present
+PASS: picocom present
+PASS: gdm.service enabled
+PASS: bluetooth.service enabled
+PASS: oneplus6-bluetooth-address.service enabled
+PASS: chrony.service enabled
+PASS: oneplus6-clock-restore.service enabled
+PASS: orbital-resize-rootfs.service enabled
+PASS: ssh-host-keys.service enabled
+PASS: orbital-usb-gadget.service enabled
+PASS: orbital-usb-network.service enabled
+PASS: host disabled by default
+PASS: GNOME default target
+PASS: machine-id blank
+PASS: SSH host keys regenerate per device
+PASS: Bluetooth identity generates per install
+PASS: no Bluetooth bonds
+PASS: no Wi-Fi secrets
+PASS: documented new-image initial password verified without recording hash
+PASS: root password locked
+PASS: qca/crbtfw21.tlv present
+PASS: qca/OnePlus/enchilada/crnv21.bin present
+PASS: host module vermagic matches included cdc_acm
+PASS: build-time service policy removed
+PASS: adapted kernel protected from generic replacement
+PASS: RNDIS descriptor fix present
+PASS: orbital has serial port group access
+PASS: Python serial receiver installed
+PASS: volume hiding limited to internal UFS physical controller
+PASS: UFS udev rule syntax valid
+PASS: default application installation receipt present
+PASS: Vim installed and executable
+Static/chroot validation only; this does not simulate phone hardware.

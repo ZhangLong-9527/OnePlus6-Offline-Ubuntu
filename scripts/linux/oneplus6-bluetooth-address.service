@@ -1,0 +1,12 @@
+[Unit]
+Description=Configure OnePlus 6 Bluetooth test identity
+Before=bluetooth.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/prepare-bluetooth-address.py
+RemainAfterExit=yes
+TimeoutStartSec=100
+
+[Install]
+WantedBy=bluetooth.service

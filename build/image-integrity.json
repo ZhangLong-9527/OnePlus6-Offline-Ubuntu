@@ -1,0 +1,8 @@
+{
+  "logical_bytes": 8589934592,
+  "raw_sha256": "c2a1e5ac97cebabfccc187f4776b3525649f7d2fe74fb42fd52a943f97244458",
+  "reassembled_sha256": "c2a1e5ac97cebabfccc187f4776b3525649f7d2fe74fb42fd52a943f97244458",
+  "e2fsck_read_only": "passed",
+  "segments": 15,
+  "byte_for_byte_reassembly": true
+}
